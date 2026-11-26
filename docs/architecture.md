@@ -136,3 +136,13 @@ These live in plain Dart under `domain/` and have unit tests.
 including their widgets. This relaxes rule 5 for those four. Screens may import
 a feature's `*_providers.dart` file to obtain a repository. Providers that
 refresh after writes watch `learnerDataRevisionProvider`.
+
+## App name and icon
+
+The home-screen name is "Learn English" so the purpose is obvious and the name is
+not cut off. The brand inside the app remains FluentPath. The name is set in
+`AndroidManifest.xml` and `ios/Runner/Info.plist`. It is generic: use a distinctive
+store title such as "FluentPath: Learn English" on Google Play.
+
+The icon shows "ABC" in a speech bubble. Regenerate PNGs with
+`tool/generate_icons.ps1`.

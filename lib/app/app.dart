@@ -15,7 +15,8 @@ class FluentPathApp extends ConsumerWidget {
     final settings = ref.watch(settingsControllerProvider);
 
     return MaterialApp.router(
-      title: 'FluentPath',
+      // Shown in Android's recent apps. The launcher name is in the manifest.
+      title: 'Learn English - FluentPath',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,

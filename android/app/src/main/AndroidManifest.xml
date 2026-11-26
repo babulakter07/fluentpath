@@ -2,7 +2,7 @@
     <!-- Asked for only when the learner first starts speaking practice. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <application
-        android:label="FluentPath"
+        android:label="Learn English"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
