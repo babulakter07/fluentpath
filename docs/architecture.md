@@ -1,0 +1,102 @@
+# Architecture
+
+## Layout
+
+```
+lib/
+  main.dart
+  app/               composition: bootstrap, app widget, router, shell, startup gate
+  core/              shared by all features
+    database/        Drift database, tables, providers
+    design_system/   theme tokens and reusable widgets
+  features/<name>/
+    domain/          models and repository contracts (pure Dart)
+    data/            repository implementations
+    presentation/    screens and Riverpod controllers
+  l10n/              ARB files (generated code in l10n/generated)
+```
+
+A feature gets only the layers it needs. `settings` has all three. The tab
+screens have `presentation` only, because they have no logic yet.
+
+## Dependency rules
+
+1. `presentation` depends on `domain`, never on `data` or Drift.
+2. `domain` imports no Flutter, Drift or plugin code.
+3. `data` implements `domain` contracts.
+4. `core` never imports from `features`.
+5. Features do not import each other's `data` or `presentation`. `app/` wires
+   features together; for example `ProfileScreen` receives `onOpenSettings`.
+6. Widgets hold no business logic.
+
+These rules are enforced by review, not yet by tooling.
+
+## Decisions
+
+### 1. Material comes from `material_ui`
+The Flutter 3.50 template, `go_router` 18 and `flutter_riverpod` 3.5 use the
+standalone `material_ui` package. Mixing it with `flutter/material.dart` gives
+two incompatible sets of the same types. Localization delegates likewise come
+from `material_ui`. The generated `AppLocalizations.localizationsDelegates` list
+references the old Material delegate, so it is **not** used.
+
+Before adding any package that renders Material widgets (for example
+`fl_chart`), check that it works alongside `material_ui`.
+
+### 2. Riverpod without code generation
+Plain providers keep the build simple; Drift is the only code generator besides
+localization. Riverpod 3's automatic retry is disabled so failures are shown and
+retried deliberately.
+
+### 3. Interfaces only at real boundaries
+Repositories have interfaces because they cross into storage and are faked in
+tests. There are no pass-through use-case classes; add one when logic spans
+several repositories (as the recommendation engine will).
+
+### 4. GoRouter `StatefulShellRoute.indexedStack`
+Each of the five tabs keeps its own navigation stack. Full-screen flows such as
+onboarding will be routes outside the shell.
+
+### 5. Settings storage
+Theme and explanation language are device preferences in `shared_preferences`,
+loaded before the first frame. Learner data belongs in SQLite so that backup and
+restore cover it. **Open for Phase 2:** decide whether explanation language moves
+into `user_learning_preferences` when learner profiles exist, so that a backup
+restores it.
+
+### 6. One "explanation language" setting
+It currently selects the language of the whole interface (Bangla by default).
+English tab labels with Bangla explanations would need a second, separate
+"interface language" setting.
+
+### 7. System fonts
+Fetching fonts at runtime would break offline use. Android's Roboto and Noto
+Sans Bengali cover both scripts.
+
+### 8. Startup gate
+The first screen appears only after a database write succeeds, so open or
+migration failures show a retry screen instead of failing later.
+
+### 9. Packages are added in the phase that uses them
+This avoids unused native code and permissions. On 2026-11-26 the following
+resolved together with the current dependencies in a `pub add --dry-run`. That
+checks version constraints only; **none has been built or tested yet.**
+
+| Package | Version | Phase |
+|---|---|---|
+| just_audio | 0.10.6 | 5 |
+| record | 7.2.0 | 5 |
+| flutter_tts | 4.2.5 | 5 |
+| speech_to_text | 7.5.0 | 5 |
+| flutter_local_notifications | 23.0.4 | 6 |
+| timezone | 0.11.2 | 6 |
+| fl_chart | 1.3.1 | 4 |
+| flutter_secure_storage | 11.2.0 | only if needed |
+
+The specification's phase plan (section 16) does not assign notifications to a
+phase; Phase 6 is proposed.
+
+### 10. SQLite native library
+`sqlite3` 3.x bundles SQLite through Dart build hooks. The `+eol` packages
+`sqlite3_flutter_libs` and `sqlcipher_flutter_libs` in the lock file are empty
+transitive dependencies of `drift_flutter`. The database is not encrypted.
