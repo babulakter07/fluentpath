@@ -7,6 +7,14 @@ abstract interface class ProfileRepository {
 
   Future<LearnerProfile?> activeProfile();
 
+  Future<void> setLevel(int profileId, String levelCode);
+
+  Future<void> updatePreferences(
+    int profileId, {
+    required int dailyStudyMinutes,
+    required Set<LearningGoal> goals,
+  });
+
   /// Permanently deletes the profile and all of its learning history. Callers
   /// must obtain explicit confirmation first.
   Future<void> delete(int profileId);

@@ -40,6 +40,9 @@ class VocabularyReviewSchedule extends Table {
   DateTimeColumn get lastReviewedAt => dateTime().nullable()();
   DateTimeColumn get dueAt => dateTime()();
 
+  /// FSRS learning or relearning step. Declared last: added in schema v3.
+  IntColumn get step => integer().nullable()();
+
   @override
   Set<Column<Object>> get primaryKey => {userVocabularyId};
 

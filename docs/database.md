@@ -2,7 +2,7 @@
 
 Drift on SQLite. File: `fluentpath.sqlite` in application-private storage
 (`getApplicationSupportDirectory`). Queries run on a background isolate.
-Current schema version: **2**. Definitions are in `lib/core/database/tables/`;
+Current schema version: **3**. Definitions are in `lib/core/database/tables/`;
 the exact SQL of each version is in `drift_schemas/`.
 
 ## Tables
@@ -63,8 +63,13 @@ that may need a migration when the feature is built.
 | `ProfileRepository` | create, read active, delete | Phase 2 |
 | `ProgressRepository` | lesson progress and answers | Phase 2 |
 
-Repositories for review scheduling, mistakes, recommendations, speaking, writing
-and gamification will be added with the features that define their behavior.
+| `StudyVocabularyRepository` | favorites, notes, FSRS review queue | after Phase 2 |
+| `MistakeRepository` | answers and mistake notebook | after Phase 2 |
+| `ActivityRepository` | study time, streaks, XP, badges, history deletion | after Phase 2 |
+| `SpeakingRepository` | transcript attempts | after Phase 2 |
+
+Recommendations and skill accuracy are computed when needed, not stored.
+Writing has no repository yet.
 
 ## Migration history
 
@@ -72,6 +77,7 @@ and gamification will be added with the features that define their behavior.
 |---|---|
 | 1 | `database_metadata` |
 | 2 | All other tables and indexes. Existing rows are untouched. |
+| 3 | Adds `vocabulary_review_schedule.step` for FSRS. Existing rows are untouched. |
 
 ## Changing the schema
 

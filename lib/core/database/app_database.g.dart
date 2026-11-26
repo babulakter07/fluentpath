@@ -9966,6 +9966,15 @@ class $VocabularyReviewScheduleTable extends VocabularyReviewSchedule
     type: DriftSqlType.dateTime,
     requiredDuringInsert: true,
   );
+  static const VerificationMeta _stepMeta = const VerificationMeta('step');
+  @override
+  late final GeneratedColumn<int> step = GeneratedColumn<int>(
+    'step',
+    aliasedName,
+    true,
+    type: DriftSqlType.int,
+    requiredDuringInsert: false,
+  );
   @override
   List<GeneratedColumn> get $columns => [
     userVocabularyId,
@@ -9976,6 +9985,7 @@ class $VocabularyReviewScheduleTable extends VocabularyReviewSchedule
     lapses,
     lastReviewedAt,
     dueAt,
+    step,
   ];
   @override
   String get aliasedName => _alias ?? actualTableName;
@@ -10050,6 +10060,12 @@ class $VocabularyReviewScheduleTable extends VocabularyReviewSchedule
     } else if (isInserting) {
       context.missing(_dueAtMeta);
     }
+    if (data.containsKey('step')) {
+      context.handle(
+        _stepMeta,
+        step.isAcceptableOrUnknown(data['step']!, _stepMeta),
+      );
+    }
     return context;
   }
 
@@ -10094,6 +10110,10 @@ class $VocabularyReviewScheduleTable extends VocabularyReviewSchedule
         DriftSqlType.dateTime,
         data['${effectivePrefix}due_at'],
       )!,
+      step: attachedDatabase.typeMapping.read(
+        DriftSqlType.int,
+        data['${effectivePrefix}step'],
+      ),
     );
   }
 
@@ -10115,6 +10135,9 @@ class VocabularyReviewScheduleRow extends DataClass
   final int lapses;
   final DateTime? lastReviewedAt;
   final DateTime dueAt;
+
+  /// FSRS learning or relearning step. Declared last: added in schema v3.
+  final int? step;
   const VocabularyReviewScheduleRow({
     required this.userVocabularyId,
     required this.state,
@@ -10124,6 +10147,7 @@ class VocabularyReviewScheduleRow extends DataClass
     required this.lapses,
     this.lastReviewedAt,
     required this.dueAt,
+    this.step,
   });
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
@@ -10142,6 +10166,9 @@ class VocabularyReviewScheduleRow extends DataClass
       map['last_reviewed_at'] = Variable<DateTime>(lastReviewedAt);
     }
     map['due_at'] = Variable<DateTime>(dueAt);
+    if (!nullToAbsent || step != null) {
+      map['step'] = Variable<int>(step);
+    }
     return map;
   }
 
@@ -10161,6 +10188,7 @@ class VocabularyReviewScheduleRow extends DataClass
           ? const Value.absent()
           : Value(lastReviewedAt),
       dueAt: Value(dueAt),
+      step: step == null && nullToAbsent ? const Value.absent() : Value(step),
     );
   }
 
@@ -10178,6 +10206,7 @@ class VocabularyReviewScheduleRow extends DataClass
       lapses: serializer.fromJson<int>(json['lapses']),
       lastReviewedAt: serializer.fromJson<DateTime?>(json['lastReviewedAt']),
       dueAt: serializer.fromJson<DateTime>(json['dueAt']),
+      step: serializer.fromJson<int?>(json['step']),
     );
   }
   @override
@@ -10192,6 +10221,7 @@ class VocabularyReviewScheduleRow extends DataClass
       'lapses': serializer.toJson<int>(lapses),
       'lastReviewedAt': serializer.toJson<DateTime?>(lastReviewedAt),
       'dueAt': serializer.toJson<DateTime>(dueAt),
+      'step': serializer.toJson<int?>(step),
     };
   }
 
@@ -10204,6 +10234,7 @@ class VocabularyReviewScheduleRow extends DataClass
     int? lapses,
     Value<DateTime?> lastReviewedAt = const Value.absent(),
     DateTime? dueAt,
+    Value<int?> step = const Value.absent(),
   }) => VocabularyReviewScheduleRow(
     userVocabularyId: userVocabularyId ?? this.userVocabularyId,
     state: state ?? this.state,
@@ -10215,6 +10246,7 @@ class VocabularyReviewScheduleRow extends DataClass
         ? lastReviewedAt.value
         : this.lastReviewedAt,
     dueAt: dueAt ?? this.dueAt,
+    step: step.present ? step.value : this.step,
   );
   VocabularyReviewScheduleRow copyWithCompanion(
     VocabularyReviewScheduleCompanion data,
@@ -10236,6 +10268,7 @@ class VocabularyReviewScheduleRow extends DataClass
           ? data.lastReviewedAt.value
           : this.lastReviewedAt,
       dueAt: data.dueAt.present ? data.dueAt.value : this.dueAt,
+      step: data.step.present ? data.step.value : this.step,
     );
   }
 
@@ -10249,7 +10282,8 @@ class VocabularyReviewScheduleRow extends DataClass
           ..write('repetitions: $repetitions, ')
           ..write('lapses: $lapses, ')
           ..write('lastReviewedAt: $lastReviewedAt, ')
-          ..write('dueAt: $dueAt')
+          ..write('dueAt: $dueAt, ')
+          ..write('step: $step')
           ..write(')'))
         .toString();
   }
@@ -10264,6 +10298,7 @@ class VocabularyReviewScheduleRow extends DataClass
     lapses,
     lastReviewedAt,
     dueAt,
+    step,
   );
   @override
   bool operator ==(Object other) =>
@@ -10276,7 +10311,8 @@ class VocabularyReviewScheduleRow extends DataClass
           other.repetitions == this.repetitions &&
           other.lapses == this.lapses &&
           other.lastReviewedAt == this.lastReviewedAt &&
-          other.dueAt == this.dueAt);
+          other.dueAt == this.dueAt &&
+          other.step == this.step);
 }
 
 class VocabularyReviewScheduleCompanion
@@ -10289,6 +10325,7 @@ class VocabularyReviewScheduleCompanion
   final Value<int> lapses;
   final Value<DateTime?> lastReviewedAt;
   final Value<DateTime> dueAt;
+  final Value<int?> step;
   const VocabularyReviewScheduleCompanion({
     this.userVocabularyId = const Value.absent(),
     this.state = const Value.absent(),
@@ -10298,6 +10335,7 @@ class VocabularyReviewScheduleCompanion
     this.lapses = const Value.absent(),
     this.lastReviewedAt = const Value.absent(),
     this.dueAt = const Value.absent(),
+    this.step = const Value.absent(),
   });
   VocabularyReviewScheduleCompanion.insert({
     this.userVocabularyId = const Value.absent(),
@@ -10308,6 +10346,7 @@ class VocabularyReviewScheduleCompanion
     this.lapses = const Value.absent(),
     this.lastReviewedAt = const Value.absent(),
     required DateTime dueAt,
+    this.step = const Value.absent(),
   }) : state = Value(state),
        dueAt = Value(dueAt);
   static Insertable<VocabularyReviewScheduleRow> custom({
@@ -10319,6 +10358,7 @@ class VocabularyReviewScheduleCompanion
     Expression<int>? lapses,
     Expression<DateTime>? lastReviewedAt,
     Expression<DateTime>? dueAt,
+    Expression<int>? step,
   }) {
     return RawValuesInsertable({
       if (userVocabularyId != null) 'user_vocabulary_id': userVocabularyId,
@@ -10329,6 +10369,7 @@ class VocabularyReviewScheduleCompanion
       if (lapses != null) 'lapses': lapses,
       if (lastReviewedAt != null) 'last_reviewed_at': lastReviewedAt,
       if (dueAt != null) 'due_at': dueAt,
+      if (step != null) 'step': step,
     });
   }
 
@@ -10341,6 +10382,7 @@ class VocabularyReviewScheduleCompanion
     Value<int>? lapses,
     Value<DateTime?>? lastReviewedAt,
     Value<DateTime>? dueAt,
+    Value<int?>? step,
   }) {
     return VocabularyReviewScheduleCompanion(
       userVocabularyId: userVocabularyId ?? this.userVocabularyId,
@@ -10351,6 +10393,7 @@ class VocabularyReviewScheduleCompanion
       lapses: lapses ?? this.lapses,
       lastReviewedAt: lastReviewedAt ?? this.lastReviewedAt,
       dueAt: dueAt ?? this.dueAt,
+      step: step ?? this.step,
     );
   }
 
@@ -10381,6 +10424,9 @@ class VocabularyReviewScheduleCompanion
     if (dueAt.present) {
       map['due_at'] = Variable<DateTime>(dueAt.value);
     }
+    if (step.present) {
+      map['step'] = Variable<int>(step.value);
+    }
     return map;
   }
 
@@ -10394,7 +10440,8 @@ class VocabularyReviewScheduleCompanion
           ..write('repetitions: $repetitions, ')
           ..write('lapses: $lapses, ')
           ..write('lastReviewedAt: $lastReviewedAt, ')
-          ..write('dueAt: $dueAt')
+          ..write('dueAt: $dueAt, ')
+          ..write('step: $step')
           ..write(')'))
         .toString();
   }
@@ -30698,6 +30745,7 @@ typedef $$VocabularyReviewScheduleTableCreateCompanionBuilder =
       Value<int> lapses,
       Value<DateTime?> lastReviewedAt,
       required DateTime dueAt,
+      Value<int?> step,
     });
 typedef $$VocabularyReviewScheduleTableUpdateCompanionBuilder =
     VocabularyReviewScheduleCompanion Function({
@@ -30709,6 +30757,7 @@ typedef $$VocabularyReviewScheduleTableUpdateCompanionBuilder =
       Value<int> lapses,
       Value<DateTime?> lastReviewedAt,
       Value<DateTime> dueAt,
+      Value<int?> step,
     });
 
 final class $$VocabularyReviewScheduleTableReferences
@@ -30788,6 +30837,11 @@ class $$VocabularyReviewScheduleTableFilterComposer
     builder: (column) => ColumnFilters(column),
   );
 
+  ColumnFilters<int> get step => $composableBuilder(
+    column: $table.step,
+    builder: (column) => ColumnFilters(column),
+  );
+
   $$UserVocabularyTableFilterComposer get userVocabularyId {
     final $$UserVocabularyTableFilterComposer composer = $composerBuilder(
       composer: this,
@@ -30856,6 +30910,11 @@ class $$VocabularyReviewScheduleTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<int> get step => $composableBuilder(
+    column: $table.step,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   $$UserVocabularyTableOrderingComposer get userVocabularyId {
     final $$UserVocabularyTableOrderingComposer composer = $composerBuilder(
       composer: this,
@@ -30915,6 +30974,9 @@ class $$VocabularyReviewScheduleTableAnnotationComposer
 
   GeneratedColumn<DateTime> get dueAt =>
       $composableBuilder(column: $table.dueAt, builder: (column) => column);
+
+  GeneratedColumn<int> get step =>
+      $composableBuilder(column: $table.step, builder: (column) => column);
 
   $$UserVocabularyTableAnnotationComposer get userVocabularyId {
     final $$UserVocabularyTableAnnotationComposer composer = $composerBuilder(
@@ -30990,6 +31052,7 @@ class $$VocabularyReviewScheduleTableTableManager
                 Value<int> lapses = const Value.absent(),
                 Value<DateTime?> lastReviewedAt = const Value.absent(),
                 Value<DateTime> dueAt = const Value.absent(),
+                Value<int?> step = const Value.absent(),
               }) => VocabularyReviewScheduleCompanion(
                 userVocabularyId: userVocabularyId,
                 state: state,
@@ -30999,6 +31062,7 @@ class $$VocabularyReviewScheduleTableTableManager
                 lapses: lapses,
                 lastReviewedAt: lastReviewedAt,
                 dueAt: dueAt,
+                step: step,
               ),
           createCompanionCallback:
               ({
@@ -31010,6 +31074,7 @@ class $$VocabularyReviewScheduleTableTableManager
                 Value<int> lapses = const Value.absent(),
                 Value<DateTime?> lastReviewedAt = const Value.absent(),
                 required DateTime dueAt,
+                Value<int?> step = const Value.absent(),
               }) => VocabularyReviewScheduleCompanion.insert(
                 userVocabularyId: userVocabularyId,
                 state: state,
@@ -31019,6 +31084,7 @@ class $$VocabularyReviewScheduleTableTableManager
                 lapses: lapses,
                 lastReviewedAt: lastReviewedAt,
                 dueAt: dueAt,
+                step: step,
               ),
           withReferenceMapper: (p0) => p0
               .map(

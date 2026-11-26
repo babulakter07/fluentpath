@@ -2770,8 +2770,982 @@ i1.GeneratedColumn<String> _column_138(String aliasedName) =>
       type: i1.DriftSqlType.string,
       $customConstraints: 'NOT NULL',
     );
+
+final class Schema3 extends i0.VersionedSchema {
+  Schema3({required super.database}) : super(version: 3);
+  @override
+  late final List<i1.DatabaseSchemaEntity> entities = [
+    learningLevels,
+    courses,
+    modules,
+    grammarTopics,
+    lessons,
+    lessonContents,
+    vocabulary,
+    vocabularyExamples,
+    vocabularyRelations,
+    lessonVocabulary,
+    exercises,
+    exerciseOptions,
+    audioAssets,
+    readingPassages,
+    userProfiles,
+    userLearningPreferences,
+    userLearningGoals,
+    userLessonProgress,
+    learningSessions,
+    userAnswers,
+    dailyLearningGoals,
+    dailyChallenges,
+    userVocabulary,
+    vocabularyReviewSchedule,
+    vocabularyReviewHistory,
+    conversationScenarios,
+    speakingSessions,
+    speakingAttempts,
+    pronunciationResults,
+    writingSubmissions,
+    writingCorrections,
+    mistakeNotebook,
+    userSkillScores,
+    userWeakTopics,
+    learningRecommendations,
+    learningStreaks,
+    userAchievements,
+    userXpHistory,
+    appSettings,
+    contentVersions,
+    downloadedContent,
+    databaseMetadata,
+    idxCoursesLevel,
+    idxModulesCourse,
+    idxGrammarTopicsLevel,
+    idxLessonsModule,
+    idxLessonsGrammarTopic,
+    idxVocabularyWord,
+    idxVocabularyLevelCategory,
+    idxLessonVocabularyWord,
+    idxExercisesLesson,
+    idxReadingPassagesLesson,
+    idxLessonProgressLesson,
+    idxLearningSessionsProfile,
+    idxUserAnswersProfileTime,
+    idxUserAnswersExercise,
+    idxUserAnswersSession,
+    idxUserVocabularyWord,
+    idxReviewScheduleDue,
+    idxReviewHistoryWordTime,
+    idxSpeakingSessionsProfile,
+    idxSpeakingAttemptsSession,
+    idxPronunciationResultsAttempt,
+    idxWritingSubmissionsProfile,
+    idxWritingCorrectionsSubmission,
+    idxMistakesProfileResolved,
+    idxMistakesLesson,
+    idxMistakesExercise,
+    idxWeakTopicsTopic,
+    idxRecommendationsProfile,
+    idxRecommendationsLesson,
+    idxXpProfileTime,
+  ];
+  late final Shape0 learningLevels = Shape0(
+    source: i0.VersionedTable(
+      entityName: 'learning_levels',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(code)',
+        'CHECK(code IN (\'A0\', \'A1\', \'A2\', \'B1\', \'B2\', \'C1\'))',
+      ],
+      columns: [_column_0, _column_1, _column_2, _column_3],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape1 courses = Shape1(
+    source: i0.VersionedTable(
+      entityName: 'courses',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(id)'],
+      columns: [
+        _column_4,
+        _column_5,
+        _column_6,
+        _column_2,
+        _column_3,
+        _column_7,
+        _column_8,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape2 modules = Shape2(
+    source: i0.VersionedTable(
+      entityName: 'modules',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(id)'],
+      columns: [
+        _column_4,
+        _column_5,
+        _column_9,
+        _column_2,
+        _column_3,
+        _column_7,
+        _column_8,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape3 grammarTopics = Shape3(
+    source: i0.VersionedTable(
+      entityName: 'grammar_topics',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(id)'],
+      columns: [
+        _column_4,
+        _column_5,
+        _column_6,
+        _column_2,
+        _column_3,
+        _column_10,
+        _column_11,
+        _column_8,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape4 lessons = Shape4(
+    source: i0.VersionedTable(
+      entityName: 'lessons',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(id)',
+        'CHECK(estimated_minutes BETWEEN 1 AND 240)',
+      ],
+      columns: [
+        _column_4,
+        _column_5,
+        _column_12,
+        _column_13,
+        _column_2,
+        _column_3,
+        _column_14,
+        _column_15,
+        _column_16,
+        _column_17,
+        _column_18,
+        _column_7,
+        _column_8,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape5 lessonContents = Shape5(
+    source: i0.VersionedTable(
+      entityName: 'lesson_contents',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(lesson_id, position)',
+        'CHECK(kind IN (\'explanation\', \'example\', \'commonMistake\'))',
+        'CHECK((kind = \'commonMistake\')=(incorrect_en IS NOT NULL))',
+      ],
+      columns: [
+        _column_19,
+        _column_20,
+        _column_21,
+        _column_22,
+        _column_23,
+        _column_24,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape6 vocabulary = Shape6(
+    source: i0.VersionedTable(
+      entityName: 'vocabulary',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(id)'],
+      columns: [
+        _column_4,
+        _column_5,
+        _column_6,
+        _column_25,
+        _column_26,
+        _column_27,
+        _column_28,
+        _column_29,
+        _column_30,
+        _column_8,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape7 vocabularyExamples = Shape7(
+    source: i0.VersionedTable(
+      entityName: 'vocabulary_examples',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(vocabulary_id, position)'],
+      columns: [_column_31, _column_20, _column_32, _column_33],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape8 vocabularyRelations = Shape8(
+    source: i0.VersionedTable(
+      entityName: 'vocabulary_relations',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(vocabulary_id, kind, term)',
+        'CHECK(kind IN (\'synonym\', \'antonym\'))',
+      ],
+      columns: [_column_31, _column_21, _column_34],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape9 lessonVocabulary = Shape9(
+    source: i0.VersionedTable(
+      entityName: 'lesson_vocabulary',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(lesson_id, vocabulary_id)'],
+      columns: [_column_19, _column_35, _column_20],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape10 exercises = Shape10(
+    source: i0.VersionedTable(
+      entityName: 'exercises',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(id)',
+        'CHECK(stage IN (\'practice\', \'assessment\'))',
+        'CHECK(type IN (\'multipleChoice\', \'fillBlank\'))',
+        'CHECK(skill IN (\'vocabulary\', \'grammar\', \'reading\', \'writing\', \'listening\', \'speaking\'))',
+      ],
+      columns: [
+        _column_4,
+        _column_5,
+        _column_36,
+        _column_37,
+        _column_38,
+        _column_39,
+        _column_40,
+        _column_41,
+        _column_42,
+        _column_43,
+        _column_7,
+        _column_8,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape11 exerciseOptions = Shape11(
+    source: i0.VersionedTable(
+      entityName: 'exercise_options',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(exercise_id, position)'],
+      columns: [_column_44, _column_20, _column_45, _column_46],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape12 audioAssets = Shape12(
+    source: i0.VersionedTable(
+      entityName: 'audio_assets',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(id)',
+        'CHECK(relative_path <> \'\' AND relative_path NOT LIKE \'/%\' AND instr(relative_path, \'..\') = 0 AND instr(relative_path, \':\') = 0)',
+      ],
+      columns: [
+        _column_4,
+        _column_5,
+        _column_47,
+        _column_48,
+        _column_49,
+        _column_8,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape13 readingPassages = Shape13(
+    source: i0.VersionedTable(
+      entityName: 'reading_passages',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(id)'],
+      columns: [
+        _column_4,
+        _column_5,
+        _column_6,
+        _column_50,
+        _column_2,
+        _column_51,
+        _column_8,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape14 userProfiles = Shape14(
+    source: i0.VersionedTable(
+      entityName: 'user_profiles',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['CHECK(length(trim(display_name)) BETWEEN 1 AND 50)'],
+      columns: [
+        _column_52,
+        _column_53,
+        _column_54,
+        _column_55,
+        _column_56,
+        _column_57,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape15 userLearningPreferences = Shape15(
+    source: i0.VersionedTable(
+      entityName: 'user_learning_preferences',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(profile_id)',
+        'CHECK(daily_study_minutes BETWEEN 5 AND 180)',
+      ],
+      columns: [_column_58, _column_59, _column_57],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape16 userLearningGoals = Shape16(
+    source: i0.VersionedTable(
+      entityName: 'user_learning_goals',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(profile_id, goal)'],
+      columns: [_column_58, _column_60, _column_56],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape17 userLessonProgress = Shape17(
+    source: i0.VersionedTable(
+      entityName: 'user_lesson_progress',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(profile_id, lesson_id)',
+        'CHECK(status IN (\'inProgress\', \'completed\'))',
+        'CHECK(best_score_percent BETWEEN 0 AND 100)',
+        'CHECK((status = \'completed\')=(completed_at IS NOT NULL))',
+      ],
+      columns: [
+        _column_58,
+        _column_36,
+        _column_61,
+        _column_62,
+        _column_63,
+        _column_64,
+        _column_57,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape18 learningSessions = Shape18(
+    source: i0.VersionedTable(
+      entityName: 'learning_sessions',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'CHECK(active_seconds >= 0)',
+        'CHECK(local_date GLOB \'[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]\')',
+      ],
+      columns: [
+        _column_52,
+        _column_58,
+        _column_65,
+        _column_63,
+        _column_66,
+        _column_67,
+        _column_68,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape19 userAnswers = Shape19(
+    source: i0.VersionedTable(
+      entityName: 'user_answers',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [],
+      columns: [
+        _column_52,
+        _column_58,
+        _column_69,
+        _column_70,
+        _column_45,
+        _column_46,
+        _column_71,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape20 dailyLearningGoals = Shape20(
+    source: i0.VersionedTable(
+      entityName: 'daily_learning_goals',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(profile_id, local_date)',
+        'CHECK(target_minutes > 0 AND achieved_seconds >= 0)',
+        'CHECK(local_date GLOB \'[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]\')',
+      ],
+      columns: [_column_58, _column_68, _column_72, _column_73],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape21 dailyChallenges = Shape21(
+    source: i0.VersionedTable(
+      entityName: 'daily_challenges',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(profile_id, local_date, kind)',
+        'CHECK(local_date GLOB \'[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]\')',
+      ],
+      columns: [_column_58, _column_68, _column_21, _column_64],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape22 userVocabulary = Shape22(
+    source: i0.VersionedTable(
+      entityName: 'user_vocabulary',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['UNIQUE(profile_id, vocabulary_id)'],
+      columns: [
+        _column_52,
+        _column_58,
+        _column_35,
+        _column_74,
+        _column_75,
+        _column_76,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape41 vocabularyReviewSchedule = Shape41(
+    source: i0.VersionedTable(
+      entityName: 'vocabulary_review_schedule',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(user_vocabulary_id)',
+        'CHECK(state IN (\'new\', \'learning\', \'review\', \'relearning\'))',
+        'CHECK(stability > 0)',
+        'CHECK(difficulty BETWEEN 1 AND 10)',
+        'CHECK(repetitions >= 0 AND lapses >= 0)',
+      ],
+      columns: [
+        _column_77,
+        _column_78,
+        _column_79,
+        _column_80,
+        _column_81,
+        _column_82,
+        _column_83,
+        _column_84,
+        _column_139,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape24 vocabularyReviewHistory = Shape24(
+    source: i0.VersionedTable(
+      entityName: 'vocabulary_review_history',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['CHECK(rating BETWEEN 1 AND 4)'],
+      columns: [
+        _column_52,
+        _column_77,
+        _column_85,
+        _column_86,
+        _column_87,
+        _column_88,
+        _column_89,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape25 conversationScenarios = Shape25(
+    source: i0.VersionedTable(
+      entityName: 'conversation_scenarios',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(id)'],
+      columns: [
+        _column_4,
+        _column_5,
+        _column_6,
+        _column_30,
+        _column_2,
+        _column_3,
+        _column_40,
+        _column_8,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape26 speakingSessions = Shape26(
+    source: i0.VersionedTable(
+      entityName: 'speaking_sessions',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'CHECK(mode IN (\'speaking\', \'shadowing\', \'conversation\'))',
+        'CHECK(duration_seconds >= 0)',
+      ],
+      columns: [
+        _column_52,
+        _column_58,
+        _column_90,
+        _column_91,
+        _column_63,
+        _column_92,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape27 speakingAttempts = Shape27(
+    source: i0.VersionedTable(
+      entityName: 'speaking_attempts',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [],
+      columns: [
+        _column_52,
+        _column_93,
+        _column_94,
+        _column_95,
+        _column_96,
+        _column_56,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape28 pronunciationResults = Shape28(
+    source: i0.VersionedTable(
+      entityName: 'pronunciation_results',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'CHECK(method IN (\'transcriptWordMatch\'))',
+        'CHECK(matched_words >= 0 AND matched_words <= expected_words)',
+      ],
+      columns: [_column_52, _column_97, _column_98, _column_99, _column_100],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape29 writingSubmissions = Shape29(
+    source: i0.VersionedTable(
+      entityName: 'writing_submissions',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'CHECK(kind IN (\'sentence\', \'paragraph\', \'story\', \'email\', \'professional\'))',
+      ],
+      columns: [
+        _column_52,
+        _column_58,
+        _column_21,
+        _column_101,
+        _column_56,
+        _column_57,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape30 writingCorrections = Shape30(
+    source: i0.VersionedTable(
+      entityName: 'writing_corrections',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'CHECK(start_offset >= 0 AND end_offset >= start_offset)',
+      ],
+      columns: [
+        _column_52,
+        _column_102,
+        _column_103,
+        _column_104,
+        _column_105,
+        _column_106,
+        _column_107,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape31 mistakeNotebook = Shape31(
+    source: i0.VersionedTable(
+      entityName: 'mistake_notebook',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['CHECK(occurrences >= 1)'],
+      columns: [
+        _column_52,
+        _column_58,
+        _column_50,
+        _column_108,
+        _column_109,
+        _column_110,
+        _column_30,
+        _column_106,
+        _column_111,
+        _column_112,
+        _column_113,
+        _column_114,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape32 userSkillScores = Shape32(
+    source: i0.VersionedTable(
+      entityName: 'user_skill_scores',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(profile_id, skill)',
+        'CHECK(score BETWEEN 0 AND 1 AND evidence_count >= 0)',
+      ],
+      columns: [_column_58, _column_39, _column_115, _column_116, _column_57],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape33 userWeakTopics = Shape33(
+    source: i0.VersionedTable(
+      entityName: 'user_weak_topics',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(profile_id, grammar_topic_id)',
+        'CHECK(weakness BETWEEN 0 AND 1)',
+      ],
+      columns: [_column_58, _column_117, _column_118, _column_119],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape34 learningRecommendations = Shape34(
+    source: i0.VersionedTable(
+      entityName: 'learning_recommendations',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [],
+      columns: [
+        _column_52,
+        _column_58,
+        _column_21,
+        _column_50,
+        _column_120,
+        _column_56,
+        _column_121,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape35 learningStreaks = Shape35(
+    source: i0.VersionedTable(
+      entityName: 'learning_streaks',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(profile_id)',
+        'CHECK(current_days >= 0 AND longest_days >= current_days)',
+      ],
+      columns: [_column_58, _column_122, _column_123, _column_124],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape36 userAchievements = Shape36(
+    source: i0.VersionedTable(
+      entityName: 'user_achievements',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(profile_id, achievement_code)'],
+      columns: [_column_58, _column_125, _column_126],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape37 userXpHistory = Shape37(
+    source: i0.VersionedTable(
+      entityName: 'user_xp_history',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['UNIQUE(profile_id, source_key)', 'CHECK(points > 0)'],
+      columns: [
+        _column_52,
+        _column_58,
+        _column_127,
+        _column_128,
+        _column_129,
+        _column_126,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape38 appSettings = Shape38(
+    source: i0.VersionedTable(
+      entityName: 'app_settings',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY("key")'],
+      columns: [_column_130, _column_131, _column_57],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape39 contentVersions = Shape39(
+    source: i0.VersionedTable(
+      entityName: 'content_versions',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY(pack_id)', 'CHECK(version >= 1)'],
+      columns: [_column_5, _column_132, _column_133],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape40 downloadedContent = Shape40(
+    source: i0.VersionedTable(
+      entityName: 'downloaded_content',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: [
+        'PRIMARY KEY(content_key)',
+        'CHECK(size_bytes >= 0)',
+        'CHECK(relative_path <> \'\' AND relative_path NOT LIKE \'/%\' AND instr(relative_path, \'..\') = 0 AND instr(relative_path, \':\') = 0)',
+      ],
+      columns: [
+        _column_134,
+        _column_135,
+        _column_136,
+        _column_137,
+        _column_138,
+      ],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  late final Shape38 databaseMetadata = Shape38(
+    source: i0.VersionedTable(
+      entityName: 'database_metadata',
+      withoutRowId: false,
+      isStrict: false,
+      tableConstraints: ['PRIMARY KEY("key")'],
+      columns: [_column_130, _column_131, _column_57],
+      attachedDatabase: database,
+    ),
+    alias: null,
+  );
+  final i1.Index idxCoursesLevel = i1.Index(
+    'idx_courses_level',
+    'CREATE INDEX idx_courses_level ON courses (level_code, sort_order)',
+  );
+  final i1.Index idxModulesCourse = i1.Index(
+    'idx_modules_course',
+    'CREATE INDEX idx_modules_course ON modules (course_id, sort_order)',
+  );
+  final i1.Index idxGrammarTopicsLevel = i1.Index(
+    'idx_grammar_topics_level',
+    'CREATE INDEX idx_grammar_topics_level ON grammar_topics (level_code)',
+  );
+  final i1.Index idxLessonsModule = i1.Index(
+    'idx_lessons_module',
+    'CREATE INDEX idx_lessons_module ON lessons (module_id, sort_order)',
+  );
+  final i1.Index idxLessonsGrammarTopic = i1.Index(
+    'idx_lessons_grammar_topic',
+    'CREATE INDEX idx_lessons_grammar_topic ON lessons (grammar_topic_id)',
+  );
+  final i1.Index idxVocabularyWord = i1.Index(
+    'idx_vocabulary_word',
+    'CREATE INDEX idx_vocabulary_word ON vocabulary (word)',
+  );
+  final i1.Index idxVocabularyLevelCategory = i1.Index(
+    'idx_vocabulary_level_category',
+    'CREATE INDEX idx_vocabulary_level_category ON vocabulary (level_code, category)',
+  );
+  final i1.Index idxLessonVocabularyWord = i1.Index(
+    'idx_lesson_vocabulary_word',
+    'CREATE INDEX idx_lesson_vocabulary_word ON lesson_vocabulary (vocabulary_id)',
+  );
+  final i1.Index idxExercisesLesson = i1.Index(
+    'idx_exercises_lesson',
+    'CREATE INDEX idx_exercises_lesson ON exercises (lesson_id, stage, sort_order)',
+  );
+  final i1.Index idxReadingPassagesLesson = i1.Index(
+    'idx_reading_passages_lesson',
+    'CREATE INDEX idx_reading_passages_lesson ON reading_passages (lesson_id)',
+  );
+  final i1.Index idxLessonProgressLesson = i1.Index(
+    'idx_lesson_progress_lesson',
+    'CREATE INDEX idx_lesson_progress_lesson ON user_lesson_progress (lesson_id)',
+  );
+  final i1.Index idxLearningSessionsProfile = i1.Index(
+    'idx_learning_sessions_profile',
+    'CREATE INDEX idx_learning_sessions_profile ON learning_sessions (profile_id, started_at)',
+  );
+  final i1.Index idxUserAnswersProfileTime = i1.Index(
+    'idx_user_answers_profile_time',
+    'CREATE INDEX idx_user_answers_profile_time ON user_answers (profile_id, answered_at)',
+  );
+  final i1.Index idxUserAnswersExercise = i1.Index(
+    'idx_user_answers_exercise',
+    'CREATE INDEX idx_user_answers_exercise ON user_answers (exercise_id)',
+  );
+  final i1.Index idxUserAnswersSession = i1.Index(
+    'idx_user_answers_session',
+    'CREATE INDEX idx_user_answers_session ON user_answers (session_id)',
+  );
+  final i1.Index idxUserVocabularyWord = i1.Index(
+    'idx_user_vocabulary_word',
+    'CREATE INDEX idx_user_vocabulary_word ON user_vocabulary (vocabulary_id)',
+  );
+  final i1.Index idxReviewScheduleDue = i1.Index(
+    'idx_review_schedule_due',
+    'CREATE INDEX idx_review_schedule_due ON vocabulary_review_schedule (due_at)',
+  );
+  final i1.Index idxReviewHistoryWordTime = i1.Index(
+    'idx_review_history_word_time',
+    'CREATE INDEX idx_review_history_word_time ON vocabulary_review_history (user_vocabulary_id, reviewed_at)',
+  );
+  final i1.Index idxSpeakingSessionsProfile = i1.Index(
+    'idx_speaking_sessions_profile',
+    'CREATE INDEX idx_speaking_sessions_profile ON speaking_sessions (profile_id, started_at)',
+  );
+  final i1.Index idxSpeakingAttemptsSession = i1.Index(
+    'idx_speaking_attempts_session',
+    'CREATE INDEX idx_speaking_attempts_session ON speaking_attempts (session_id)',
+  );
+  final i1.Index idxPronunciationResultsAttempt = i1.Index(
+    'idx_pronunciation_results_attempt',
+    'CREATE INDEX idx_pronunciation_results_attempt ON pronunciation_results (attempt_id)',
+  );
+  final i1.Index idxWritingSubmissionsProfile = i1.Index(
+    'idx_writing_submissions_profile',
+    'CREATE INDEX idx_writing_submissions_profile ON writing_submissions (profile_id, created_at)',
+  );
+  final i1.Index idxWritingCorrectionsSubmission = i1.Index(
+    'idx_writing_corrections_submission',
+    'CREATE INDEX idx_writing_corrections_submission ON writing_corrections (submission_id)',
+  );
+  final i1.Index idxMistakesProfileResolved = i1.Index(
+    'idx_mistakes_profile_resolved',
+    'CREATE INDEX idx_mistakes_profile_resolved ON mistake_notebook (profile_id, resolved_at)',
+  );
+  final i1.Index idxMistakesLesson = i1.Index(
+    'idx_mistakes_lesson',
+    'CREATE INDEX idx_mistakes_lesson ON mistake_notebook (lesson_id)',
+  );
+  final i1.Index idxMistakesExercise = i1.Index(
+    'idx_mistakes_exercise',
+    'CREATE INDEX idx_mistakes_exercise ON mistake_notebook (exercise_id)',
+  );
+  final i1.Index idxWeakTopicsTopic = i1.Index(
+    'idx_weak_topics_topic',
+    'CREATE INDEX idx_weak_topics_topic ON user_weak_topics (grammar_topic_id)',
+  );
+  final i1.Index idxRecommendationsProfile = i1.Index(
+    'idx_recommendations_profile',
+    'CREATE INDEX idx_recommendations_profile ON learning_recommendations (profile_id, created_at)',
+  );
+  final i1.Index idxRecommendationsLesson = i1.Index(
+    'idx_recommendations_lesson',
+    'CREATE INDEX idx_recommendations_lesson ON learning_recommendations (lesson_id)',
+  );
+  final i1.Index idxXpProfileTime = i1.Index(
+    'idx_xp_profile_time',
+    'CREATE INDEX idx_xp_profile_time ON user_xp_history (profile_id, earned_at)',
+  );
+}
+
+class Shape41 extends i0.VersionedTable {
+  Shape41({required super.source, required super.alias}) : super.aliased();
+  i1.GeneratedColumn<int> get userVocabularyId =>
+      columnsByName['user_vocabulary_id']! as i1.GeneratedColumn<int>;
+  i1.GeneratedColumn<String> get state =>
+      columnsByName['state']! as i1.GeneratedColumn<String>;
+  i1.GeneratedColumn<double> get stability =>
+      columnsByName['stability']! as i1.GeneratedColumn<double>;
+  i1.GeneratedColumn<double> get difficulty =>
+      columnsByName['difficulty']! as i1.GeneratedColumn<double>;
+  i1.GeneratedColumn<int> get repetitions =>
+      columnsByName['repetitions']! as i1.GeneratedColumn<int>;
+  i1.GeneratedColumn<int> get lapses =>
+      columnsByName['lapses']! as i1.GeneratedColumn<int>;
+  i1.GeneratedColumn<String> get lastReviewedAt =>
+      columnsByName['last_reviewed_at']! as i1.GeneratedColumn<String>;
+  i1.GeneratedColumn<String> get dueAt =>
+      columnsByName['due_at']! as i1.GeneratedColumn<String>;
+  i1.GeneratedColumn<int> get step =>
+      columnsByName['step']! as i1.GeneratedColumn<int>;
+}
+
+i1.GeneratedColumn<int> _column_139(String aliasedName) =>
+    i1.GeneratedColumn<int>(
+      'step',
+      aliasedName,
+      true,
+      type: i1.DriftSqlType.int,
+      $customConstraints: 'NULL',
+    );
 i0.MigrationStepWithVersion migrationSteps({
   required Future<void> Function(i1.Migrator m, Schema2 schema) from1To2,
+  required Future<void> Function(i1.Migrator m, Schema3 schema) from2To3,
 }) {
   return (currentVersion, database) async {
     switch (currentVersion) {
@@ -2780,6 +3754,11 @@ i0.MigrationStepWithVersion migrationSteps({
         final migrator = i1.Migrator(database, schema);
         await from1To2(migrator, schema);
         return 2;
+      case 2:
+        final schema = Schema3(database: database);
+        final migrator = i1.Migrator(database, schema);
+        await from2To3(migrator, schema);
+        return 3;
       default:
         throw ArgumentError.value('Unknown migration from $currentVersion');
     }
@@ -2788,6 +3767,7 @@ i0.MigrationStepWithVersion migrationSteps({
 
 i1.OnUpgrade stepByStep({
   required Future<void> Function(i1.Migrator m, Schema2 schema) from1To2,
+  required Future<void> Function(i1.Migrator m, Schema3 schema) from2To3,
 }) => i0.VersionedSchema.stepByStepHelper(
-  step: migrationSteps(from1To2: from1To2),
+  step: migrationSteps(from1To2: from1To2, from2To3: from2To3),
 );

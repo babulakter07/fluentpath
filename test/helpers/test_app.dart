@@ -1,21 +1,73 @@
+import 'dart:io';
+
+import 'package:drift/native.dart';
 import 'package:fluentpath/app/app.dart';
-import 'package:fluentpath/core/database/database_metadata_repository.dart';
+import 'package:fluentpath/core/database/app_database.dart';
 import 'package:fluentpath/core/database/database_providers.dart';
+import 'package:fluentpath/core/speech/speech_output.dart';
+import 'package:fluentpath/features/content/data/content_importer.dart';
 import 'package:fluentpath/features/content/data/content_providers.dart';
 import 'package:fluentpath/features/content/domain/content_synchronizer.dart';
+import 'package:fluentpath/features/onboarding/data/placement_providers.dart';
+import 'package:fluentpath/features/profile/data/drift_profile_repository.dart';
 import 'package:fluentpath/features/settings/domain/app_settings.dart';
 import 'package:fluentpath/features/settings/domain/settings_repository.dart';
 import 'package:fluentpath/features/settings/presentation/settings_controller.dart';
+import 'package:fluentpath/features/speech_practice/data/speaking_providers.dart';
+import 'package:fluentpath/features/speech_practice/data/speech_input.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:mocktail/mocktail.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
-class MockDatabaseMetadataRepository extends Mock
-    implements DatabaseMetadataRepository {}
+import 'content_fixtures.dart';
+import 'database_fixtures.dart';
 
-/// Widget tests skip content import; it is covered by the content tests.
-class NoOpContentSynchronizer implements ContentSynchronizer {
+class _BundledContent implements ContentSynchronizer {
+  _BundledContent(this._db);
+
+  final AppDatabase _db;
+
   @override
-  Future<void> synchronize() async {}
+  Future<void> synchronize() =>
+      ContentImporter(_db).importPacks(bundledPacks());
+}
+
+class FakeSpeechOutput implements SpeechOutput {
+  final List<String> spoken = [];
+  bool available = true;
+
+  @override
+  Future<bool> speak(String text, {bool slow = false}) async {
+    if (available) spoken.add(text);
+    return available;
+  }
+
+  @override
+  Future<void> stop() async {}
+}
+
+/// "Hears" [transcript] and finishes immediately.
+class FakeSpeechInput implements SpeechInput {
+  bool available = true;
+  String transcript = '';
+
+  @override
+  Future<bool> prepare() async => available;
+
+  @override
+  Future<void> listen({
+    required void Function(String text) onText,
+    required void Function() onDone,
+  }) async {
+    onText(transcript);
+    onDone();
+  }
+
+  @override
+  Future<void> stop() async {}
+
+  @override
+  Future<void> cancel() async {}
 }
 
 class InMemorySettingsRepository implements SettingsRepository {
@@ -40,31 +92,67 @@ class InMemorySettingsRepository implements SettingsRepository {
   }
 }
 
+/// A bottom navigation destination.
+Finder tab(String label) =>
+    find.descendant(of: find.byType(NavigationBar), matching: find.text(label));
+
 const englishSettings = AppSettings(
   explanationLanguage: ExplanationLanguage.english,
 );
 
-MockDatabaseMetadataRepository workingMetadataRepository() {
-  final repository = MockDatabaseMetadataRepository();
-  when(() => repository.recordLaunch(any())).thenAnswer((_) async {});
-  return repository;
+/// The real app over an in-memory database with the bundled content. Only
+/// device services are faked.
+class TestApp {
+  TestApp({InMemorySettingsRepository? settings})
+    : settings = settings ?? InMemorySettingsRepository(englishSettings);
+
+  final InMemorySettingsRepository settings;
+  final AppDatabase db = AppDatabase(NativeDatabase.memory());
+  final FakeSpeechOutput speech = FakeSpeechOutput();
+  final FakeSpeechInput microphone = FakeSpeechInput();
+
+  /// Fails startup this many times.
+  int startupFailures = 0;
+
+  Future<void> pump(WidgetTester tester, {bool withProfile = true}) async {
+    addTearDown(db.close);
+    if (withProfile) {
+      await ContentImporter(db).importPacks(bundledPacks());
+      await DriftProfileRepository(db).create(newLearner);
+    }
+    final content = _BundledContent(db);
+    await tester.pumpWidget(
+      ProviderScope(
+        retry: (_, _) => null,
+        overrides: [
+          settingsRepositoryProvider.overrideWithValue(settings),
+          appDatabaseProvider.overrideWithValue(db),
+          contentSynchronizerProvider.overrideWithValue(
+            _Flaky(content, () => startupFailures-- > 0),
+          ),
+          placementBandsProvider.overrideWith(
+            (ref) =>
+                parsePlacement(File(placementAssetPath).readAsStringSync()),
+          ),
+          speechOutputProvider.overrideWithValue(speech),
+          speechInputProvider.overrideWithValue(microphone),
+        ],
+        child: const FluentPathApp(),
+      ),
+    );
+    await tester.pumpAndSettle();
+  }
 }
 
-ProviderScope buildTestApp({
-  InMemorySettingsRepository? settings,
-  DatabaseMetadataRepository? metadata,
-}) {
-  return ProviderScope(
-    retry: (_, _) => null,
-    overrides: [
-      contentSynchronizerProvider.overrideWithValue(NoOpContentSynchronizer()),
-      settingsRepositoryProvider.overrideWithValue(
-        settings ?? InMemorySettingsRepository(englishSettings),
-      ),
-      databaseMetadataRepositoryProvider.overrideWithValue(
-        metadata ?? workingMetadataRepository(),
-      ),
-    ],
-    child: const FluentPathApp(),
-  );
+class _Flaky implements ContentSynchronizer {
+  _Flaky(this._inner, this._shouldFail);
+
+  final ContentSynchronizer _inner;
+  final bool Function() _shouldFail;
+
+  @override
+  Future<void> synchronize() async {
+    if (_shouldFail()) throw StateError('cannot prepare');
+    await _inner.synchronize();
+  }
 }

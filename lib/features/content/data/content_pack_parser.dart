@@ -61,6 +61,21 @@ class ContentPackParser {
     );
   }
 
+  /// Parses groups of questions keyed by level, used by the placement test.
+  List<(String, List<Exercise>)> parseQuestionBands(
+    String source, {
+    required String sourceName,
+  }) {
+    final root = _Node(jsonDecode(source), sourceName);
+    return [
+      for (final band in root.list('bands'))
+        (
+          band.string('levelCode'),
+          [for (final item in band.list('questions')) _exercise(item)],
+        ),
+    ];
+  }
+
   VocabularyEntry _word(_Node node) => VocabularyEntry(
     id: node.string('id'),
     word: node.string('word'),

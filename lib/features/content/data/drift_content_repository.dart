@@ -128,28 +128,7 @@ class DriftContentRepository implements ContentRepository {
 
       List<Exercise> stage(ExerciseStage wanted) => [
         for (final exercise in exercises)
-          if (exercise.stage == wanted.name)
-            Exercise(
-              id: exercise.id,
-              type: ExerciseType.values.byName(exercise.type),
-              skill: Skill.values.byName(exercise.skill),
-              prompt: LocalizedText(
-                en: exercise.promptEn,
-                bn: exercise.promptBn,
-              ),
-              explanation: LocalizedText(
-                en: exercise.explanationEn,
-                bn: exercise.explanationBn,
-              ),
-              options: [
-                for (final option in options)
-                  if (option.exerciseId == exercise.id)
-                    AnswerOption(
-                      answer: option.answer,
-                      isCorrect: option.isCorrect,
-                    ),
-              ],
-            ),
+          if (exercise.stage == wanted.name) _exercise(exercise, options),
       ];
 
       return LessonDetail(
@@ -182,6 +161,81 @@ class DriftContentRepository implements ContentRepository {
         ],
       );
     });
+  }
+
+  Exercise _exercise(ExerciseRow row, List<ExerciseOptionRow> options) =>
+      Exercise(
+        id: row.id,
+        type: ExerciseType.values.byName(row.type),
+        skill: Skill.values.byName(row.skill),
+        prompt: LocalizedText(en: row.promptEn, bn: row.promptBn),
+        explanation: LocalizedText(
+          en: row.explanationEn,
+          bn: row.explanationBn,
+        ),
+        options: [
+          for (final option in options)
+            if (option.exerciseId == row.id)
+              AnswerOption(answer: option.answer, isCorrect: option.isCorrect),
+        ],
+      );
+
+  @override
+  Future<Map<String, ExerciseRef>> exercisesByIds(List<String> ids) async {
+    if (ids.isEmpty) return const {};
+    final rows = await (_db.select(
+      _db.exercises,
+    )..where((row) => row.id.isIn(ids) & row.isRetired.not())).get();
+    final options =
+        await (_db.select(_db.exerciseOptions)
+              ..where((row) => row.exerciseId.isIn(ids))
+              ..orderBy([(row) => OrderingTerm.asc(row.position)]))
+            .get();
+    return {
+      for (final row in rows)
+        row.id: ExerciseRef(
+          lessonId: row.lessonId,
+          exercise: _exercise(row, options),
+        ),
+    };
+  }
+
+  @override
+  Future<List<VocabularyEntry>> vocabularyByIds(List<String> ids) async {
+    if (ids.isEmpty) return const [];
+    final query = _db.select(_db.vocabulary)
+      ..where((row) => row.id.isIn(ids) & row.isRetired.not());
+    return _entries(await query.get());
+  }
+
+  @override
+  Future<List<GrammarTopic>> grammarTopics() async {
+    final topics =
+        await (_db.select(_db.grammarTopics)
+              ..where((row) => row.isRetired.not())
+              ..orderBy([
+                (row) => OrderingTerm.asc(row.levelCode),
+                (row) => OrderingTerm.asc(row.id),
+              ]))
+            .get();
+    final lessons =
+        await (_db.select(_db.lessons)..where(
+              (row) => row.isRetired.not() & row.grammarTopicId.isNotNull(),
+            ))
+            .get();
+    return [
+      for (final topic in topics)
+        GrammarTopic(
+          id: topic.id,
+          levelCode: topic.levelCode,
+          title: LocalizedText(en: topic.titleEn, bn: topic.titleBn),
+          summary: LocalizedText(en: topic.summaryEn, bn: topic.summaryBn),
+          lessonIds: [
+            for (final lesson in lessons)
+              if (lesson.grammarTopicId == topic.id) lesson.id,
+          ],
+        ),
+    ];
   }
 
   @override

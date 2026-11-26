@@ -84,6 +84,58 @@ class DriftProfileRepository implements ProfileRepository {
   }
 
   @override
+  Future<void> setLevel(int profileId, String levelCode) async {
+    await (_db.update(
+      _db.userProfiles,
+    )..where((row) => row.id.equals(profileId))).write(
+      UserProfilesCompanion(
+        currentLevelCode: Value(levelCode),
+        updatedAt: Value(_clock().toUtc()),
+      ),
+    );
+  }
+
+  @override
+  Future<void> updatePreferences(
+    int profileId, {
+    required int dailyStudyMinutes,
+    required Set<LearningGoal> goals,
+  }) {
+    final problems = NewLearnerProfile(
+      displayName: 'valid',
+      levelCode: 'A0',
+      dailyStudyMinutes: dailyStudyMinutes,
+      goals: goals,
+    ).validate();
+    if (problems.isNotEmpty) return Future.error(InvalidProfile(problems));
+    final now = _clock().toUtc();
+    return _db.transaction(() async {
+      await (_db.update(
+        _db.userLearningPreferences,
+      )..where((row) => row.profileId.equals(profileId))).write(
+        UserLearningPreferencesCompanion(
+          dailyStudyMinutes: Value(dailyStudyMinutes),
+          updatedAt: Value(now),
+        ),
+      );
+      await (_db.delete(
+        _db.userLearningGoals,
+      )..where((row) => row.profileId.equals(profileId))).go();
+      for (final goal in goals) {
+        await _db
+            .into(_db.userLearningGoals)
+            .insert(
+              UserLearningGoalsCompanion.insert(
+                profileId: profileId,
+                goal: goal.name,
+                createdAt: now,
+              ),
+            );
+      }
+    });
+  }
+
+  @override
   Future<void> delete(int profileId) async {
     await (_db.delete(
       _db.userProfiles,

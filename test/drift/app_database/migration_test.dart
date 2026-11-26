@@ -1,4 +1,4 @@
-import 'package:drift/drift.dart';
+import 'package:drift/drift.dart' hide isNotNull, isNull;
 import 'package:drift/native.dart';
 import 'package:drift_dev/api/migrations_native.dart';
 import 'package:fluentpath/core/database/app_database.dart';
@@ -60,6 +60,33 @@ void main() {
       // v1 created this table, with the same definition in both.
       expect(upgradedSql[name], freshSql[name], reason: name);
     }
+  });
+
+  test('migrating from v2 to v3 keeps review schedules', () async {
+    final schema = await verifier.schemaAt(2);
+    const at = '2026-01-02T03:04:05.000Z';
+    for (final sql in [
+      "INSERT INTO learning_levels VALUES ('A1', 1, 'a', 'b')",
+      'INSERT INTO vocabulary (id, pack_id, level_code, word, '
+          'part_of_speech, ipa, definition_en, meaning_bn, category) '
+          "VALUES ('w', 'p', 'A1', 'w', 'noun', 'w', 'd', 'm', 'c')",
+      'INSERT INTO user_profiles (id, display_name, current_level_code, '
+          "created_at, updated_at) VALUES (1, 'n', 'A1', '$at', '$at')",
+      'INSERT INTO user_vocabulary (id, profile_id, vocabulary_id, added_at) '
+          "VALUES (1, 1, 'w', '$at')",
+      'INSERT INTO vocabulary_review_schedule (user_vocabulary_id, state, '
+          "stability, repetitions, due_at) VALUES (1, 'review', 9.5, 4, '$at')",
+    ]) {
+      schema.rawDatabase.execute(sql);
+    }
+
+    final db = AppDatabase(schema.newConnection());
+    addTearDown(db.close);
+    await verifier.migrateAndValidate(db, 3);
+
+    final row = (await db.select(db.vocabularyReviewSchedule).get()).single;
+    expect((row.state, row.stability, row.repetitions), ('review', 9.5, 4));
+    expect(row.step, isNull);
   });
 
   test('migrating from v1 to v2 keeps existing rows', () async {

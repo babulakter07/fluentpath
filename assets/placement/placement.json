@@ -1,0 +1,570 @@
+{
+    "formatVersion":  1,
+    "bands":  [
+                  {
+                      "levelCode":  "A1",
+                      "questions":  [
+                                        {
+                                            "id":  "placement-a1-1",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "She ___ a teacher.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: is",
+                                                                "bn":  "উত্তর: is"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "is",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "are",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "am",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-a1-2",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "We ___ in Dhaka.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: live",
+                                                                "bn":  "উত্তর: live"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "live",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "lives",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "living",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-a1-3",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "There ___ two books on the table.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: are",
+                                                                "bn":  "উত্তর: are"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "are",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "is",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "am",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-a1-4",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "What is the opposite of \"big\"?",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: small",
+                                                                "bn":  "উত্তর: small"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "small",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "long",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "new",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        }
+                                    ]
+                  },
+                  {
+                      "levelCode":  "A2",
+                      "questions":  [
+                                        {
+                                            "id":  "placement-a2-5",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "I ___ my homework last night.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: finished",
+                                                                "bn":  "উত্তর: finished"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "finished",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "finish",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "have finish",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-a2-6",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "This bag is ___ than that one.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: cheaper",
+                                                                "bn":  "উত্তর: cheaper"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "cheaper",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "more cheap",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "cheapest",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-a2-7",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "Look! It ___ now.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: is raining",
+                                                                "bn":  "উত্তর: is raining"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "is raining",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "rains",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "rained",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-a2-8",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "How ___ water do you drink every day?",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: much",
+                                                                "bn":  "উত্তর: much"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "much",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "many",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "few",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        }
+                                    ]
+                  },
+                  {
+                      "levelCode":  "B1",
+                      "questions":  [
+                                        {
+                                            "id":  "placement-b1-9",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "I have known her ___ five years.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: for",
+                                                                "bn":  "উত্তর: for"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "for",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "since",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "from",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-b1-10",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "If it rains tomorrow, we ___ at home.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: will stay",
+                                                                "bn":  "উত্তর: will stay"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "will stay",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "would stayed",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "stayed",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-b1-11",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "The report ___ by the manager yesterday.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: was approved",
+                                                                "bn":  "উত্তর: was approved"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "was approved",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "approved",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "has approve",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-b1-12",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "He asked me where ___.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: I worked",
+                                                                "bn":  "উত্তর: I worked"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "I worked",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "did I work",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "do I work",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        }
+                                    ]
+                  },
+                  {
+                      "levelCode":  "B2",
+                      "questions":  [
+                                        {
+                                            "id":  "placement-b2-13",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "By the time we arrived, the meeting ___.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: had already started",
+                                                                "bn":  "উত্তর: had already started"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "had already started",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "has already started",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "already starts",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-b2-14",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "If I ___ more time, I would learn another language.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: had",
+                                                                "bn":  "উত্তর: had"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "had",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "have",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "will have",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-b2-15",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "She suggested ___ the launch until Monday.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: delaying",
+                                                                "bn":  "উত্তর: delaying"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "delaying",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "to delay",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "delay",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-b2-16",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "___ the heavy traffic, we arrived on time.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: Despite",
+                                                                "bn":  "উত্তর: Despite"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "Despite",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "Although",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "However",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        }
+                                    ]
+                  },
+                  {
+                      "levelCode":  "C1",
+                      "questions":  [
+                                        {
+                                            "id":  "placement-c1-17",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "Not only ___ the deadline, but they also exceeded the target.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: did they meet",
+                                                                "bn":  "উত্তর: did they meet"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "did they meet",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "they met",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "they did meet",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-c1-18",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "It is essential that every user ___ informed.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: be",
+                                                                "bn":  "উত্তর: be"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "be",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "will be",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "being",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-c1-19",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "Had we known about the risk, we ___ differently.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: would have acted",
+                                                                "bn":  "উত্তর: would have acted"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "would have acted",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "will act",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "had acted",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        },
+                                        {
+                                            "id":  "placement-c1-20",
+                                            "type":  "multipleChoice",
+                                            "skill":  "grammar",
+                                            "prompt":  {
+                                                           "en":  "The findings should be treated with caution, ___ the small sample size.",
+                                                           "bn":  "সঠিক উত্তরটি বেছে নিন।"
+                                                       },
+                                            "explanation":  {
+                                                                "en":  "Answer: given",
+                                                                "bn":  "উত্তর: given"
+                                                            },
+                                            "options":  [
+                                                            {
+                                                                "text":  "given",
+                                                                "correct":  true
+                                                            },
+                                                            {
+                                                                "text":  "provided",
+                                                                "correct":  false
+                                                            },
+                                                            {
+                                                                "text":  "granted that",
+                                                                "correct":  false
+                                                            }
+                                                        ]
+                                        }
+                                    ]
+                  }
+              ]
+}

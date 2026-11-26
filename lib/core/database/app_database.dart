@@ -84,7 +84,7 @@ class AppDatabase extends _$AppDatabase {
   static const String fileName = 'fluentpath';
 
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -110,6 +110,12 @@ class AppDatabase extends _$AppDatabase {
         if (entity.entityName == schema.databaseMetadata.entityName) continue;
         await m.create(entity);
       }
+    },
+    from2To3: (m, schema) async {
+      await m.addColumn(
+        schema.vocabularyReviewSchedule,
+        schema.vocabularyReviewSchedule.step,
+      );
     },
   );
 }

@@ -4,11 +4,26 @@
 
 An offline-first English learning app, with Bangla or English explanations.
 
-**Status: Phase 2 (database foundation).** The app has its navigation shell,
-design system, localization, settings, database schema, repositories and a small
-set of starter content that is imported on launch. **No learning screens exist
-yet.** The app has not yet been launched on an Android device, and the starter
-content has not had human language review.
+**Status: core learning works; several modules are still missing.**
+
+| Area | State |
+|---|---|
+| Onboarding, placement estimate, learner profile | Built |
+| Home dashboard, recommendations, streak, XP, badges | Built |
+| Lessons, grammar topics, quizzes, level locking | Built |
+| Vocabulary search, notebook, FSRS flashcards | Built |
+| Mistake notebook, statistics, 7-day chart | Built |
+| Listening (dictation with device text-to-speech) | Built; needs device testing |
+| Speaking and shadowing (device speech recognition) | Built; needs device testing |
+| Daily challenge | Quiz only |
+| Voice recording, recorded audio lessons | Not built |
+| Writing studio, Career English, conversation practice | Not built |
+| AI tutor | Not built (tab says so) |
+| Reminders and notifications | Not built |
+| Backup and restore | Not built |
+| App icon, splash screen, release signing | Not built |
+
+Content is small (one lesson per level) and has not had human language review.
 
 ## Requirements
 

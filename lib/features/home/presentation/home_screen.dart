@@ -1,49 +1,198 @@
 import 'package:fluentpath/core/design_system/design_system.dart';
+import 'package:fluentpath/core/state/learner_data_revision.dart';
+import 'package:fluentpath/features/content/presentation/content_widgets.dart';
+import 'package:fluentpath/features/home/presentation/dashboard.dart';
+import 'package:fluentpath/features/profile/data/profile_providers.dart';
+import 'package:fluentpath/features/progress/domain/recommendation_engine.dart';
+import 'package:fluentpath/features/progress/domain/study_rules.dart';
+import 'package:fluentpath/features/progress/presentation/labels.dart';
 import 'package:fluentpath/l10n/generated/app_localizations.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// Phase 1 shell. The dashboard arrives in Phase 3; no sample data is shown.
-class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
+class HomeActions {
+  const HomeActions({
+    required this.openLesson,
+    required this.openReview,
+    required this.openMistakes,
+    required this.openListening,
+    required this.openPractice,
+  });
+
+  final ValueChanged<String> openLesson;
+  final VoidCallback openReview;
+  final VoidCallback openMistakes;
+  final VoidCallback openListening;
+  final VoidCallback openPractice;
+}
+
+class HomeScreen extends ConsumerWidget {
+  const HomeScreen({required this.actions, super.key});
+
+  final HomeActions actions;
 
   @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
-    final theme = Theme.of(context);
-
+  Widget build(BuildContext context, WidgetRef ref) {
     return Scaffold(
       appBar: AppBar(title: const Text('FluentPath')),
-      body: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(
-            maxWidth: AppSpacing.maxContentWidth,
-          ),
-          child: ListView(
-            padding: const EdgeInsets.all(AppSpacing.md),
+      body: AppAsyncView(
+        value: ref.watch(dashboardProvider),
+        onRetry: () => ref.invalidate(dashboardProvider),
+        builder: (data) => _content(context, ref, data),
+      ),
+    );
+  }
+
+  Widget _content(BuildContext context, WidgetRef ref, Dashboard data) {
+    final l10n = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    final goalSeconds = data.profile.dailyStudyMinutes * 60;
+    final next = data.recommendations
+        .where(
+          (item) =>
+              item.kind == RecommendationKind.continueLesson ||
+              item.kind == RecommendationKind.nextLesson,
+        )
+        .firstOrNull;
+    final nextLesson = data.lessonById(next?.lessonId);
+    final word = data.wordOfTheDay;
+
+    return AppPage(
+      children: [
+        Text(
+          l10n.greeting(data.profile.displayName),
+          style: theme.textTheme.headlineMedium,
+        ),
+        Text(l10n.currentLevel(data.profile.levelCode)),
+        const SizedBox(height: AppSpacing.md),
+        AppCard(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              AppCard(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      l10n.homeWelcomeTitle,
-                      style: theme.textTheme.headlineMedium,
-                    ),
-                    const SizedBox(height: AppSpacing.sm),
-                    Text(l10n.tagline, style: theme.textTheme.bodyLarge),
-                  ],
+              Text(l10n.todayGoal, style: theme.textTheme.titleMedium),
+              const SizedBox(height: AppSpacing.sm),
+              AppProgressIndicator(
+                value: data.todaySeconds / goalSeconds,
+                semanticsLabel: l10n.todayGoal,
+              ),
+              const SizedBox(height: AppSpacing.sm),
+              Text(
+                l10n.goalProgress(
+                  data.todaySeconds ~/ 60,
+                  data.profile.dailyStudyMinutes,
                 ),
               ),
-              const SizedBox(height: AppSpacing.lg),
-              AppEmptyState(
-                icon: Icons.route_outlined,
-                title: l10n.homeEmptyTitle,
-                message: l10n.homeEmptyMessage,
-              ),
+              Text('${l10n.streakDays(data.streakDays)} · ${data.xp} XP'),
             ],
           ),
         ),
-      ),
+        if (data.canAdvance) ...[
+          const SizedBox(height: AppSpacing.md),
+          AppCard(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(l10n.levelReady(data.profile.levelCode)),
+                const SizedBox(height: AppSpacing.sm),
+                AppButton(
+                  label: l10n.levelUp(
+                    LevelProgression.nextLevel(data.profile.levelCode)!,
+                  ),
+                  onPressed: () async {
+                    await ref
+                        .read(profileRepositoryProvider)
+                        .setLevel(
+                          data.profile.id,
+                          LevelProgression.nextLevel(data.profile.levelCode)!,
+                        );
+                    ref.read(learnerDataRevisionProvider.notifier).bump();
+                  },
+                ),
+              ],
+            ),
+          ),
+        ],
+        if (nextLesson != null) ...[
+          AppSectionTitle(l10n.continueLearning),
+          AppCard(
+            onTap: () => actions.openLesson(nextLesson.id),
+            child: Row(
+              children: [
+                const Icon(Icons.play_circle_outline),
+                const SizedBox(width: AppSpacing.md),
+                Expanded(
+                  child: Text(
+                    context.explain(nextLesson.title),
+                    style: theme.textTheme.titleMedium,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+        if (data.recommendations.any((item) => item != next)) ...[
+          AppSectionTitle(l10n.recommended),
+          for (final item in data.recommendations)
+            if (item != next)
+              Padding(
+                padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+                child: AppCard(
+                  onTap: () => _open(item),
+                  child: Text(_describe(context, l10n, data, item)),
+                ),
+              ),
+        ],
+        if (word != null) ...[
+          AppSectionTitle(l10n.wordOfTheDay),
+          VocabularyCard(entry: word),
+        ],
+        const SizedBox(height: AppSpacing.lg),
+        AppButton(
+          label: l10n.listeningTitle,
+          icon: Icons.headphones,
+          variant: AppButtonVariant.secondary,
+          expand: true,
+          onPressed: actions.openListening,
+        ),
+      ],
     );
+  }
+
+  void _open(Recommendation item) {
+    switch (item.kind) {
+      case RecommendationKind.reviewVocabulary:
+        actions.openReview();
+      case RecommendationKind.reviseMistakes:
+        actions.openMistakes();
+      case RecommendationKind.practiseListening:
+        actions.openListening();
+      case RecommendationKind.weakSkill:
+        actions.openPractice();
+      case RecommendationKind.continueLesson ||
+          RecommendationKind.nextLesson ||
+          RecommendationKind.retryLesson:
+        actions.openLesson(item.lessonId!);
+    }
+  }
+
+  String _describe(
+    BuildContext context,
+    AppLocalizations l10n,
+    Dashboard data,
+    Recommendation item,
+  ) {
+    final lesson = data.lessonById(item.lessonId);
+    final title = lesson == null ? '' : context.explain(lesson.title);
+    return switch (item.kind) {
+      RecommendationKind.reviewVocabulary => l10n.recReview(item.count!),
+      RecommendationKind.reviseMistakes => l10n.recMistakes(item.count!),
+      RecommendationKind.continueLesson ||
+      RecommendationKind.nextLesson => title,
+      RecommendationKind.retryLesson => l10n.recRetry(title),
+      RecommendationKind.weakSkill => l10n.recWeakSkill(
+        skillLabel(l10n, item.skill!),
+      ),
+      RecommendationKind.practiseListening => l10n.recListening,
+    };
   }
 }

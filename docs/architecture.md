@@ -110,3 +110,29 @@ phase; Phase 6 is proposed.
 `sqlite3` 3.x bundles SQLite through Dart build hooks. The `+eol` packages
 `sqlite3_flutter_libs` and `sqlcipher_flutter_libs` in the lock file are empty
 transitive dependencies of `drift_flutter`. The database is not encrypted.
+
+## Learning rules
+
+These live in plain Dart under `domain/` and have unit tests.
+
+- **Placement:** bands A1 to C1, four questions each. 75% passes a band; the
+  learner starts at the first band not passed (A0 if at most one of the first
+  four is right). It is a short screening estimate, not a CEFR assessment.
+- **Lesson completion:** 70% on the assessment.
+- **Level advance:** every lesson in the level completed, averaging 80%. The
+  learner confirms it. With one lesson per level this is a weak signal; add a
+  level assessment before relying on it.
+- **Review:** FSRS through the `fsrs` package. "Mastered" means review state,
+  stability of 21 days or more and at least three reviews.
+- **Mistakes:** resolved after correct answers on two different days.
+- **Study time:** logged only after the learner does something; under 5 seconds
+  is ignored and one visit counts at most 30 minutes.
+- **XP:** each source (lesson, resolved mistake, daily goal, challenge) pays once.
+- **Speaking and dictation:** word alignment only. No pronunciation scoring.
+
+## Shared features
+
+`content`, `quiz`, `progress` and `profile` are used by other features,
+including their widgets. This relaxes rule 5 for those four. Screens may import
+a feature's `*_providers.dart` file to obtain a repository. Providers that
+refresh after writes watch `learnerDataRevisionProvider`.

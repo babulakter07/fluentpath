@@ -1,6 +1,7 @@
 import 'package:fluentpath/core/database/database_providers.dart';
 import 'package:fluentpath/core/design_system/design_system.dart';
 import 'package:fluentpath/features/content/data/content_providers.dart';
+import 'package:fluentpath/features/profile/presentation/active_profile.dart';
 import 'package:fluentpath/l10n/generated/app_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
@@ -13,6 +14,8 @@ final appStartupProvider = FutureProvider<void>((ref) async {
   final content = ref.watch(contentSynchronizerProvider);
   await metadata.recordLaunch(DateTime.now());
   await content.synchronize();
+  // Loaded before the first screen so routing knows whether to onboard.
+  await ref.read(activeProfileProvider.future);
 });
 
 class AppStartupGate extends ConsumerWidget {
