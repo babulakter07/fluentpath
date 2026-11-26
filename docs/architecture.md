@@ -60,9 +60,9 @@ onboarding will be routes outside the shell.
 ### 5. Settings storage
 Theme and explanation language are device preferences in `shared_preferences`,
 loaded before the first frame. Learner data belongs in SQLite so that backup and
-restore cover it. **Open for Phase 2:** decide whether explanation language moves
-into `user_learning_preferences` when learner profiles exist, so that a backup
-restores it.
+restore cover it. They have one source of truth: explanation language is not
+duplicated in `user_learning_preferences`. **Open for Phase 7:** make backup
+include these preferences, or move them into the database.
 
 ### 6. One "explanation language" setting
 It currently selects the language of the whole interface (Bangla by default).
@@ -74,8 +74,18 @@ Fetching fonts at runtime would break offline use. Android's Roboto and Noto
 Sans Bengali cover both scripts.
 
 ### 8. Startup gate
-The first screen appears only after a database write succeeds, so open or
-migration failures show a retry screen instead of failing later.
+The first screen appears only after a database write and the content import
+succeed, so open, migration or content failures show a retry screen instead of
+failing later. Every launch parses and validates all bundled packs and imports
+only newer ones. Revisit this (for example, check versions from the manifest
+first) when there is much more content.
+
+### 11. Content as versioned JSON with stable IDs
+Content is authored in JSON, validated, and imported into SQLite. Retiring
+instead of deleting keeps learner history valid. Bundled packs are checked
+structurally; there are no checksums because the signed app package already
+protects them. Downloaded packs will need checksums. See
+[content.md](content.md).
 
 ### 9. Packages are added in the phase that uses them
 This avoids unused native code and permissions. On 2026-11-26 the following

@@ -1,0 +1,103 @@
+{
+  "formatVersion": 1,
+  "packId": "starter-a1",
+  "contentVersion": 1,
+  "levelCode": "A1",
+  "grammarTopics": [
+    {
+      "id": "a1-present-simple",
+      "title": { "en": "Present Simple", "bn": "Present Simple (সাধারণ বর্তমান কাল)" },
+      "summary": { "en": "Use the present simple for habits and routines.", "bn": "অভ্যাস ও নিয়মিত কাজ বোঝাতে present simple ব্যবহার করুন।" }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "a1-wake-up", "word": "wake up", "partOfSpeech": "phrasal verb", "ipa": "ˌweɪk ˈʌp",
+      "definitionEn": "To stop sleeping.", "meaningBn": "ঘুম থেকে জাগা", "category": "daily routine",
+      "antonyms": ["fall asleep"],
+      "examples": [ { "en": "I wake up at six o'clock.", "bn": "আমি ছয়টায় ঘুম থেকে জাগি।" } ]
+    },
+    {
+      "id": "a1-breakfast", "word": "breakfast", "partOfSpeech": "noun", "ipa": "ˈbrekfəst",
+      "definitionEn": "The first meal of the day.", "meaningBn": "সকালের নাস্তা", "category": "food",
+      "examples": [ { "en": "She eats breakfast at home.", "bn": "সে বাড়িতে সকালের নাস্তা খায়।" } ]
+    },
+    {
+      "id": "a1-usually", "word": "usually", "partOfSpeech": "adverb", "ipa": "ˈjuːʒuəli",
+      "definitionEn": "Most of the time.", "meaningBn": "সাধারণত", "category": "frequency",
+      "synonyms": ["normally"], "antonyms": ["rarely"],
+      "examples": [ { "en": "We usually walk to school.", "bn": "আমরা সাধারণত হেঁটে স্কুলে যাই।" } ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "a1-everyday-english",
+      "title": { "en": "Everyday English", "bn": "দৈনন্দিন ইংরেজি" },
+      "modules": [
+        {
+          "id": "a1-daily-life",
+          "title": { "en": "Daily Life", "bn": "দৈনন্দিন জীবন" },
+          "lessons": [
+            {
+              "id": "a1-daily-routine",
+              "title": { "en": "My Daily Routine", "bn": "আমার দৈনন্দিন রুটিন" },
+              "description": { "en": "Talk about what you do every day.", "bn": "প্রতিদিন আপনি কী করেন তা বলুন।" },
+              "objective": { "en": "You can describe daily habits with the present simple.", "bn": "আপনি present simple দিয়ে দৈনন্দিন অভ্যাস বর্ণনা করতে পারবেন।" },
+              "estimatedMinutes": 15,
+              "grammarTopicId": "a1-present-simple",
+              "vocabularyIds": ["a1-wake-up", "a1-breakfast", "a1-usually"],
+              "sections": [
+                { "kind": "explanation", "en": "Use the present simple for things you do regularly. With I, you, we and they, use the base verb. With he, she and it, add -s or -es to the verb. Words such as \"usually\" normally go before the main verb.", "bn": "নিয়মিত যে কাজ করেন তা বোঝাতে present simple ব্যবহার করুন। I, you, we ও they-এর সাথে verb-এর মূল রূপ বসে। he, she ও it-এর সাথে verb-এ -s বা -es যোগ হয়। \"usually\"-এর মতো শব্দ সাধারণত মূল verb-এর আগে বসে।" },
+                { "kind": "example", "en": "I wake up early.", "bn": "আমি সকাল সকাল ঘুম থেকে জাগি।" },
+                { "kind": "example", "en": "He goes to work by bus.", "bn": "সে বাসে করে কাজে যায়।" },
+                { "kind": "example", "en": "They usually eat breakfast together.", "bn": "তারা সাধারণত একসাথে সকালের নাস্তা খায়।" },
+                { "kind": "commonMistake", "incorrect": "She wake up at six.", "en": "She wakes up at six.", "bn": "\"she\"-এর সাথে verb-এ -s যোগ করতে হয়: wakes।" }
+              ],
+              "practice": [
+                {
+                  "id": "a1-routine-p1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "My brother ___ breakfast at seven.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"My brother\" means \"he\", so use \"eats\".", "bn": "\"My brother\" মানে \"he\", তাই \"eats\" হবে।" },
+                  "options": [ { "text": "eats", "correct": true }, { "text": "eat", "correct": false }, { "text": "eating", "correct": false } ]
+                },
+                {
+                  "id": "a1-routine-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "She ___ to school every day. (go)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "\"Go\" becomes \"goes\" with \"she\".", "bn": "\"she\"-এর সাথে \"go\" হয়ে যায় \"goes\"।" },
+                  "acceptedAnswers": ["goes"]
+                },
+                {
+                  "id": "a1-routine-p3", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "What is the first meal of the day?", "bn": "দিনের প্রথম খাবারকে কী বলে?" },
+                  "explanation": { "en": "Breakfast is the first meal of the day.", "bn": "Breakfast হলো দিনের প্রথম খাবার।" },
+                  "options": [ { "text": "breakfast", "correct": true }, { "text": "lunch", "correct": false }, { "text": "dinner", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a1-routine-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "With \"they\", use the base verb.", "bn": "\"they\"-এর সাথে verb-এর মূল রূপ বসে।" },
+                  "options": [ { "text": "They work in an office.", "correct": true }, { "text": "They works in an office.", "correct": false }, { "text": "They working in an office.", "correct": false } ]
+                },
+                {
+                  "id": "a1-routine-a2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "He ___ English on Mondays. (study)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "For \"study\", change y to i and add -es: studies.", "bn": "\"study\"-তে y-এর জায়গায় i বসিয়ে -es যোগ করুন: studies।" },
+                  "acceptedAnswers": ["studies"]
+                },
+                {
+                  "id": "a1-routine-a3", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Which word means \"most of the time\"?", "bn": "কোন শব্দটির অর্থ \"বেশিরভাগ সময়\"?" },
+                  "explanation": { "en": "\"Usually\" means most of the time.", "bn": "\"Usually\" মানে সাধারণত বা বেশিরভাগ সময়।" },
+                  "options": [ { "text": "usually", "correct": true }, { "text": "never", "correct": false }, { "text": "yesterday", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "a1-reading-sami", "titleEn": "Sami's Morning", "bodyEn": "Sami usually wakes up at six. He eats breakfast with his family. Then he goes to school by bus." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

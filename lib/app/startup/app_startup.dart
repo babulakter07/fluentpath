@@ -1,15 +1,18 @@
 import 'package:fluentpath/core/database/database_providers.dart';
 import 'package:fluentpath/core/design_system/design_system.dart';
+import 'package:fluentpath/features/content/data/content_providers.dart';
 import 'package:fluentpath/l10n/generated/app_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Work that must succeed before any screen is shown. Writing to the database
-/// forces it to open, so creation or migration failures surface here.
+/// forces it to open, so creation or migration failures surface here. Bundled
+/// content is then imported if the app ships a newer version.
 final appStartupProvider = FutureProvider<void>((ref) async {
-  await ref
-      .watch(databaseMetadataRepositoryProvider)
-      .recordLaunch(DateTime.now());
+  final metadata = ref.watch(databaseMetadataRepositoryProvider);
+  final content = ref.watch(contentSynchronizerProvider);
+  await metadata.recordLaunch(DateTime.now());
+  await content.synchronize();
 });
 
 class AppStartupGate extends ConsumerWidget {

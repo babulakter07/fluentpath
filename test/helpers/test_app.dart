@@ -1,6 +1,8 @@
 import 'package:fluentpath/app/app.dart';
 import 'package:fluentpath/core/database/database_metadata_repository.dart';
 import 'package:fluentpath/core/database/database_providers.dart';
+import 'package:fluentpath/features/content/data/content_providers.dart';
+import 'package:fluentpath/features/content/domain/content_synchronizer.dart';
 import 'package:fluentpath/features/settings/domain/app_settings.dart';
 import 'package:fluentpath/features/settings/domain/settings_repository.dart';
 import 'package:fluentpath/features/settings/presentation/settings_controller.dart';
@@ -9,6 +11,12 @@ import 'package:mocktail/mocktail.dart';
 
 class MockDatabaseMetadataRepository extends Mock
     implements DatabaseMetadataRepository {}
+
+/// Widget tests skip content import; it is covered by the content tests.
+class NoOpContentSynchronizer implements ContentSynchronizer {
+  @override
+  Future<void> synchronize() async {}
+}
 
 class InMemorySettingsRepository implements SettingsRepository {
   InMemorySettingsRepository([this.settings = const AppSettings()]);
@@ -49,6 +57,7 @@ ProviderScope buildTestApp({
   return ProviderScope(
     retry: (_, _) => null,
     overrides: [
+      contentSynchronizerProvider.overrideWithValue(NoOpContentSynchronizer()),
       settingsRepositoryProvider.overrideWithValue(
         settings ?? InMemorySettingsRepository(englishSettings),
       ),

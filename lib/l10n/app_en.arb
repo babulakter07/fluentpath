@@ -27,7 +27,7 @@
   "settingsSaveError": "Your setting could not be saved. Please try again.",
   "startupLoading": "Preparing your learning space",
   "startupErrorTitle": "FluentPath could not start",
-  "startupErrorMessage": "The local database could not be opened. Your data has not been deleted.",
+  "startupErrorMessage": "The local learning data could not be prepared. Your data has not been deleted.",
   "pageNotFoundTitle": "Page not found",
   "pageNotFoundMessage": "This screen does not exist.",
   "actionRetry": "Try again",

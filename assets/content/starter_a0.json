@@ -1,0 +1,110 @@
+{
+  "formatVersion": 1,
+  "packId": "starter-a0",
+  "contentVersion": 1,
+  "levelCode": "A0",
+  "grammarTopics": [
+    {
+      "id": "a0-i-am",
+      "title": { "en": "I am / I'm", "bn": "I am / I'm" },
+      "summary": { "en": "Use \"I am\" to say who you are.", "bn": "নিজের পরিচয় দিতে \"I am\" ব্যবহার করুন।" }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "a0-hello", "word": "hello", "partOfSpeech": "exclamation", "ipa": "həˈloʊ",
+      "definitionEn": "A word you say when you meet someone.", "meaningBn": "হ্যালো (কারো সাথে দেখা হলে বলা সম্ভাষণ)",
+      "category": "greetings", "synonyms": ["hi"],
+      "examples": [ { "en": "Hello! How are you?", "bn": "হ্যালো! আপনি কেমন আছেন?" } ]
+    },
+    {
+      "id": "a0-name", "word": "name", "partOfSpeech": "noun", "ipa": "neɪm",
+      "definitionEn": "The word that people use to call a person or thing.", "meaningBn": "নাম",
+      "category": "introductions",
+      "examples": [ { "en": "My name is Rina.", "bn": "আমার নাম রিনা।" } ]
+    },
+    {
+      "id": "a0-goodbye", "word": "goodbye", "partOfSpeech": "exclamation", "ipa": "ˌɡʊdˈbaɪ",
+      "definitionEn": "A word you say when you leave someone.", "meaningBn": "বিদায়",
+      "category": "greetings", "synonyms": ["bye"], "antonyms": ["hello"],
+      "examples": [ { "en": "Goodbye! See you tomorrow.", "bn": "বিদায়! আগামীকাল দেখা হবে।" } ]
+    },
+    {
+      "id": "a0-student", "word": "student", "partOfSpeech": "noun", "ipa": "ˈstuːdənt",
+      "definitionEn": "A person who is studying.", "meaningBn": "শিক্ষার্থী",
+      "category": "people",
+      "examples": [ { "en": "I am a student.", "bn": "আমি একজন শিক্ষার্থী।" } ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "a0-first-steps",
+      "title": { "en": "First Steps in English", "bn": "ইংরেজিতে প্রথম পদক্ষেপ" },
+      "modules": [
+        {
+          "id": "a0-meeting-people",
+          "title": { "en": "Meeting People", "bn": "মানুষের সাথে পরিচয়" },
+          "lessons": [
+            {
+              "id": "a0-introduce-yourself",
+              "title": { "en": "Hello! Introduce Yourself", "bn": "হ্যালো! নিজের পরিচয় দিন" },
+              "description": { "en": "Greet someone and say your name.", "bn": "কাউকে সম্ভাষণ জানান এবং নিজের নাম বলুন।" },
+              "objective": { "en": "You can say hello, give your name and say goodbye.", "bn": "আপনি হ্যালো বলতে, নিজের নাম জানাতে এবং বিদায় জানাতে পারবেন।" },
+              "estimatedMinutes": 10,
+              "grammarTopicId": "a0-i-am",
+              "vocabularyIds": ["a0-hello", "a0-name", "a0-student", "a0-goodbye"],
+              "sections": [
+                { "kind": "explanation", "en": "Say \"I am\" before your name or your job. In speech, people often say \"I'm\". The word \"I\" is always a capital letter.", "bn": "নিজের নাম বা পেশার আগে \"I am\" বলুন। কথা বলার সময় অনেকে \"I'm\" বলেন। \"I\" সবসময় বড় হাতের অক্ষরে লেখা হয়।" },
+                { "kind": "example", "en": "Hello! I am Karim.", "bn": "হ্যালো! আমি করিম।" },
+                { "kind": "example", "en": "My name is Rina.", "bn": "আমার নাম রিনা।" },
+                { "kind": "example", "en": "I'm a student.", "bn": "আমি একজন শিক্ষার্থী।" },
+                { "kind": "commonMistake", "incorrect": "I student.", "en": "I am a student.", "bn": "ইংরেজি বাক্যে \"am\" বাদ দেওয়া যায় না, আর \"student\"-এর আগে \"a\" বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "a0-intro-p1", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "You meet a new person. What do you say first?", "bn": "নতুন কারো সাথে দেখা হলো। আপনি প্রথমে কী বলবেন?" },
+                  "explanation": { "en": "\"Hello\" is a greeting. \"Goodbye\" is for leaving.", "bn": "\"Hello\" হলো সম্ভাষণ। \"Goodbye\" বলা হয় বিদায়ের সময়।" },
+                  "options": [ { "text": "Hello", "correct": true }, { "text": "Goodbye", "correct": false }, { "text": "Student", "correct": false } ]
+                },
+                {
+                  "id": "a0-intro-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "I ___ Karim.", "bn": "শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "Use \"am\" after \"I\".", "bn": "\"I\"-এর পরে \"am\" বসে।" },
+                  "acceptedAnswers": ["am"]
+                },
+                {
+                  "id": "a0-intro-p3", "type": "fillBlank", "skill": "vocabulary",
+                  "prompt": { "en": "My ___ is Rina.", "bn": "শূন্যস্থান পূরণ করুন: আমার ___ রিনা।" },
+                  "explanation": { "en": "\"My name is ...\" tells people your name.", "bn": "\"My name is ...\" দিয়ে নিজের নাম জানানো হয়।" },
+                  "acceptedAnswers": ["name"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a0-intro-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "A sentence about who you are needs \"am\".", "bn": "নিজের পরিচয় দেওয়ার বাক্যে \"am\" লাগে।" },
+                  "options": [ { "text": "I am a student.", "correct": true }, { "text": "I a student.", "correct": false }, { "text": "I is a student.", "correct": false } ]
+                },
+                {
+                  "id": "a0-intro-a2", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "You are leaving. What do you say?", "bn": "আপনি চলে যাচ্ছেন। কী বলবেন?" },
+                  "explanation": { "en": "Say \"Goodbye\" when you leave.", "bn": "চলে যাওয়ার সময় \"Goodbye\" বলুন।" },
+                  "options": [ { "text": "Goodbye", "correct": true }, { "text": "Hello", "correct": false }, { "text": "Name", "correct": false } ]
+                },
+                {
+                  "id": "a0-intro-a3", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "___ am Rina.", "bn": "শূন্যস্থান পূরণ করুন: আমি রিনা।" },
+                  "explanation": { "en": "\"I\" means yourself and goes with \"am\".", "bn": "\"I\" মানে আমি, এর সাথে \"am\" বসে।" },
+                  "acceptedAnswers": ["I"]
+                }
+              ],
+              "reading": { "id": "a0-reading-rina", "titleEn": "Rina", "bodyEn": "Hello! My name is Rina. I am a student. Goodbye!" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

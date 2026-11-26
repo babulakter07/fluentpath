@@ -1,0 +1,103 @@
+{
+  "formatVersion": 1,
+  "packId": "starter-a2",
+  "contentVersion": 1,
+  "levelCode": "A2",
+  "grammarTopics": [
+    {
+      "id": "a2-past-simple",
+      "title": { "en": "Past Simple", "bn": "Past Simple (সাধারণ অতীত কাল)" },
+      "summary": { "en": "Use the past simple for finished actions in the past.", "bn": "অতীতে শেষ হয়ে যাওয়া কাজ বোঝাতে past simple ব্যবহার করুন।" }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "a2-yesterday", "word": "yesterday", "partOfSpeech": "adverb", "ipa": "ˈjestərdeɪ",
+      "definitionEn": "On the day before today.", "meaningBn": "গতকাল", "category": "time",
+      "examples": [ { "en": "I was busy yesterday.", "bn": "আমি গতকাল ব্যস্ত ছিলাম।" } ]
+    },
+    {
+      "id": "a2-arrive", "word": "arrive", "partOfSpeech": "verb", "ipa": "əˈraɪv",
+      "definitionEn": "To get to a place.", "meaningBn": "পৌঁছানো", "category": "travel",
+      "synonyms": ["reach"], "antonyms": ["leave", "depart"],
+      "examples": [ { "en": "The train arrived at noon.", "bn": "ট্রেনটি দুপুর বারোটায় পৌঁছেছিল।" } ]
+    },
+    {
+      "id": "a2-tired", "word": "tired", "partOfSpeech": "adjective", "ipa": "ˈtaɪərd",
+      "definitionEn": "Needing rest or sleep.", "meaningBn": "ক্লান্ত", "category": "feelings",
+      "synonyms": ["exhausted"], "antonyms": ["energetic"],
+      "examples": [ { "en": "We were tired after the journey.", "bn": "যাত্রার পর আমরা ক্লান্ত ছিলাম।" } ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "a2-sharing-experiences",
+      "title": { "en": "Sharing Experiences", "bn": "অভিজ্ঞতা ভাগাভাগি" },
+      "modules": [
+        {
+          "id": "a2-past-events",
+          "title": { "en": "Past Events", "bn": "অতীতের ঘটনা" },
+          "lessons": [
+            {
+              "id": "a2-last-weekend",
+              "title": { "en": "What Did You Do Last Weekend?", "bn": "গত সপ্তাহান্তে আপনি কী করেছিলেন?" },
+              "description": { "en": "Describe things that happened in the past.", "bn": "অতীতে ঘটে যাওয়া বিষয় বর্ণনা করুন।" },
+              "objective": { "en": "You can talk about finished past events with regular and irregular verbs.", "bn": "আপনি regular ও irregular verb দিয়ে অতীতের শেষ হওয়া ঘটনা বলতে পারবেন।" },
+              "estimatedMinutes": 15,
+              "grammarTopicId": "a2-past-simple",
+              "vocabularyIds": ["a2-yesterday", "a2-arrive", "a2-tired"],
+              "sections": [
+                { "kind": "explanation", "en": "Use the past simple for an action that finished at a past time. Regular verbs usually add -ed. Irregular verbs change in their own way, for example go and went. In questions and negatives, use \"did\" and the base verb.", "bn": "অতীতের কোনো সময়ে শেষ হওয়া কাজ বোঝাতে past simple ব্যবহার করুন। Regular verb-এ সাধারণত -ed যোগ হয়। Irregular verb নিজস্বভাবে বদলায়, যেমন go থেকে went। প্রশ্ন ও না-বাচক বাক্যে \"did\"-এর সাথে verb-এর মূল রূপ বসে।" },
+                { "kind": "example", "en": "I visited my grandmother last weekend.", "bn": "গত সপ্তাহান্তে আমি আমার দাদি/নানির সাথে দেখা করতে গিয়েছিলাম।" },
+                { "kind": "example", "en": "We went to the market yesterday.", "bn": "আমরা গতকাল বাজারে গিয়েছিলাম।" },
+                { "kind": "example", "en": "Did you sleep well?", "bn": "আপনার কি ভালো ঘুম হয়েছিল?" },
+                { "kind": "commonMistake", "incorrect": "I didn't went there.", "en": "I didn't go there.", "bn": "\"didn't\"-এর পরে verb-এর মূল রূপ বসে: go।" }
+              ],
+              "practice": [
+                {
+                  "id": "a2-weekend-p1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "Yesterday I ___ a film. (watch)", "bn": "বন্ধনীর verb-টির past রূপ লিখুন।" },
+                  "explanation": { "en": "\"Watch\" is regular: watched.", "bn": "\"Watch\" একটি regular verb: watched।" },
+                  "acceptedAnswers": ["watched"]
+                },
+                {
+                  "id": "a2-weekend-p2", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "___ you see your friends on Saturday?", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "Past simple questions start with \"Did\".", "bn": "Past simple প্রশ্ন \"Did\" দিয়ে শুরু হয়।" },
+                  "options": [ { "text": "Did", "correct": true }, { "text": "Do", "correct": false }, { "text": "Were", "correct": false } ]
+                },
+                {
+                  "id": "a2-weekend-p3", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "She ___ home late last night. (come)", "bn": "বন্ধনীর verb-টির past রূপ লিখুন।" },
+                  "explanation": { "en": "\"Come\" is irregular: came.", "bn": "\"Come\" একটি irregular verb: came।" },
+                  "acceptedAnswers": ["came"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a2-weekend-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "After \"didn't\", use the base verb.", "bn": "\"didn't\"-এর পরে verb-এর মূল রূপ বসে।" },
+                  "options": [ { "text": "He didn't call me.", "correct": true }, { "text": "He didn't called me.", "correct": false }, { "text": "He not called me.", "correct": false } ]
+                },
+                {
+                  "id": "a2-weekend-a2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "We ___ to the park last Friday. (go)", "bn": "বন্ধনীর verb-টির past রূপ লিখুন।" },
+                  "explanation": { "en": "The past of \"go\" is \"went\".", "bn": "\"go\"-এর past রূপ \"went\"।" },
+                  "acceptedAnswers": ["went"]
+                },
+                {
+                  "id": "a2-weekend-a3", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "You need rest. How do you feel?", "bn": "আপনার বিশ্রাম দরকার। আপনার কেমন লাগছে?" },
+                  "explanation": { "en": "\"Tired\" means needing rest or sleep.", "bn": "\"Tired\" মানে ক্লান্ত।" },
+                  "options": [ { "text": "tired", "correct": true }, { "text": "excited", "correct": false }, { "text": "hungry", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "a2-reading-trip", "titleEn": "A Short Trip", "bodyEn": "Last Friday, Nadia took a train to visit her uncle. The train left in the morning and arrived at noon. In the afternoon they walked by the river. She was tired in the evening, but she was happy." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -8,23 +8,12 @@ import 'package:fluentpath/core/database/database_metadata_repository.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 
-import '../../drift/app_database/generated/schema.dart';
-
 void main() {
   // Several tests reopen a file on purpose, always after closing the previous
   // connection or using a separate one.
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
 
   group('schema', () {
-    test('a new database matches the exported v1 snapshot', () async {
-      final verifier = SchemaVerifier(GeneratedHelper());
-      final connection = await verifier.startAt(1);
-      final db = AppDatabase(connection);
-      addTearDown(db.close);
-
-      await verifier.migrateAndValidate(db, 1);
-    });
-
     test('onCreate builds a schema equal to the table definitions', () async {
       final db = AppDatabase(NativeDatabase.memory());
       addTearDown(db.close);

@@ -1,0 +1,102 @@
+{
+  "formatVersion": 1,
+  "packId": "starter-c1",
+  "contentVersion": 1,
+  "levelCode": "C1",
+  "grammarTopics": [
+    {
+      "id": "c1-hedging",
+      "title": { "en": "Hedging", "bn": "Hedging (সংযত ও কূটনৈতিক ভাষা)" },
+      "summary": { "en": "Soften claims and disagreement without losing clarity.", "bn": "স্পষ্টতা বজায় রেখে দাবি ও দ্বিমত নরমভাবে প্রকাশ করুন।" }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "c1-feasible", "word": "feasible", "partOfSpeech": "adjective", "ipa": "ˈfiːzəbəl",
+      "definitionEn": "Possible to do successfully.", "meaningBn": "বাস্তবায়নযোগ্য", "category": "planning",
+      "synonyms": ["viable", "achievable"], "antonyms": ["infeasible"],
+      "examples": [ { "en": "It may not be feasible to finish the migration this quarter.", "bn": "এই ত্রৈমাসিকে মাইগ্রেশন শেষ করা হয়তো বাস্তবায়নযোগ্য হবে না।" } ]
+    },
+    {
+      "id": "c1-assumption", "word": "assumption", "partOfSpeech": "noun", "ipa": "əˈsʌmpʃən",
+      "definitionEn": "Something you accept as true without proof.", "meaningBn": "প্রমাণ ছাড়া সত্য বলে ধরে নেওয়া বিষয়; অনুমান", "category": "reasoning",
+      "examples": [ { "en": "The estimate rests on the assumption that demand will stay stable.", "bn": "চাহিদা স্থিতিশীল থাকবে—এই অনুমানের ওপর হিসাবটি দাঁড়িয়ে আছে।" } ]
+    },
+    {
+      "id": "c1-reconsider", "word": "reconsider", "partOfSpeech": "verb", "ipa": "ˌriːkənˈsɪdər",
+      "definitionEn": "To think about a decision again, possibly in order to change it.", "meaningBn": "পুনর্বিবেচনা করা", "category": "decisions",
+      "examples": [ { "en": "We may need to reconsider the timeline.", "bn": "আমাদের হয়তো সময়সূচিটি পুনর্বিবেচনা করতে হবে।" } ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1-advanced-communication",
+      "title": { "en": "Advanced Communication", "bn": "উন্নত যোগাযোগ" },
+      "modules": [
+        {
+          "id": "c1-influence",
+          "title": { "en": "Persuasion and Diplomacy", "bn": "প্রভাব বিস্তার ও কূটনীতি" },
+          "lessons": [
+            {
+              "id": "c1-diplomatic-disagreement",
+              "title": { "en": "Disagreeing Diplomatically", "bn": "কূটনৈতিকভাবে দ্বিমত প্রকাশ" },
+              "description": { "en": "Challenge a proposal while keeping the discussion productive.", "bn": "আলোচনা ফলপ্রসূ রেখে একটি প্রস্তাবের বিরোধিতা করুন।" },
+              "objective": { "en": "You can use tentative language to raise concerns clearly and tactfully.", "bn": "আপনি সংযত ভাষায় স্পষ্ট ও কৌশলী উপায়ে উদ্বেগ জানাতে পারবেন।" },
+              "estimatedMinutes": 20,
+              "grammarTopicId": "c1-hedging",
+              "vocabularyIds": ["c1-feasible", "c1-assumption", "c1-reconsider"],
+              "sections": [
+                { "kind": "explanation", "en": "Hedging makes a statement less absolute. Common tools include modal verbs (may, might, could), verbs such as \"seem\" and \"tend to\", and phrases such as \"I wonder whether\". Acknowledge what works, state the specific concern, and suggest a next step. Too much hedging can hide your point, so soften the claim once and then be precise.", "bn": "Hedging কোনো বক্তব্যকে কম চূড়ান্ত করে তোলে। এর প্রচলিত উপায়ের মধ্যে আছে modal verb (may, might, could), \"seem\" ও \"tend to\"-এর মতো verb এবং \"I wonder whether\"-এর মতো বাক্যাংশ। যা ভালো তা স্বীকার করুন, নির্দিষ্ট উদ্বেগটি জানান এবং পরবর্তী পদক্ষেপ প্রস্তাব করুন। অতিরিক্ত hedging আপনার মূল কথা আড়াল করতে পারে, তাই একবার নরম করে এরপর স্পষ্টভাবে বলুন।" },
+                { "kind": "example", "en": "I can see the appeal of this approach, but it might increase our maintenance costs.", "bn": "এই পদ্ধতির আকর্ষণ আমি বুঝতে পারছি, তবে এটি আমাদের রক্ষণাবেক্ষণ খরচ বাড়াতে পারে।" },
+                { "kind": "example", "en": "I wonder whether we could test that assumption before committing.", "bn": "চূড়ান্ত সিদ্ধান্তের আগে আমরা অনুমানটি যাচাই করতে পারি কি না, তা ভাবছি।" },
+                { "kind": "example", "en": "The figures seem to suggest that demand is slowing.", "bn": "সংখ্যাগুলো থেকে মনে হচ্ছে চাহিদা কমে আসছে।" },
+                { "kind": "commonMistake", "incorrect": "I am agree with you to some extent.", "en": "I agree with you to some extent.", "bn": "\"agree\" একটি verb, তাই এর আগে \"am\" বসে না।" }
+              ],
+              "practice": [
+                {
+                  "id": "c1-diplomacy-p1", "type": "multipleChoice", "skill": "writing",
+                  "prompt": { "en": "Which response raises a concern most diplomatically and clearly?", "bn": "কোন উত্তরটি সবচেয়ে কূটনৈতিক ও স্পষ্টভাবে উদ্বেগ প্রকাশ করে?" },
+                  "explanation": { "en": "It acknowledges the proposal, names a specific concern and keeps a respectful tone.", "bn": "এটি প্রস্তাবটিকে স্বীকৃতি দেয়, নির্দিষ্ট উদ্বেগ জানায় এবং সম্মানজনক সুর বজায় রাখে।" },
+                  "options": [ { "text": "It's a promising idea, though the schedule may be too tight for proper testing.", "correct": true }, { "text": "That schedule is obviously wrong.", "correct": false }, { "text": "I suppose it could perhaps possibly be something to maybe think about.", "correct": false } ]
+                },
+                {
+                  "id": "c1-diplomacy-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "Sales tend ___ fall during this period.", "bn": "শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The pattern is \"tend to\" + base verb.", "bn": "গঠনটি হলো \"tend to\" + verb-এর মূল রূপ।" },
+                  "acceptedAnswers": ["to"]
+                },
+                {
+                  "id": "c1-diplomacy-p3", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "A plan that can realistically be carried out is ___.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Feasible\" means possible to do successfully.", "bn": "\"Feasible\" মানে বাস্তবায়নযোগ্য।" },
+                  "options": [ { "text": "feasible", "correct": true }, { "text": "tentative", "correct": false }, { "text": "arbitrary", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "c1-diplomacy-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Which sentence presents the claim as a possibility rather than a certainty?", "bn": "কোন বাক্যটি দাবিটিকে নিশ্চিত সত্য নয়, বরং সম্ভাবনা হিসেবে প্রকাশ করে?" },
+                  "explanation": { "en": "\"Might\" signals possibility.", "bn": "\"Might\" সম্ভাবনা বোঝায়।" },
+                  "options": [ { "text": "This change might affect performance.", "correct": true }, { "text": "This change will affect performance.", "correct": false }, { "text": "This change affects performance.", "correct": false } ]
+                },
+                {
+                  "id": "c1-diplomacy-a2", "type": "fillBlank", "skill": "vocabulary",
+                  "prompt": { "en": "Our forecast relies on the ___ that prices will not change. (assume)", "bn": "বন্ধনীর শব্দটির noun রূপ লিখুন।" },
+                  "explanation": { "en": "The noun form of \"assume\" is \"assumption\".", "bn": "\"assume\"-এর noun রূপ \"assumption\"।" },
+                  "acceptedAnswers": ["assumption"]
+                },
+                {
+                  "id": "c1-diplomacy-a3", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "Read the passage \"A Note to the Team\". What does the writer recommend?", "bn": "\"A Note to the Team\" অনুচ্ছেদটি পড়ুন। লেখক কী সুপারিশ করছেন?" },
+                  "explanation": { "en": "The writer suggests a small trial before making a decision on the full move.", "bn": "পুরো পরিবর্তনের সিদ্ধান্ত নেওয়ার আগে লেখক একটি ছোট পরীক্ষামূলক উদ্যোগের পরামর্শ দিয়েছেন।" },
+                  "options": [ { "text": "Running a limited trial before deciding on the full move", "correct": true }, { "text": "Rejecting the new platform permanently", "correct": false }, { "text": "Moving every service immediately", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "c1-reading-note", "titleEn": "A Note to the Team", "bodyEn": "There is much to like about the proposal to move to the new platform, particularly the simpler deployment process. That said, the cost estimate appears to assume that our current services can be moved without significant changes. I am not yet convinced that this is the case. Rather than committing to the full move now, we might begin with a limited trial involving one low-risk service. The results would give us firmer evidence on which to base a decision." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

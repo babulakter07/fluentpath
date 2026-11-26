@@ -99,7 +99,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get startupErrorMessage =>
-      'লোকাল ডেটাবেস খোলা যায়নি। আপনার কোনো তথ্য মুছে ফেলা হয়নি।';
+      'শেখার লোকাল তথ্য প্রস্তুত করা যায়নি। আপনার কোনো তথ্য মুছে ফেলা হয়নি।';
 
   @override
   String get pageNotFoundTitle => 'পৃষ্ঠাটি পাওয়া যায়নি';

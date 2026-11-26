@@ -99,7 +99,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get startupErrorMessage =>
-      'The local database could not be opened. Your data has not been deleted.';
+      'The local learning data could not be prepared. Your data has not been deleted.';
 
   @override
   String get pageNotFoundTitle => 'Page not found';

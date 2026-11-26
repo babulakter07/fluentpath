@@ -27,7 +27,7 @@
   "settingsSaveError": "আপনার সেটিং সংরক্ষণ করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।",
   "startupLoading": "আপনার শেখার পরিবেশ প্রস্তুত করা হচ্ছে",
   "startupErrorTitle": "FluentPath চালু করা যায়নি",
-  "startupErrorMessage": "লোকাল ডেটাবেস খোলা যায়নি। আপনার কোনো তথ্য মুছে ফেলা হয়নি।",
+  "startupErrorMessage": "শেখার লোকাল তথ্য প্রস্তুত করা যায়নি। আপনার কোনো তথ্য মুছে ফেলা হয়নি।",
   "pageNotFoundTitle": "পৃষ্ঠাটি পাওয়া যায়নি",
   "pageNotFoundMessage": "এই স্ক্রিনটি নেই।",
   "actionRetry": "আবার চেষ্টা করুন",

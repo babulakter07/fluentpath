@@ -263,7 +263,7 @@ abstract class AppLocalizations {
   /// No description provided for @startupErrorMessage.
   ///
   /// In en, this message translates to:
-  /// **'The local database could not be opened. Your data has not been deleted.'**
+  /// **'The local learning data could not be prepared. Your data has not been deleted.'**
   String get startupErrorMessage;
 
   /// No description provided for @pageNotFoundTitle.

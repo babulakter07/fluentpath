@@ -4,9 +4,11 @@
 
 An offline-first English learning app, with Bangla or English explanations.
 
-**Status: Phase 1 (project foundation).** The app has its navigation shell,
-design system, localization, settings and database foundation. It has no
-learning content or learning features yet.
+**Status: Phase 2 (database foundation).** The app has its navigation shell,
+design system, localization, settings, database schema, repositories and a small
+set of starter content that is imported on launch. **No learning screens exist
+yet.** The app has not yet been launched on an Android device, and the starter
+content has not had human language review.
 
 ## Requirements
 
@@ -58,3 +60,4 @@ settings are Phase 7 work.
 
 - [Architecture and decisions](docs/architecture.md)
 - [Database](docs/database.md)
+- [Learning content](docs/content.md)

@@ -1,0 +1,102 @@
+{
+  "formatVersion": 1,
+  "packId": "starter-b1",
+  "contentVersion": 1,
+  "levelCode": "B1",
+  "grammarTopics": [
+    {
+      "id": "b1-present-perfect",
+      "title": { "en": "Present Perfect and Past Simple", "bn": "Present Perfect ও Past Simple" },
+      "summary": { "en": "Choose between experience up to now and a finished past time.", "bn": "এখন পর্যন্ত অভিজ্ঞতা, নাকি অতীতের নির্দিষ্ট সময়—তা অনুযায়ী tense বেছে নিন।" }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b1-experience", "word": "experience", "partOfSpeech": "noun", "ipa": "ɪkˈspɪriəns",
+      "definitionEn": "Knowledge or skill that you get from doing something.", "meaningBn": "অভিজ্ঞতা", "category": "work",
+      "examples": [ { "en": "She has five years of experience in sales.", "bn": "বিক্রয় বিভাগে তার পাঁচ বছরের অভিজ্ঞতা আছে।" } ]
+    },
+    {
+      "id": "b1-apply", "word": "apply", "partOfSpeech": "verb", "ipa": "əˈplaɪ",
+      "definitionEn": "To ask formally for something such as a job.", "meaningBn": "আবেদন করা", "category": "work",
+      "examples": [ { "en": "I want to apply for this position.", "bn": "আমি এই পদের জন্য আবেদন করতে চাই।" } ]
+    },
+    {
+      "id": "b1-improve", "word": "improve", "partOfSpeech": "verb", "ipa": "ɪmˈpruːv",
+      "definitionEn": "To become better, or to make something better.", "meaningBn": "উন্নতি করা বা উন্নত করা", "category": "development",
+      "antonyms": ["worsen"],
+      "examples": [ { "en": "My English has improved this year.", "bn": "এ বছর আমার ইংরেজির উন্নতি হয়েছে।" } ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "b1-english-for-work",
+      "title": { "en": "English for Work", "bn": "কর্মক্ষেত্রের ইংরেজি" },
+      "modules": [
+        {
+          "id": "b1-job-search",
+          "title": { "en": "Looking for a Job", "bn": "চাকরির সন্ধান" },
+          "lessons": [
+            {
+              "id": "b1-work-experience",
+              "title": { "en": "Talking About Your Experience", "bn": "নিজের অভিজ্ঞতা নিয়ে কথা বলা" },
+              "description": { "en": "Describe your experience in an interview.", "bn": "ইন্টারভিউতে নিজের অভিজ্ঞতা বর্ণনা করুন।" },
+              "objective": { "en": "You can use the present perfect and past simple correctly to describe your background.", "bn": "আপনি নিজের পটভূমি বর্ণনায় present perfect ও past simple সঠিকভাবে ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 20,
+              "grammarTopicId": "b1-present-perfect",
+              "vocabularyIds": ["b1-experience", "b1-apply", "b1-improve"],
+              "sections": [
+                { "kind": "explanation", "en": "Use the present perfect (have or has + past participle) for experience or situations connected to now, when you do not give a finished time. Use the past simple when you say or clearly mean a finished time, such as \"in 2022\" or \"last year\". Use \"for\" with a length of time and \"since\" with a starting point.", "bn": "নির্দিষ্ট শেষ হওয়া সময় উল্লেখ না করে, বর্তমানের সাথে যুক্ত অভিজ্ঞতা বা অবস্থা বোঝাতে present perfect (have/has + past participle) ব্যবহার করুন। \"in 2022\" বা \"last year\"-এর মতো শেষ হওয়া সময় থাকলে past simple ব্যবহার করুন। সময়ের দৈর্ঘ্যের সাথে \"for\" এবং শুরুর সময়ের সাথে \"since\" বসে।" },
+                { "kind": "example", "en": "I have worked with international clients.", "bn": "আমি আন্তর্জাতিক ক্লায়েন্টদের সাথে কাজ করেছি।" },
+                { "kind": "example", "en": "I joined my current company in 2022.", "bn": "আমি ২০২২ সালে আমার বর্তমান কোম্পানিতে যোগ দিয়েছি।" },
+                { "kind": "example", "en": "She has lived in Dhaka since 2019.", "bn": "সে ২০১৯ সাল থেকে ঢাকায় বাস করছে।" },
+                { "kind": "commonMistake", "incorrect": "I have finished my degree last year.", "en": "I finished my degree last year.", "bn": "\"last year\" একটি শেষ হওয়া সময়, তাই past simple হবে।" }
+              ],
+              "practice": [
+                {
+                  "id": "b1-experience-p1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "I ___ in this field for three years, and I still enjoy it.", "bn": "সঠিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "The work continues now, so use the present perfect.", "bn": "কাজটি এখনো চলছে, তাই present perfect হবে।" },
+                  "options": [ { "text": "have worked", "correct": true }, { "text": "work", "correct": false }, { "text": "am work", "correct": false } ]
+                },
+                {
+                  "id": "b1-experience-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "He has been a developer ___ 2020.", "bn": "for অথবা since লিখুন।" },
+                  "explanation": { "en": "2020 is a starting point, so use \"since\".", "bn": "২০২০ হলো শুরুর সময়, তাই \"since\" হবে।" },
+                  "acceptedAnswers": ["since"]
+                },
+                {
+                  "id": "b1-experience-p3", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "In 2021, we ___ a mobile application. (build)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "\"In 2021\" is a finished time: built.", "bn": "\"In 2021\" শেষ হওয়া সময়: built।" },
+                  "acceptedAnswers": ["built"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b1-experience-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Use the past simple with \"yesterday\".", "bn": "\"yesterday\"-এর সাথে past simple বসে।" },
+                  "options": [ { "text": "I sent my application yesterday.", "correct": true }, { "text": "I have sent my application yesterday.", "correct": false }, { "text": "I send my application yesterday.", "correct": false } ]
+                },
+                {
+                  "id": "b1-experience-a2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "She has managed the team ___ six months.", "bn": "for অথবা since লিখুন।" },
+                  "explanation": { "en": "\"Six months\" is a length of time, so use \"for\".", "bn": "\"Six months\" সময়ের দৈর্ঘ্য, তাই \"for\" হবে।" },
+                  "acceptedAnswers": ["for"]
+                },
+                {
+                  "id": "b1-experience-a3", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "I would like to ___ for the designer position.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "We \"apply for\" a job.", "bn": "চাকরির জন্য আবেদন করাকে \"apply for\" বলে।" },
+                  "options": [ { "text": "apply", "correct": true }, { "text": "improve", "correct": false }, { "text": "experience", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "b1-reading-interview", "titleEn": "An Interview Answer", "bodyEn": "I have worked in customer support for four years. I started at a small company in 2021, where I answered questions by phone and email. Since then, I have improved my communication skills and learned to stay calm with unhappy customers. Now I would like to apply that experience to a larger team." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

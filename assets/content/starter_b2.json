@@ -1,0 +1,101 @@
+{
+  "formatVersion": 1,
+  "packId": "starter-b2",
+  "contentVersion": 1,
+  "levelCode": "B2",
+  "grammarTopics": [
+    {
+      "id": "b2-third-conditional",
+      "title": { "en": "Third Conditional", "bn": "Third Conditional" },
+      "summary": { "en": "Imagine a different past and its different result.", "bn": "অতীতে অন্যরকম কিছু ঘটলে ফলাফল কী হতো তা কল্পনা করুন।" }
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "b2-deadline", "word": "deadline", "partOfSpeech": "noun", "ipa": "ˈdedlaɪn",
+      "definitionEn": "The latest time by which something must be finished.", "meaningBn": "কাজ শেষ করার শেষ সময়সীমা", "category": "work",
+      "examples": [ { "en": "The team met the deadline.", "bn": "দলটি সময়সীমার মধ্যে কাজ শেষ করেছিল।" } ]
+    },
+    {
+      "id": "b2-priority", "word": "priority", "partOfSpeech": "noun", "ipa": "praɪˈɔːrəti",
+      "definitionEn": "Something that is more important than other things and should be done first.", "meaningBn": "অগ্রাধিকার", "category": "work",
+      "examples": [ { "en": "Security is our top priority.", "bn": "নিরাপত্তা আমাদের সর্বোচ্চ অগ্রাধিকার।" } ]
+    },
+    {
+      "id": "b2-prevent", "word": "prevent", "partOfSpeech": "verb", "ipa": "prɪˈvent",
+      "definitionEn": "To stop something from happening.", "meaningBn": "প্রতিরোধ করা; ঘটতে না দেওয়া", "category": "problem solving",
+      "antonyms": ["allow", "cause"],
+      "examples": [ { "en": "Regular testing can prevent serious errors.", "bn": "নিয়মিত পরীক্ষা গুরুতর ত্রুটি প্রতিরোধ করতে পারে।" } ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "b2-professional-communication",
+      "title": { "en": "Professional Communication", "bn": "পেশাগত যোগাযোগ" },
+      "modules": [
+        {
+          "id": "b2-project-reviews",
+          "title": { "en": "Project Reviews", "bn": "প্রকল্প পর্যালোচনা" },
+          "lessons": [
+            {
+              "id": "b2-lessons-learned",
+              "title": { "en": "Discussing What Could Have Gone Differently", "bn": "কী অন্যরকম হতে পারত তা নিয়ে আলোচনা" },
+              "description": { "en": "Review a past project constructively.", "bn": "গঠনমূলকভাবে একটি অতীত প্রকল্প পর্যালোচনা করুন।" },
+              "objective": { "en": "You can use the third conditional to discuss causes and results in a project review.", "bn": "আপনি প্রকল্প পর্যালোচনায় কারণ ও ফলাফল আলোচনা করতে third conditional ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 20,
+              "grammarTopicId": "b2-third-conditional",
+              "vocabularyIds": ["b2-deadline", "b2-priority", "b2-prevent"],
+              "sections": [
+                { "kind": "explanation", "en": "The third conditional describes an unreal past. Use \"if\" + past perfect, followed by \"would have\" + past participle. Use \"could have\" for a possible result and \"might have\" for a less certain one. In a review, focusing on actions and processes sounds more constructive than blaming a person.", "bn": "Third conditional অতীতের অবাস্তব বা না-ঘটা পরিস্থিতি বর্ণনা করে। \"if\" + past perfect, তারপর \"would have\" + past participle বসে। সম্ভাব্য ফলাফলের জন্য \"could have\" এবং কম নিশ্চিত ফলাফলের জন্য \"might have\" ব্যবহার করুন। পর্যালোচনায় কোনো ব্যক্তিকে দোষ না দিয়ে কাজ ও প্রক্রিয়ার ওপর মনোযোগ দিলে তা বেশি গঠনমূলক শোনায়।" },
+                { "kind": "example", "en": "If we had tested earlier, we would have found the problem sooner.", "bn": "আমরা আগে পরীক্ষা করলে সমস্যাটি আরও তাড়াতাড়ি খুঁজে পেতাম।" },
+                { "kind": "example", "en": "If the requirements had been clearer, we could have met the deadline.", "bn": "প্রয়োজনীয়তাগুলো আরও স্পষ্ট হলে আমরা সময়সীমার মধ্যে কাজ শেষ করতে পারতাম।" },
+                { "kind": "commonMistake", "incorrect": "If we would have known, we would have acted.", "en": "If we had known, we would have acted.", "bn": "প্রমিত ইংরেজিতে \"if\" অংশে \"would have\" নয়, past perfect (had known) বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "b2-review-p1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "If we ___ the server logs, we would have seen the warning.", "bn": "সঠিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "The \"if\" clause takes the past perfect.", "bn": "\"if\" অংশে past perfect বসে।" },
+                  "options": [ { "text": "had checked", "correct": true }, { "text": "would check", "correct": false }, { "text": "have checked", "correct": false } ]
+                },
+                {
+                  "id": "b2-review-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "If I had left earlier, I would have ___ the train. (catch)", "bn": "বন্ধনীর verb-টির past participle লিখুন।" },
+                  "explanation": { "en": "The past participle of \"catch\" is \"caught\".", "bn": "\"catch\"-এর past participle \"caught\"।" },
+                  "acceptedAnswers": ["caught"]
+                },
+                {
+                  "id": "b2-review-p3", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Which word means \"to stop something from happening\"?", "bn": "কোন শব্দটির অর্থ \"কোনো কিছু ঘটতে না দেওয়া\"?" },
+                  "explanation": { "en": "To prevent something is to stop it from happening.", "bn": "Prevent মানে কোনো কিছু ঘটতে না দেওয়া।" },
+                  "options": [ { "text": "prevent", "correct": true }, { "text": "predict", "correct": false }, { "text": "prepare", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b2-review-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Past perfect in the \"if\" clause, \"would have\" in the result.", "bn": "\"if\" অংশে past perfect, ফলাফল অংশে \"would have\"।" },
+                  "options": [ { "text": "If she had asked, I would have helped.", "correct": true }, { "text": "If she would have asked, I had helped.", "correct": false }, { "text": "If she asked, I would have help.", "correct": false } ]
+                },
+                {
+                  "id": "b2-review-a2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "If they had told us, we could have ___ the delay. (prevent)", "bn": "বন্ধনীর verb-টির past participle লিখুন।" },
+                  "explanation": { "en": "Use the past participle after \"could have\".", "bn": "\"could have\"-এর পরে past participle বসে।" },
+                  "acceptedAnswers": ["prevented"]
+                },
+                {
+                  "id": "b2-review-a3", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "Read the passage \"A Release Review\". Why did the team miss the deadline?", "bn": "\"A Release Review\" অনুচ্ছেদটি পড়ুন। দলটি কেন সময়সীমা পার করেছিল?" },
+                  "explanation": { "en": "The passage says testing began late, so a serious error was found close to the release.", "bn": "অনুচ্ছেদে বলা হয়েছে, পরীক্ষা দেরিতে শুরু হওয়ায় রিলিজের কাছাকাছি সময়ে একটি গুরুতর ত্রুটি ধরা পড়ে।" },
+                  "options": [ { "text": "Testing started too late.", "correct": true }, { "text": "The client cancelled the project.", "correct": false }, { "text": "The team was too small to write the code.", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "b2-reading-release", "titleEn": "A Release Review", "bodyEn": "Our team missed last month's release deadline by four days. Development finished on schedule, but testing did not begin until the final week. As a result, we discovered a serious payment error only two days before the release. If testing had started earlier, we could have fixed the error without delaying our customers. For the next release, early testing will be a priority." }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
