@@ -9,6 +9,7 @@ import 'package:fluentpath/features/speech_practice/data/speech_input.dart';
 import 'package:fluentpath/features/speech_practice/domain/speaking_repository.dart';
 import 'package:fluentpath/features/speech_practice/domain/transcript_comparison.dart';
 import 'package:fluentpath/features/speech_practice/presentation/comparison_view.dart';
+import 'package:fluentpath/features/speech_practice/presentation/recording_panel.dart';
 import 'package:fluentpath/l10n/generated/app_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
@@ -34,6 +35,8 @@ class SpeakingScreen extends ConsumerStatefulWidget {
 class _SpeakingScreenState extends ConsumerState<SpeakingScreen> {
   late final StudyTracker _tracker;
   late final SpeechInput _input;
+  late final SpeechOutput _speech;
+  bool _recording = false;
   final Stopwatch _speaking = Stopwatch();
   int _index = 0;
   int? _played;
@@ -50,12 +53,14 @@ class _SpeakingScreenState extends ConsumerState<SpeakingScreen> {
       widget.mode == SpeakingMode.speaking ? 'speaking' : 'shadowing',
     );
     _input = ref.read(speechInputProvider);
+    _speech = ref.read(speechOutputProvider);
   }
 
   @override
   void dispose() {
     _input.cancel();
-    _tracker.finish();
+    _speech.stop();
+    _tracker.close();
     super.dispose();
   }
 
@@ -178,7 +183,18 @@ class _SpeakingScreenState extends ConsumerState<SpeakingScreen> {
           label: _listening ? l10n.stopListening : l10n.startSpeaking,
           icon: _listening ? Icons.stop : Icons.mic,
           expand: true,
-          onPressed: _listening ? _input.stop : () => _start(sentence.en),
+          // Android gives the microphone to only one of them at a time.
+          onPressed: _listening
+              ? _input.stop
+              : _recording
+              ? null
+              : () => _start(sentence.en),
+        ),
+        const SizedBox(height: AppSpacing.sm),
+        RecordingPanel(
+          key: ValueKey('recording-$_index'),
+          enabled: !_listening,
+          onRecordingChanged: (value) => setState(() => _recording = value),
         ),
         if (_unavailable) ...[
           const SizedBox(height: AppSpacing.sm),
@@ -204,11 +220,15 @@ class _SpeakingScreenState extends ConsumerState<SpeakingScreen> {
           expand: true,
           onPressed: _listening
               ? null
-              : () => setState(() {
-                  _index++;
-                  _transcript = '';
-                  _result = null;
-                }),
+              : () {
+                  setState(() {
+                    _index++;
+                    _recording = false;
+                    _transcript = '';
+                    _result = null;
+                  });
+                  if (_index >= sentences.length) _tracker.finish();
+                },
         ),
       ],
     );

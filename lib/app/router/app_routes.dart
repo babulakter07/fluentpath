@@ -20,4 +20,17 @@ abstract final class AppRoutes {
   static const String listening = '/listening';
   static const String speaking = '/speaking';
   static const String shadowing = '/shadowing';
+  static const String reading = '/reading';
+  static const String listeningLab = '/listening-lab';
+  static const String writing = '/writing';
+  static const String conversation = '/conversation';
+  static const String career = '/career';
+  static const String levelTest = '/level-test';
+  static const String weeklyTest = '/weekly-test';
+  static const String grammarQuiz = '/grammar-quiz';
+  static const String reminders = '/reminders';
+  static const String backup = '/backup';
+  static const String about = '/about';
+  static const String videos = '/videos';
+  static const String news = '/news';
 }

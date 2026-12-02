@@ -34,8 +34,17 @@ void main() {
 
     expect(firstVersions, hasLength(6));
     expect(await db.select(db.contentVersions).get(), firstVersions);
-    expect(await db.select(db.lessons).get(), hasLength(6));
-    expect(await db.select(db.exercises).get(), hasLength(36));
+    final lessons = bundledPacks().expand((pack) => pack.lessons).toList();
+    expect(await db.select(db.lessons).get(), hasLength(lessons.length));
+    expect(
+      await db.select(db.exercises).get(),
+      hasLength(
+        lessons.fold<int>(
+          0,
+          (total, l) => total + l.practice.length + l.assessment.length,
+        ),
+      ),
+    );
     expect(await db.customSelect('PRAGMA foreign_key_check').get(), isEmpty);
   });
 
@@ -45,15 +54,23 @@ void main() {
     final levels = await content.levels();
     expect(levels.map((level) => level.code), cefrLevelCodes);
     for (final level in levels) {
-      final summary = (await content.lessonsForLevel(level.code)).single;
-      final lesson = (await content.lesson(summary.id))!;
-      expect(lesson.sections, isNotEmpty);
-      expect(lesson.vocabulary, isNotEmpty);
-      expect(lesson.practice, hasLength(3));
-      expect(lesson.assessment, hasLength(3));
-      expect(lesson.readings, hasLength(1));
-      for (final exercise in [...lesson.practice, ...lesson.assessment]) {
-        expect(exercise.options.any((option) => option.isCorrect), isTrue);
+      final authored = bundledPacks()
+          .firstWhere((pack) => pack.levelCode == level.code)
+          .lessons
+          .toList();
+      final summaries = await content.lessonsForLevel(level.code);
+      // Teaching order survives the import.
+      expect(summaries.map((s) => s.id), authored.map((l) => l.id));
+      for (final (index, summary) in summaries.indexed) {
+        final lesson = (await content.lesson(summary.id))!;
+        expect(lesson.sections, isNotEmpty);
+        expect(lesson.vocabulary, isNotEmpty);
+        expect(lesson.practice, hasLength(authored[index].practice.length));
+        expect(lesson.assessment, hasLength(authored[index].assessment.length));
+        expect(lesson.readings, hasLength(1));
+        for (final exercise in [...lesson.practice, ...lesson.assessment]) {
+          expect(exercise.options.any((option) => option.isCorrect), isTrue);
+        }
       }
     }
   });
@@ -61,7 +78,9 @@ void main() {
   test('a lesson keeps its authored order and details', () async {
     final pack = bundledPacks().first;
     await importer.importPacks([pack]);
-    final authored = pack.lessons.single;
+    final authored = pack.lessons.firstWhere(
+      (lesson) => lesson.id == 'a0-introduce-yourself',
+    );
 
     final lesson = (await content.lesson(authored.id))!;
 

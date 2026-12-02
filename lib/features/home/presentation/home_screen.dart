@@ -1,8 +1,7 @@
 import 'package:fluentpath/core/design_system/design_system.dart';
-import 'package:fluentpath/core/state/learner_data_revision.dart';
 import 'package:fluentpath/features/content/presentation/content_widgets.dart';
 import 'package:fluentpath/features/home/presentation/dashboard.dart';
-import 'package:fluentpath/features/profile/data/profile_providers.dart';
+import 'package:fluentpath/features/progress/domain/daily_challenges.dart';
 import 'package:fluentpath/features/progress/domain/recommendation_engine.dart';
 import 'package:fluentpath/features/progress/domain/study_rules.dart';
 import 'package:fluentpath/features/progress/presentation/labels.dart';
@@ -17,6 +16,9 @@ class HomeActions {
     required this.openMistakes,
     required this.openListening,
     required this.openPractice,
+    required this.openDailyChallenge,
+    required this.openLevelTest,
+    required this.openWeeklyTest,
   });
 
   final ValueChanged<String> openLesson;
@@ -24,6 +26,9 @@ class HomeActions {
   final VoidCallback openMistakes;
   final VoidCallback openListening;
   final VoidCallback openPractice;
+  final VoidCallback openDailyChallenge;
+  final VoidCallback openLevelTest;
+  final VoidCallback openWeeklyTest;
 }
 
 class HomeScreen extends ConsumerWidget {
@@ -95,23 +100,52 @@ class HomeScreen extends ConsumerWidget {
                 Text(l10n.levelReady(data.profile.levelCode)),
                 const SizedBox(height: AppSpacing.sm),
                 AppButton(
-                  label: l10n.levelUp(
+                  label: l10n.takeLevelTest(
                     LevelProgression.nextLevel(data.profile.levelCode)!,
                   ),
-                  onPressed: () async {
-                    await ref
-                        .read(profileRepositoryProvider)
-                        .setLevel(
-                          data.profile.id,
-                          LevelProgression.nextLevel(data.profile.levelCode)!,
-                        );
-                    ref.read(learnerDataRevisionProvider.notifier).bump();
-                  },
+                  onPressed: actions.openLevelTest,
                 ),
               ],
             ),
           ),
         ],
+        const SizedBox(height: AppSpacing.sm),
+        AppCard(
+          padding: EdgeInsets.zero,
+          child: Column(
+            children: [
+              ListTile(
+                leading: const Icon(Icons.today_outlined),
+                title: Text(l10n.dailyChallenge),
+                subtitle: Text(
+                  l10n.challengesDone(
+                    data.challengesDone.length,
+                    ChallengeKind.values.length,
+                  ),
+                ),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: actions.openDailyChallenge,
+              ),
+              ListTile(
+                leading: Icon(
+                  data.weeklyTestDone
+                      ? Icons.check_circle
+                      : Icons.assignment_outlined,
+                  semanticLabel: data.weeklyTestDone ? l10n.statusDone : null,
+                ),
+                title: Text(l10n.weeklyTitle),
+                subtitle: Text(
+                  l10n.weeklyGoalDays(
+                    data.studyDaysThisWeek,
+                    weeklyStudyDayGoal,
+                  ),
+                ),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: actions.openWeeklyTest,
+              ),
+            ],
+          ),
+        ),
         if (nextLesson != null) ...[
           AppSectionTitle(l10n.continueLearning),
           AppCard(

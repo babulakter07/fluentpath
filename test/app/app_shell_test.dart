@@ -21,7 +21,7 @@ void main() {
     const expected = {
       'Learn': 'Lessons',
       'Practice': 'Daily challenge',
-      'AI Tutor': 'The tutor is not available yet',
+      'AI Tutor': 'Study helper (rules, not AI)',
       'Profile': 'Statistics',
       'Home': 'Hello, Learner',
     };
@@ -79,6 +79,11 @@ void main() {
     await app.pump(tester);
     await openSettings(tester);
 
+    await tester.scrollUntilVisible(
+      find.text('Dark'),
+      100,
+      scrollable: find.byType(Scrollable).last,
+    );
     await tester.tap(find.text('Dark'));
     await tester.pumpAndSettle();
     expect(app.settings.settings.theme, AppThemePreference.dark);

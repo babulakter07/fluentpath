@@ -1,0 +1,124 @@
+{
+  "formatVersion": 1,
+  "scenarios": [
+    {
+      "id": "conv-meeting-someone", "category": "daily", "levelCode": "A0",
+      "title": { "en": "Meeting Someone New", "bn": "নতুন কারও সাথে পরিচয়" },
+      "situation": { "en": "You meet a new classmate.", "bn": "আপনার একজন নতুন সহপাঠীর সাথে দেখা হলো।" },
+      "turns": [
+        { "partner": "Hello! My name is Sara. What is your name?", "partnerBn": "হ্যালো! আমার নাম সারা। আপনার নাম কী?", "task": { "en": "Greet Sara and say your name.", "bn": "সারাকে সম্ভাষণ জানিয়ে নিজের নাম বলুন।" }, "samples": ["Hello, Sara. My name is Rafi.", "Hi! I am Rafi."], "keyPhrases": ["my name is", "i am", "i'm"] },
+        { "partner": "Nice to meet you. Where are you from?", "partnerBn": "পরিচিত হয়ে ভালো লাগল। আপনি কোথা থেকে এসেছেন?", "task": { "en": "Reply politely and say where you are from.", "bn": "ভদ্রভাবে উত্তর দিয়ে বলুন আপনি কোথা থেকে এসেছেন।" }, "samples": ["Nice to meet you too. I am from Bangladesh.", "Nice to meet you too. I'm from Dhaka."], "keyPhrases": ["nice to meet you too", "i am from", "i'm from"] },
+        { "partner": "Great. See you in class!", "partnerBn": "চমৎকার। ক্লাসে দেখা হবে!", "task": { "en": "Say goodbye.", "bn": "বিদায় জানান।" }, "samples": ["See you! Goodbye.", "See you in class. Bye!"], "keyPhrases": ["see you", "goodbye", "bye"] }
+      ]
+    },
+    {
+      "id": "conv-cafe", "category": "daily", "levelCode": "A1",
+      "title": { "en": "At a Café", "bn": "ক্যাফেতে" },
+      "situation": { "en": "You are ordering at a café.", "bn": "আপনি একটি ক্যাফেতে অর্ডার দিচ্ছেন।" },
+      "turns": [
+        { "partner": "Good morning. What can I get for you?", "partnerBn": "সুপ্রভাত। আপনাকে কী দিতে পারি?", "task": { "en": "Order a drink politely.", "bn": "ভদ্রভাবে একটি পানীয় অর্ডার করুন।" }, "samples": ["Can I have a cup of tea, please?", "I would like a coffee, please."], "keyPhrases": ["can i have", "i would like", "i'd like", "please"] },
+        { "partner": "Would you like anything to eat?", "partnerBn": "কিছু খাবেন কি?", "task": { "en": "Accept or politely refuse.", "bn": "রাজি হন অথবা ভদ্রভাবে না বলুন।" }, "samples": ["Yes, please. I would like a sandwich.", "No, thank you. Just the tea."], "keyPhrases": ["yes, please", "no, thank you", "no thanks"] },
+        { "partner": "That's three dollars, please.", "partnerBn": "তিন ডলার হয়েছে।", "task": { "en": "Pay and thank the server.", "bn": "টাকা দিয়ে ধন্যবাদ জানান।" }, "samples": ["Here you are. Thank you.", "Here you go. Thanks a lot."], "keyPhrases": ["here you are", "here you go", "thank"] }
+      ]
+    },
+    {
+      "id": "conv-doctor", "category": "daily", "levelCode": "A2",
+      "title": { "en": "Seeing a Doctor", "bn": "ডাক্তার দেখানো" },
+      "situation": { "en": "You feel unwell and visit a doctor.", "bn": "আপনি অসুস্থ বোধ করছেন এবং ডাক্তারের কাছে গেছেন।" },
+      "turns": [
+        { "partner": "Good afternoon. What seems to be the problem?", "partnerBn": "শুভ অপরাহ্ন। সমস্যাটা কী?", "task": { "en": "Describe two symptoms.", "bn": "দুটি উপসর্গ বলুন।" }, "samples": ["I have a headache and a sore throat.", "I've got a fever and I feel very tired."], "keyPhrases": ["i have", "i've got", "i feel"] },
+        { "partner": "How long have you felt like this?", "partnerBn": "কতদিন ধরে এমন লাগছে?", "task": { "en": "Say how long.", "bn": "কতদিন ধরে তা বলুন।" }, "samples": ["I have felt like this for two days.", "Since Monday."], "keyPhrases": ["for", "since"] },
+        { "partner": "It looks like a cold. You should rest and drink plenty of water.", "partnerBn": "মনে হচ্ছে ঠান্ডা লেগেছে। বিশ্রাম নিন এবং প্রচুর পানি পান করুন।", "task": { "en": "Ask whether you need medicine.", "bn": "ওষুধ লাগবে কি না জিজ্ঞাসা করুন।" }, "samples": ["Do I need any medicine?", "Should I take any medicine?"], "keyPhrases": ["do i need", "should i take"] }
+      ]
+    },
+    {
+      "id": "conv-solve-problem", "category": "daily", "levelCode": "B1",
+      "title": { "en": "Returning a Faulty Item", "bn": "ত্রুটিপূর্ণ পণ্য ফেরত" },
+      "situation": { "en": "The headphones you bought last week have stopped working.", "bn": "গত সপ্তাহে কেনা হেডফোনটি আর কাজ করছে না।" },
+      "turns": [
+        { "partner": "Hello, how can I help you today?", "partnerBn": "হ্যালো, আজ কীভাবে সাহায্য করতে পারি?", "task": { "en": "Explain what you bought, when, and what is wrong.", "bn": "কী কিনেছেন, কবে এবং সমস্যা কী তা বলুন।" }, "samples": ["I bought these headphones last week, but one side has stopped working."], "keyPhrases": ["i bought", "stopped working", "doesn't work", "does not work"] },
+        { "partner": "I'm sorry to hear that. Have you tried them with another device?", "partnerBn": "শুনে দুঃখিত। অন্য ডিভাইসে চেষ্টা করেছেন?", "task": { "en": "Say what you have already tried.", "bn": "ইতিমধ্যে কী কী চেষ্টা করেছেন বলুন।" }, "samples": ["Yes, I have tried them with my laptop and my phone, and the problem is the same."], "keyPhrases": ["i have tried", "i've tried", "i tried"] },
+        { "partner": "We can repair them or exchange them. What would you prefer?", "partnerBn": "আমরা এটি মেরামত করে দিতে বা বদলে দিতে পারি। কোনটি চান?", "task": { "en": "State your preference politely and give a reason.", "bn": "ভদ্রভাবে পছন্দ ও কারণ বলুন।" }, "samples": ["I would rather exchange them, because I need them for work.", "I'd prefer a new pair, if that's possible, because I use them every day."], "keyPhrases": ["i would rather", "i'd rather", "i would prefer", "i'd prefer", "because"] }
+      ]
+    },
+    {
+      "id": "career-self-intro", "category": "selfIntroduction", "levelCode": "A2",
+      "title": { "en": "Introduce Yourself Professionally", "bn": "পেশাগতভাবে নিজের পরিচয়" },
+      "situation": { "en": "An interviewer asks you to introduce yourself.", "bn": "সাক্ষাৎকার গ্রহণকারী আপনাকে নিজের পরিচয় দিতে বলছেন।" },
+      "turns": [
+        { "partner": "Thank you for coming in. Could you tell me about yourself?", "partnerBn": "আসার জন্য ধন্যবাদ। নিজের সম্পর্কে কিছু বলবেন?", "task": { "en": "Give your name, current role or studies, and main strength.", "bn": "নাম, বর্তমান পেশা বা পড়াশোনা এবং প্রধান দক্ষতা বলুন।" }, "samples": ["My name is Tania. I am a software developer with two years of experience. I am good at solving problems and I enjoy learning new tools."], "keyPhrases": ["my name is", "experience", "i am good at", "i'm good at", "i enjoy"] },
+        { "partner": "Why are you interested in this position?", "partnerBn": "এই পদে আগ্রহী কেন?", "task": { "en": "Connect the job to your goals.", "bn": "চাকরিটির সাথে আপনার লক্ষ্যের সম্পর্ক বলুন।" }, "samples": ["I am interested in this role because I would like to work on products that many people use, and your team does exactly that."], "keyPhrases": ["because", "i am interested", "i would like", "i'd like"] }
+      ]
+    },
+    {
+      "id": "career-hr-interview", "category": "hrInterview", "levelCode": "B1",
+      "title": { "en": "HR Interview", "bn": "এইচআর সাক্ষাৎকার" },
+      "situation": { "en": "A first-round interview with an HR officer.", "bn": "এইচআর কর্মকর্তার সাথে প্রথম ধাপের সাক্ষাৎকার।" },
+      "turns": [
+        { "partner": "What would you say is your greatest strength?", "partnerBn": "আপনার সবচেয়ে বড় গুণ কী বলে মনে করেন?", "task": { "en": "Name one strength and prove it with an example.", "bn": "একটি গুণ বলে উদাহরণ দিয়ে প্রমাণ করুন।" }, "samples": ["My greatest strength is that I stay organised. For example, in my last job I created a checklist that helped our team avoid missed deadlines."], "keyPhrases": ["my greatest strength", "for example", "for instance"] },
+        { "partner": "And what is an area you are trying to improve?", "partnerBn": "কোন দিকটি উন্নত করার চেষ্টা করছেন?", "task": { "en": "Give an honest weakness and what you are doing about it.", "bn": "সৎভাবে একটি দুর্বলতা ও তা কাটানোর উদ্যোগ বলুন।" }, "samples": ["I used to feel nervous when speaking in meetings, so I have been preparing short notes and asking at least one question each time."], "keyPhrases": ["i used to", "i have been", "i am working on", "i'm working on"] },
+        { "partner": "Tell me about a time you had a disagreement at work or university.", "partnerBn": "কর্মক্ষেত্রে বা বিশ্ববিদ্যালয়ে মতবিরোধের একটি ঘটনা বলুন।", "task": { "en": "Describe the situation, your action and the result.", "bn": "পরিস্থিতি, আপনার পদক্ষেপ ও ফলাফল বলুন।" }, "samples": ["During a group project, two of us disagreed about the design. I suggested that we test both ideas with a few users. The results made the choice clear, and we finished on time."], "keyPhrases": ["i suggested", "as a result", "in the end", "we agreed"] },
+        { "partner": "Do you have any questions for us?", "partnerBn": "আমাদের কাছে কোনো প্রশ্ন আছে?", "task": { "en": "Ask a thoughtful question.", "bn": "একটি ভেবেচিন্তে করা প্রশ্ন করুন।" }, "samples": ["Yes. What would success look like in the first six months of this role?", "Could you tell me how new team members are supported?"], "keyPhrases": ["what would", "could you tell me", "how does", "how are"] }
+      ]
+    },
+    {
+      "id": "career-office-help", "category": "office", "levelCode": "B1",
+      "title": { "en": "Asking a Colleague for Help", "bn": "সহকর্মীর সাহায্য চাওয়া" },
+      "situation": { "en": "You need help from a busy colleague.", "bn": "ব্যস্ত একজন সহকর্মীর সাহায্য দরকার।" },
+      "turns": [
+        { "partner": "Hi. I'm a bit busy. What's up?", "partnerBn": "হাই। আমি একটু ব্যস্ত। কী ব্যাপার?", "task": { "en": "Ask politely for a few minutes and say why.", "bn": "ভদ্রভাবে কয়েক মিনিট সময় চান এবং কারণ বলুন।" }, "samples": ["Sorry to interrupt. Could you spare ten minutes later to help me with the sales report?"], "keyPhrases": ["sorry to interrupt", "could you", "would you mind"] },
+        { "partner": "I can help after lunch. Is that all right?", "partnerBn": "দুপুরের খাবারের পর সাহায্য করতে পারি। চলবে?", "task": { "en": "Agree, confirm the time and thank them.", "bn": "রাজি হয়ে সময় নিশ্চিত করুন ও ধন্যবাদ দিন।" }, "samples": ["That would be great. Shall we say two o'clock? Thanks, I really appreciate it."], "keyPhrases": ["that would be great", "shall we", "i appreciate", "thank"] }
+      ]
+    },
+    {
+      "id": "career-standup", "category": "meeting", "levelCode": "B1",
+      "title": { "en": "Daily Stand-up Meeting", "bn": "দৈনিক স্ট্যান্ড-আপ মিটিং" },
+      "situation": { "en": "Your team shares progress each morning.", "bn": "প্রতিদিন সকালে আপনার দল অগ্রগতি জানায়।" },
+      "turns": [
+        { "partner": "Your turn. What did you work on yesterday?", "partnerBn": "এবার আপনি। গতকাল কী নিয়ে কাজ করেছেন?", "task": { "en": "Report finished work in the past tense.", "bn": "past tense-এ সম্পন্ন কাজ জানান।" }, "samples": ["Yesterday I fixed the login bug and reviewed two pull requests."], "keyPhrases": ["yesterday i", "i finished", "i fixed", "i worked on", "i completed"] },
+        { "partner": "What are you doing today?", "partnerBn": "আজ কী করবেন?", "task": { "en": "Say your plan.", "bn": "আজকের পরিকল্পনা বলুন।" }, "samples": ["Today I'm going to test the payment screen.", "I'm working on the payment screen today."], "keyPhrases": ["today i", "i'm going to", "i am going to", "i will", "i plan to"] },
+        { "partner": "Is anything blocking you?", "partnerBn": "কোনো কিছুতে আটকে আছেন?", "task": { "en": "Describe a blocker and what you need, or say you have none.", "bn": "কোনো বাধা থাকলে তা ও আপনার কী প্রয়োজন বলুন, না থাকলে সেটিও জানান।" }, "samples": ["I'm waiting for access to the test server. Could someone approve my request?", "No blockers at the moment."], "keyPhrases": ["waiting for", "blocked", "no blockers", "could someone", "i need"] }
+      ]
+    },
+    {
+      "id": "career-project", "category": "projectExplanation", "levelCode": "B2",
+      "title": { "en": "Explain Your Project", "bn": "নিজের প্রকল্প ব্যাখ্যা করা" },
+      "situation": { "en": "A technical interviewer asks about your work.", "bn": "টেকনিক্যাল সাক্ষাৎকার গ্রহণকারী আপনার কাজ সম্পর্কে জানতে চাইছেন।" },
+      "turns": [
+        { "partner": "Walk me through a project you're proud of.", "partnerBn": "যে প্রকল্প নিয়ে আপনি গর্বিত, সেটি ধাপে ধাপে বলুন।", "task": { "en": "State the purpose, the users and your role.", "bn": "উদ্দেশ্য, ব্যবহারকারী ও আপনার ভূমিকা বলুন।" }, "samples": ["I helped build a booking system used by travel agents. Its purpose was to reduce the time needed to issue a ticket. I was responsible for the payment service."], "keyPhrases": ["i was responsible for", "the purpose", "the goal", "my role", "used by"] },
+        { "partner": "What was the hardest technical problem?", "partnerBn": "সবচেয়ে কঠিন প্রযুক্তিগত সমস্যা কী ছিল?", "task": { "en": "Explain the problem, your solution and the trade-off.", "bn": "সমস্যা, সমাধান ও তার সুবিধা-অসুবিধা বলুন।" }, "samples": ["The hardest part was preventing duplicate payments when the network failed. We gave each request a unique key, which added some complexity but made retries safe."], "keyPhrases": ["the hardest", "the challenge", "we solved", "which", "trade-off"] },
+        { "partner": "Looking back, what would you do differently?", "partnerBn": "পেছনে ফিরে দেখলে কী ভিন্নভাবে করতেন?", "task": { "en": "Use \"would have\" to reflect.", "bn": "\"would have\" ব্যবহার করে পর্যালোচনা করুন।" }, "samples": ["If I could start again, I would add monitoring from the beginning. If we had done that the first time, we would have found the slow queries much earlier."], "keyPhrases": ["i would", "i'd", "would have"] }
+      ]
+    },
+    {
+      "id": "career-presentation", "category": "presentation", "levelCode": "B2",
+      "title": { "en": "Open and Close a Presentation", "bn": "উপস্থাপনার শুরু ও শেষ" },
+      "situation": { "en": "You are presenting results to your department.", "bn": "আপনি বিভাগের সামনে ফলাফল উপস্থাপন করছেন।" },
+      "turns": [
+        { "partner": "Whenever you're ready, please begin.", "partnerBn": "প্রস্তুত হলে শুরু করুন।", "task": { "en": "Welcome the audience and give your agenda.", "bn": "শ্রোতাদের স্বাগত জানিয়ে আলোচ্যসূচি বলুন।" }, "samples": ["Good morning, everyone. Today I'd like to talk about last quarter's results. First, I'll look at sales, then customer feedback, and finally our plan."], "keyPhrases": ["i'd like to", "i would like to", "first", "finally"] },
+        { "partner": "Sorry, could you explain that sales figure again?", "partnerBn": "দুঃখিত, বিক্রির সংখ্যাটি আবার বুঝিয়ে বলবেন?", "task": { "en": "Handle the question and clarify.", "bn": "প্রশ্নটি সামলে বিষয়টি স্পষ্ট করুন।" }, "samples": ["Of course. To put it another way, we sold fifteen percent more than in the same quarter last year."], "keyPhrases": ["of course", "to put it another way", "in other words", "good question"] },
+        { "partner": "Thank you. Anything to add before we finish?", "partnerBn": "ধন্যবাদ। শেষ করার আগে কিছু যোগ করবেন?", "task": { "en": "Summarise and invite questions.", "bn": "সারসংক্ষেপ করে প্রশ্ন আহ্বান করুন।" }, "samples": ["To sum up, sales are growing, but we need to answer customers faster. I'm happy to take any questions."], "keyPhrases": ["to sum up", "in summary", "to conclude", "questions"] }
+      ]
+    },
+    {
+      "id": "career-client", "category": "clientCommunication", "levelCode": "C1",
+      "title": { "en": "Managing a Client's Request", "bn": "ক্লায়েন্টের অনুরোধ সামলানো" },
+      "situation": { "en": "A client asks for a new feature close to the deadline.", "bn": "সময়সীমার কাছাকাছি এসে ক্লায়েন্ট নতুন ফিচার চাইছেন।" },
+      "turns": [
+        { "partner": "We really need the export feature included in this release. It shouldn't take long, should it?", "partnerBn": "এই রিলিজেই এক্সপোর্ট ফিচারটি আমাদের খুব দরকার। বেশি সময় লাগার কথা না, তাই না?", "task": { "en": "Acknowledge the need without promising, and raise your concern diplomatically.", "bn": "প্রতিশ্রুতি না দিয়ে প্রয়োজনটি স্বীকার করুন এবং কূটনৈতিকভাবে উদ্বেগ জানান।" }, "samples": ["I can see why the export matters to your team. I'm slightly concerned, though, that adding it now might put the release date at risk."], "keyPhrases": ["i can see why", "i understand", "i'm concerned", "i'm slightly concerned", "might"] },
+        { "partner": "So you're saying no?", "partnerBn": "তার মানে আপনি না বলছেন?", "task": { "en": "Offer two realistic options.", "bn": "দুটি বাস্তবসম্মত বিকল্প দিন।" }, "samples": ["Not at all. We could either ship a basic version on the original date, or include the full export and push the release back by a week. Which would serve you better?"], "keyPhrases": ["not at all", "we could either", "alternatively", "which would"] },
+        { "partner": "Let me check with my manager.", "partnerBn": "আমি ম্যানেজারের সাথে কথা বলে দেখি।", "task": { "en": "Agree the next step and a date.", "bn": "পরবর্তী পদক্ষেপ ও তারিখ ঠিক করুন।" }, "samples": ["Of course. I'll send a short summary of both options this afternoon. Would it be possible to have your decision by Thursday?"], "keyPhrases": ["i'll send", "i will send", "would it be possible", "by thursday"] }
+      ]
+    },
+    {
+      "id": "career-negotiation", "category": "hrInterview", "levelCode": "C1",
+      "title": { "en": "Discussing a Job Offer", "bn": "চাকরির প্রস্তাব নিয়ে আলোচনা" },
+      "situation": { "en": "You have received an offer and want to discuss the salary.", "bn": "আপনি চাকরির প্রস্তাব পেয়েছেন এবং বেতন নিয়ে আলোচনা করতে চান।" },
+      "turns": [
+        { "partner": "We're delighted to offer you the role. How does the package sound?", "partnerBn": "আপনাকে পদটি দিতে পেরে আমরা আনন্দিত। প্যাকেজটি কেমন লাগছে?", "task": { "en": "Show enthusiasm, then open the salary discussion.", "bn": "আগ্রহ দেখিয়ে বেতনের আলোচনা শুরু করুন।" }, "samples": ["Thank you, I'm really excited about the role. Before accepting, I was hoping we could discuss the base salary."], "keyPhrases": ["excited", "i was hoping", "would you be open to", "could we discuss"] },
+        { "partner": "What figure did you have in mind?", "partnerBn": "কত অঙ্ক ভেবেছেন?", "task": { "en": "Give a figure or range with a justification.", "bn": "যুক্তিসহ একটি অঙ্ক বা পরিসর বলুন।" }, "samples": ["Given my experience leading two releases and the market rate for similar roles, I was thinking of a figure about ten percent higher."], "keyPhrases": ["given", "based on", "i was thinking", "market"] },
+        { "partner": "I'm not sure we can stretch that far.", "partnerBn": "অতটা বাড়ানো সম্ভব হবে কি না নিশ্চিত নই।", "task": { "en": "Stay flexible and propose another form of value.", "bn": "নমনীয় থেকে অন্য কোনো সুবিধার প্রস্তাব দিন।" }, "samples": ["I understand there may be limits. If the salary is fixed, would there be any flexibility on a six-month review or a training budget?"], "keyPhrases": ["i understand", "flexibility", "would there be", "if the salary"] }
+      ]
+    }
+  ]
+}

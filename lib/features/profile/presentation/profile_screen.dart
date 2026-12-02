@@ -93,6 +93,9 @@ class ProfileScreen extends ConsumerWidget {
               data.achievements.contains(achievement.code)
                   ? Icons.emoji_events
                   : Icons.lock_outline,
+              semanticLabel: data.achievements.contains(achievement.code)
+                  ? l10n.statusDone
+                  : l10n.statusNotDone,
             ),
             title: Text(achievementLabel(l10n, achievement.code)),
           ),
@@ -183,6 +186,7 @@ class _GoalEditor extends ConsumerStatefulWidget {
 class _GoalEditorState extends ConsumerState<_GoalEditor> {
   late Set<LearningGoal> _goals = widget.profile.goals;
   late int _minutes = widget.profile.dailyStudyMinutes;
+  bool _saving = false;
 
   @override
   Widget build(BuildContext context) {
@@ -202,9 +206,10 @@ class _GoalEditorState extends ConsumerState<_GoalEditor> {
         const SizedBox(height: AppSpacing.md),
         AppButton(
           label: l10n.actionSave,
-          onPressed: _goals.isEmpty
+          onPressed: _goals.isEmpty || _saving
               ? null
               : () async {
+                  setState(() => _saving = true);
                   await ref
                       .read(profileRepositoryProvider)
                       .updatePreferences(

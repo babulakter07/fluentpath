@@ -34,7 +34,7 @@ class _FlashcardsScreenState extends ConsumerState<FlashcardsScreen> {
 
   @override
   void dispose() {
-    _tracker.finish();
+    _tracker.close();
     super.dispose();
   }
 
@@ -69,6 +69,7 @@ class _FlashcardsScreenState extends ConsumerState<FlashcardsScreen> {
           _index++;
           _revealed = false;
         });
+        if (_index >= _cards!.length) await _tracker.finish();
       }
     } catch (error, stackTrace) {
       FlutterError.reportError(

@@ -1,31 +1,509 @@
 {
   "formatVersion": 1,
   "packId": "starter-c1",
-  "contentVersion": 1,
+  "contentVersion": 3,
   "levelCode": "C1",
   "grammarTopics": [
     {
       "id": "c1-hedging",
       "title": { "en": "Hedging", "bn": "Hedging (সংযত ও কূটনৈতিক ভাষা)" },
       "summary": { "en": "Soften claims and disagreement without losing clarity.", "bn": "স্পষ্টতা বজায় রেখে দাবি ও দ্বিমত নরমভাবে প্রকাশ করুন।" }
+    },
+    {
+      "id": "c1-inversion",
+      "title": { "en": "Inversion for Emphasis", "bn": "জোর দেওয়ার জন্য Inversion" },
+      "summary": { "en": "Change the normal word order to add emphasis in formal English.", "bn": "আনুষ্ঠানিক ইংরেজিতে জোর দিতে বাক্যের স্বাভাবিক শব্দক্রম বদলান।" }
+    },
+    {
+      "id": "c1-cleft-sentences",
+      "title": { "en": "Cleft Sentences", "bn": "Cleft Sentences (জোরদানকারী বিভক্ত বাক্য)" },
+      "summary": { "en": "Split a sentence to focus attention on one piece of information.", "bn": "একটি নির্দিষ্ট তথ্যের দিকে মনোযোগ টানতে বাক্যকে দুই অংশে ভাগ করুন।" }
+    },
+    {
+      "id": "c1-nominalization",
+      "title": { "en": "Nominalization and Formal Register", "bn": "Nominalization ও আনুষ্ঠানিক ভাষারীতি" },
+      "summary": { "en": "Turn actions and qualities into nouns to write concise formal English.", "bn": "কাজ ও গুণকে noun-এ রূপান্তর করে সংক্ষিপ্ত আনুষ্ঠানিক ইংরেজি লিখুন।" }
+    },
+    {
+      "id": "c1-diplomatic-language",
+      "title": { "en": "Diplomatic Professional Language", "bn": "কূটনৈতিক পেশাগত ভাষা" },
+      "summary": { "en": "Deliver bad news, give critical feedback and make sensitive requests tactfully.", "bn": "অপ্রিয় সংবাদ, সমালোচনামূলক মতামত ও সংবেদনশীল অনুরোধ কৌশলে প্রকাশ করুন।" }
+    },
+    {
+      "id": "c1-discourse-markers",
+      "title": { "en": "Discourse Markers and Collocations", "bn": "Discourse Marker ও Collocation" },
+      "summary": { "en": "Guide listeners through presentations and negotiations with precise linking phrases and word partnerships.", "bn": "সুনির্দিষ্ট সংযোজক বাক্যাংশ ও শব্দজোড় দিয়ে উপস্থাপনা ও দরকষাকষিতে শ্রোতাকে পথ দেখান।" }
     }
   ],
   "vocabulary": [
     {
-      "id": "c1-feasible", "word": "feasible", "partOfSpeech": "adjective", "ipa": "ˈfiːzəbəl",
-      "definitionEn": "Possible to do successfully.", "meaningBn": "বাস্তবায়নযোগ্য", "category": "planning",
-      "synonyms": ["viable", "achievable"], "antonyms": ["infeasible"],
+      "id": "c1-feasible",
+      "word": "feasible",
+      "partOfSpeech": "adjective",
+      "ipa": "ˈfiːzəbəl",
+      "definitionEn": "Possible to do successfully.",
+      "meaningBn": "বাস্তবায়নযোগ্য",
+      "category": "planning",
+      "synonyms": ["viable", "achievable"],
+      "antonyms": ["infeasible"],
       "examples": [ { "en": "It may not be feasible to finish the migration this quarter.", "bn": "এই ত্রৈমাসিকে মাইগ্রেশন শেষ করা হয়তো বাস্তবায়নযোগ্য হবে না।" } ]
     },
     {
-      "id": "c1-assumption", "word": "assumption", "partOfSpeech": "noun", "ipa": "əˈsʌmpʃən",
-      "definitionEn": "Something you accept as true without proof.", "meaningBn": "প্রমাণ ছাড়া সত্য বলে ধরে নেওয়া বিষয়; অনুমান", "category": "reasoning",
+      "id": "c1-assumption",
+      "word": "assumption",
+      "partOfSpeech": "noun",
+      "ipa": "əˈsʌmpʃən",
+      "definitionEn": "Something you accept as true without proof.",
+      "meaningBn": "প্রমাণ ছাড়া সত্য বলে ধরে নেওয়া বিষয়; অনুমান",
+      "category": "reasoning",
       "examples": [ { "en": "The estimate rests on the assumption that demand will stay stable.", "bn": "চাহিদা স্থিতিশীল থাকবে—এই অনুমানের ওপর হিসাবটি দাঁড়িয়ে আছে।" } ]
     },
     {
-      "id": "c1-reconsider", "word": "reconsider", "partOfSpeech": "verb", "ipa": "ˌriːkənˈsɪdər",
-      "definitionEn": "To think about a decision again, possibly in order to change it.", "meaningBn": "পুনর্বিবেচনা করা", "category": "decisions",
+      "id": "c1-reconsider",
+      "word": "reconsider",
+      "partOfSpeech": "verb",
+      "ipa": "ˌriːkənˈsɪdər",
+      "definitionEn": "To think about a decision again, possibly in order to change it.",
+      "meaningBn": "পুনর্বিবেচনা করা",
+      "category": "decisions",
       "examples": [ { "en": "We may need to reconsider the timeline.", "bn": "আমাদের হয়তো সময়সূচিটি পুনর্বিবেচনা করতে হবে।" } ]
+    },
+    {
+      "id": "c1-unprecedented",
+      "word": "unprecedented",
+      "partOfSpeech": "adjective",
+      "ipa": "ʌnˈpresɪdentɪd",
+      "definitionEn": "Never having happened or existed before.",
+      "meaningBn": "নজিরবিহীন; অভূতপূর্ব",
+      "category": "achievement",
+      "examples": [ { "en": "The company saw unprecedented demand.", "bn": "কোম্পানিটি নজিরবিহীন চাহিদা দেখেছে।" } ]
+    },
+    {
+      "id": "c1-compromise",
+      "word": "compromise",
+      "partOfSpeech": "verb",
+      "ipa": "ˈkɑːmprəmaɪz",
+      "definitionEn": "To weaken or damage something, for example standards or security.",
+      "meaningBn": "(মান বা নিরাপত্তা) ক্ষুণ্ন করা",
+      "category": "risk",
+      "examples": [ { "en": "We will never compromise customer safety.", "bn": "আমরা কখনোই গ্রাহকের নিরাপত্তার সঙ্গে আপস করব না।" } ]
+    },
+    {
+      "id": "c1-underestimate",
+      "word": "underestimate",
+      "partOfSpeech": "verb",
+      "ipa": "ˌʌndərˈestɪmeɪt",
+      "definitionEn": "To think that something is smaller, less important or less difficult than it really is.",
+      "meaningBn": "কম করে ধরা; অবমূল্যায়ন করা",
+      "category": "reasoning",
+      "antonyms": ["overestimate"],
+      "examples": [ { "en": "We underestimated the cost of training.", "bn": "আমরা প্রশিক্ষণের খরচ কম ধরেছিলাম।" } ]
+    },
+    {
+      "id": "c1-surpass",
+      "word": "surpass",
+      "partOfSpeech": "verb",
+      "ipa": "sərˈpæs",
+      "definitionEn": "To be or do better or greater than something.",
+      "meaningBn": "ছাড়িয়ে যাওয়া",
+      "category": "achievement",
+      "synonyms": ["exceed"],
+      "examples": [ { "en": "Sales surpassed our expectations.", "bn": "বিক্রি আমাদের প্রত্যাশা ছাড়িয়ে গেছে।" } ]
+    },
+    {
+      "id": "c1-breakthrough",
+      "word": "breakthrough",
+      "partOfSpeech": "noun",
+      "ipa": "ˈbreɪkθruː",
+      "definitionEn": "An important discovery or development that helps you make progress.",
+      "meaningBn": "যুগান্তকারী অগ্রগতি",
+      "category": "achievement",
+      "examples": [ { "en": "The new design was a major breakthrough.", "bn": "নতুন নকশাটি ছিল একটি বড় যুগান্তকারী অগ্রগতি।" } ]
+    },
+    {
+      "id": "c1-commitment",
+      "word": "commitment",
+      "partOfSpeech": "noun",
+      "ipa": "kəˈmɪtmənt",
+      "definitionEn": "A strong willingness to give your time and effort to something.",
+      "meaningBn": "অঙ্গীকার; নিষ্ঠা",
+      "category": "leadership",
+      "synonyms": ["dedication"],
+      "examples": [ { "en": "I want to thank you for your commitment.", "bn": "আপনাদের নিষ্ঠার জন্য আমি ধন্যবাদ জানাতে চাই।" } ]
+    },
+    {
+      "id": "c1-jeopardize",
+      "word": "jeopardize",
+      "partOfSpeech": "verb",
+      "ipa": "ˈdʒepərdaɪz",
+      "definitionEn": "To put something at risk of being harmed or lost.",
+      "meaningBn": "ঝুঁকিতে ফেলা",
+      "category": "risk",
+      "synonyms": ["endanger"],
+      "antonyms": ["safeguard"],
+      "examples": [ { "en": "A rushed launch could jeopardize our reputation.", "bn": "তাড়াহুড়ো করে উদ্বোধন করলে আমাদের সুনাম ঝুঁকিতে পড়তে পারে।" } ]
+    },
+    {
+      "id": "c1-resilience",
+      "word": "resilience",
+      "partOfSpeech": "noun",
+      "ipa": "rɪˈzɪliəns",
+      "definitionEn": "The ability to recover quickly from difficulties.",
+      "meaningBn": "ঘুরে দাঁড়ানোর ক্ষমতা; সহনশীলতা",
+      "category": "leadership",
+      "examples": [ { "en": "The team showed great resilience.", "bn": "দলটি ঘুরে দাঁড়ানোর অসাধারণ ক্ষমতা দেখিয়েছে।" } ]
+    },
+    {
+      "id": "c1-crux",
+      "word": "crux",
+      "partOfSpeech": "noun",
+      "ipa": "krʌks",
+      "definitionEn": "The most important or most difficult part of a problem or argument.",
+      "meaningBn": "মূল বিষয়; আসল সমস্যার কেন্দ্রবিন্দু",
+      "category": "analysis",
+      "synonyms": ["heart"],
+      "examples": [ { "en": "This is the crux of the problem.", "bn": "এটিই সমস্যাটির মূল বিষয়।" } ]
+    },
+    {
+      "id": "c1-bottleneck",
+      "word": "bottleneck",
+      "partOfSpeech": "noun",
+      "ipa": "ˈbɑːtəlnek",
+      "definitionEn": "A point in a process where progress is slowed or blocked.",
+      "meaningBn": "প্রক্রিয়ার যে জায়গায় কাজ আটকে যায়",
+      "category": "analysis",
+      "examples": [ { "en": "Manual approval has become a bottleneck.", "bn": "ম্যানুয়াল অনুমোদনের ধাপটি কাজ আটকে যাওয়ার জায়গায় পরিণত হয়েছে।" } ]
+    },
+    {
+      "id": "c1-underlying",
+      "word": "underlying",
+      "partOfSpeech": "adjective",
+      "ipa": "ˌʌndərˈlaɪɪŋ",
+      "definitionEn": "Real and important but not immediately obvious.",
+      "meaningBn": "অন্তর্নিহিত",
+      "category": "analysis",
+      "examples": [ { "en": "We need to address the underlying cause.", "bn": "আমাদের অন্তর্নিহিত কারণটি সমাধান করতে হবে।" } ]
+    },
+    {
+      "id": "c1-retention",
+      "word": "retention",
+      "partOfSpeech": "noun",
+      "ipa": "rɪˈtenʃən",
+      "definitionEn": "The ability to keep something, such as employees or customers.",
+      "meaningBn": "(কর্মী বা গ্রাহক) ধরে রাখা",
+      "category": "business",
+      "examples": [ { "en": "Staff retention has improved this year.", "bn": "এ বছর কর্মী ধরে রাখার হার উন্নত হয়েছে।" } ]
+    },
+    {
+      "id": "c1-pinpoint",
+      "word": "pinpoint",
+      "partOfSpeech": "verb",
+      "ipa": "ˈpɪnpɔɪnt",
+      "definitionEn": "To discover or state exactly what or where something is.",
+      "meaningBn": "সুনির্দিষ্টভাবে শনাক্ত করা",
+      "category": "analysis",
+      "synonyms": ["identify"],
+      "examples": [ { "en": "We have not yet pinpointed the cause.", "bn": "আমরা এখনও কারণটি সুনির্দিষ্টভাবে শনাক্ত করতে পারিনি।" } ]
+    },
+    {
+      "id": "c1-incentive",
+      "word": "incentive",
+      "partOfSpeech": "noun",
+      "ipa": "ɪnˈsentɪv",
+      "definitionEn": "Something that encourages a person to do something.",
+      "meaningBn": "প্রণোদনা",
+      "category": "business",
+      "antonyms": ["disincentive"],
+      "examples": [ { "en": "The bonus is an incentive to stay.", "bn": "বোনাসটি থেকে যাওয়ার জন্য একটি প্রণোদনা।" } ]
+    },
+    {
+      "id": "c1-stem-from",
+      "word": "stem from",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "ˈstem frʌm",
+      "definitionEn": "To be caused by something.",
+      "meaningBn": "(কিছু থেকে) উদ্ভূত হওয়া",
+      "category": "analysis",
+      "synonyms": ["arise from"],
+      "examples": [ { "en": "Many delays stem from unclear instructions.", "bn": "অনেক বিলম্বের উৎস অস্পষ্ট নির্দেশনা।" } ]
+    },
+    {
+      "id": "c1-overhaul",
+      "word": "overhaul",
+      "partOfSpeech": "noun",
+      "ipa": "ˈoʊvərhɔːl",
+      "definitionEn": "A thorough examination of a system followed by major changes or repairs.",
+      "meaningBn": "আমূল সংস্কার",
+      "category": "change",
+      "examples": [ { "en": "The hiring process needs a complete overhaul.", "bn": "নিয়োগপ্রক্রিয়ার আমূল সংস্কার প্রয়োজন।" } ]
+    },
+    {
+      "id": "c1-implementation",
+      "word": "implementation",
+      "partOfSpeech": "noun",
+      "ipa": "ˌɪmpləmenˈteɪʃən",
+      "definitionEn": "The process of putting a plan or system into action.",
+      "meaningBn": "বাস্তবায়ন",
+      "category": "formal writing",
+      "synonyms": ["execution"],
+      "examples": [ { "en": "Implementation of the policy will begin in June.", "bn": "নীতিটির বাস্তবায়ন জুনে শুরু হবে।" } ]
+    },
+    {
+      "id": "c1-allocation",
+      "word": "allocation",
+      "partOfSpeech": "noun",
+      "ipa": "ˌæləˈkeɪʃən",
+      "definitionEn": "The giving of a share of money, time or resources for a particular purpose; also the share given.",
+      "meaningBn": "বরাদ্দ",
+      "category": "finance",
+      "examples": [ { "en": "The board approved the allocation of funds.", "bn": "বোর্ড তহবিল বরাদ্দ অনুমোদন করেছে।" } ]
+    },
+    {
+      "id": "c1-compliance",
+      "word": "compliance",
+      "partOfSpeech": "noun",
+      "ipa": "kəmˈplaɪəns",
+      "definitionEn": "The act of obeying a rule, law or standard.",
+      "meaningBn": "(নিয়ম বা আইন) মেনে চলা",
+      "category": "formal writing",
+      "antonyms": ["noncompliance"],
+      "examples": [ { "en": "All vendors must demonstrate compliance with the policy.", "bn": "সব বিক্রেতাকে নীতিটি মেনে চলার প্রমাণ দিতে হবে।" } ]
+    },
+    {
+      "id": "c1-facilitate",
+      "word": "facilitate",
+      "partOfSpeech": "verb",
+      "ipa": "fəˈsɪlɪteɪt",
+      "definitionEn": "To make an action or process easier.",
+      "meaningBn": "সহজতর করা",
+      "category": "formal writing",
+      "antonyms": ["hinder"],
+      "examples": [ { "en": "The new platform will facilitate cooperation.", "bn": "নতুন প্ল্যাটফর্মটি পারস্পরিক সহযোগিতা সহজতর করবে।" } ]
+    },
+    {
+      "id": "c1-commence",
+      "word": "commence",
+      "partOfSpeech": "verb",
+      "ipa": "kəˈmens",
+      "definitionEn": "To begin; used in formal English.",
+      "meaningBn": "আরম্ভ করা বা হওয়া (আনুষ্ঠানিক)",
+      "category": "formal writing",
+      "synonyms": ["begin"],
+      "antonyms": ["conclude"],
+      "examples": [ { "en": "Training will commence on Monday.", "bn": "সোমবার প্রশিক্ষণ আরম্ভ হবে।" } ]
+    },
+    {
+      "id": "c1-subsequent",
+      "word": "subsequent",
+      "partOfSpeech": "adjective",
+      "ipa": "ˈsʌbsɪkwənt",
+      "definitionEn": "Happening or coming after something else.",
+      "meaningBn": "পরবর্তী",
+      "category": "formal writing",
+      "synonyms": ["later"],
+      "antonyms": ["previous"],
+      "examples": [ { "en": "Subsequent tests confirmed the result.", "bn": "পরবর্তী পরীক্ষাগুলো ফলাফলটি নিশ্চিত করে।" } ]
+    },
+    {
+      "id": "c1-expenditure",
+      "word": "expenditure",
+      "partOfSpeech": "noun",
+      "ipa": "ɪkˈspendɪtʃər",
+      "definitionEn": "The amount of money spent, or the act of spending it.",
+      "meaningBn": "ব্যয়",
+      "category": "finance",
+      "synonyms": ["spending"],
+      "antonyms": ["income"],
+      "examples": [ { "en": "The report examines annual expenditure on software.", "bn": "প্রতিবেদনটি সফটওয়্যার বাবদ বার্ষিক ব্যয় পর্যালোচনা করে।" } ]
+    },
+    {
+      "id": "c1-viability",
+      "word": "viability",
+      "partOfSpeech": "noun",
+      "ipa": "ˌvaɪəˈbɪləti",
+      "definitionEn": "The ability of a plan or business to work successfully.",
+      "meaningBn": "কার্যকরভাবে টিকে থাকার বা সফল হওয়ার সম্ভাব্যতা",
+      "category": "finance",
+      "synonyms": ["feasibility"],
+      "examples": [ { "en": "We must assess the viability of the project.", "bn": "আমাদের প্রকল্পটির সফল হওয়ার সম্ভাব্যতা যাচাই করতে হবে।" } ]
+    },
+    {
+      "id": "c1-reservation",
+      "word": "reservation",
+      "partOfSpeech": "noun",
+      "ipa": "ˌrezərˈveɪʃən",
+      "definitionEn": "A doubt about whether a plan or idea is good.",
+      "meaningBn": "সংশয়; আপত্তি",
+      "category": "feedback",
+      "synonyms": ["doubt", "misgiving"],
+      "examples": [ { "en": "I have some reservations about the schedule.", "bn": "সময়সূচিটি নিয়ে আমার কিছু সংশয় আছে।" } ]
+    },
+    {
+      "id": "c1-tentative",
+      "word": "tentative",
+      "partOfSpeech": "adjective",
+      "ipa": "ˈtentətɪv",
+      "definitionEn": "Not yet certain or final.",
+      "meaningBn": "প্রাথমিক; এখনও চূড়ান্ত নয়",
+      "category": "planning",
+      "synonyms": ["provisional"],
+      "antonyms": ["definite"],
+      "examples": [ { "en": "We have set a tentative date for the launch.", "bn": "আমরা উদ্বোধনের একটি প্রাথমিক তারিখ ঠিক করেছি।" } ]
+    },
+    {
+      "id": "c1-constructive",
+      "word": "constructive",
+      "partOfSpeech": "adjective",
+      "ipa": "kənˈstrʌktɪv",
+      "definitionEn": "Useful and intended to help improve something.",
+      "meaningBn": "গঠনমূলক",
+      "category": "feedback",
+      "antonyms": ["destructive"],
+      "examples": [ { "en": "Thank you for your constructive feedback.", "bn": "আপনার গঠনমূলক মতামতের জন্য ধন্যবাদ।" } ]
+    },
+    {
+      "id": "c1-shortfall",
+      "word": "shortfall",
+      "partOfSpeech": "noun",
+      "ipa": "ˈʃɔːrtfɔːl",
+      "definitionEn": "An amount by which something is less than what is needed or expected.",
+      "meaningBn": "ঘাটতি",
+      "category": "finance",
+      "synonyms": ["deficit"],
+      "antonyms": ["surplus"],
+      "examples": [ { "en": "We face a shortfall in this month's revenue.", "bn": "এ মাসের আয়ে আমরা ঘাটতির মুখে পড়েছি।" } ]
+    },
+    {
+      "id": "c1-candid",
+      "word": "candid",
+      "partOfSpeech": "adjective",
+      "ipa": "ˈkændɪd",
+      "definitionEn": "Honest and direct, even about something uncomfortable.",
+      "meaningBn": "অকপট; খোলামেলা",
+      "category": "feedback",
+      "synonyms": ["frank"],
+      "examples": [ { "en": "We had a candid discussion about the risks.", "bn": "ঝুঁকিগুলো নিয়ে আমাদের খোলামেলা আলোচনা হয়েছে।" } ]
+    },
+    {
+      "id": "c1-mitigate",
+      "word": "mitigate",
+      "partOfSpeech": "verb",
+      "ipa": "ˈmɪtɪɡeɪt",
+      "definitionEn": "To make something harmful or unpleasant less serious.",
+      "meaningBn": "(ক্ষতি বা ঝুঁকির মাত্রা) কমানো",
+      "category": "risk",
+      "synonyms": ["reduce", "lessen"],
+      "antonyms": ["aggravate"],
+      "examples": [ { "en": "These steps will help to mitigate the risk.", "bn": "এই পদক্ষেপগুলো ঝুঁকি কমাতে সাহায্য করবে।" } ]
+    },
+    {
+      "id": "c1-regrettably",
+      "word": "regrettably",
+      "partOfSpeech": "adverb",
+      "ipa": "rɪˈɡretəbli",
+      "definitionEn": "Used to say that you are sorry about a fact or situation.",
+      "meaningBn": "দুঃখজনকভাবে",
+      "category": "diplomacy",
+      "synonyms": ["unfortunately"],
+      "antonyms": ["fortunately"],
+      "examples": [ { "en": "Regrettably, we cannot meet the original date.", "bn": "দুঃখজনকভাবে, আমরা মূল তারিখটি রক্ষা করতে পারছি না।" } ]
+    },
+    {
+      "id": "c1-tactful",
+      "word": "tactful",
+      "partOfSpeech": "adjective",
+      "ipa": "ˈtæktfəl",
+      "definitionEn": "Careful not to say or do anything that will upset people unnecessarily.",
+      "meaningBn": "কৌশলী ও বিবেচক",
+      "category": "diplomacy",
+      "synonyms": ["diplomatic"],
+      "antonyms": ["tactless"],
+      "examples": [ { "en": "She gave a tactful but honest answer.", "bn": "তিনি কৌশলী অথচ সৎ একটি উত্তর দিলেন।" } ]
+    },
+    {
+      "id": "c1-concession",
+      "word": "concession",
+      "partOfSpeech": "noun",
+      "ipa": "kənˈseʃən",
+      "definitionEn": "Something that you agree to give or allow in order to reach an agreement.",
+      "meaningBn": "ছাড় (সমঝোতার জন্য)",
+      "category": "negotiation",
+      "examples": [ { "en": "Both sides made concessions.", "bn": "উভয় পক্ষই কিছু ছাড় দিয়েছে।" } ]
+    },
+    {
+      "id": "c1-consensus",
+      "word": "consensus",
+      "partOfSpeech": "noun",
+      "ipa": "kənˈsensəs",
+      "definitionEn": "General agreement among a group of people.",
+      "meaningBn": "ঐকমত্য",
+      "category": "negotiation",
+      "synonyms": ["agreement"],
+      "antonyms": ["disagreement"],
+      "examples": [ { "en": "The team reached a consensus.", "bn": "দলটি ঐকমত্যে পৌঁছেছে।" } ]
+    },
+    {
+      "id": "c1-deadlock",
+      "word": "deadlock",
+      "partOfSpeech": "noun",
+      "ipa": "ˈdedlɑːk",
+      "definitionEn": "A situation in which people cannot reach an agreement and no progress is made.",
+      "meaningBn": "অচলাবস্থা",
+      "category": "negotiation",
+      "synonyms": ["stalemate", "impasse"],
+      "examples": [ { "en": "The talks reached a deadlock over price.", "bn": "দাম নিয়ে আলোচনায় অচলাবস্থা দেখা দেয়।" } ]
+    },
+    {
+      "id": "c1-stakeholder",
+      "word": "stakeholder",
+      "partOfSpeech": "noun",
+      "ipa": "ˈsteɪkhoʊldər",
+      "definitionEn": "A person or group with an interest in or affected by a project or organization.",
+      "meaningBn": "অংশীজন",
+      "category": "business",
+      "examples": [ { "en": "We consulted all the key stakeholders.", "bn": "আমরা সব প্রধান অংশীজনের সঙ্গে পরামর্শ করেছি।" } ]
+    },
+    {
+      "id": "c1-trade-off",
+      "word": "trade-off",
+      "partOfSpeech": "noun",
+      "ipa": "ˈtreɪdɔːf",
+      "definitionEn": "A balance in which you accept less of one thing in order to get more of another.",
+      "meaningBn": "এক সুবিধা পেতে অন্যটিতে ছাড় দেওয়ার ভারসাম্য",
+      "category": "negotiation",
+      "examples": [ { "en": "There is a trade-off between speed and cost.", "bn": "গতি ও খরচের মধ্যে একটি দেওয়া-নেওয়ার সম্পর্ক আছে।" } ]
+    },
+    {
+      "id": "c1-outline",
+      "word": "outline",
+      "partOfSpeech": "verb",
+      "ipa": "ˈaʊtlaɪn",
+      "definitionEn": "To give the main points of something without all the details.",
+      "meaningBn": "রূপরেখা তুলে ধরা",
+      "category": "presentation",
+      "synonyms": ["summarize"],
+      "examples": [ { "en": "I'll begin by outlining our proposal.", "bn": "প্রথমে আমি আমাদের প্রস্তাবের রূপরেখা তুলে ধরব।" } ]
+    },
+    {
+      "id": "c1-notwithstanding",
+      "word": "notwithstanding",
+      "partOfSpeech": "preposition",
+      "ipa": "ˌnɑːtwɪθˈstændɪŋ",
+      "definitionEn": "Despite; used in formal English.",
+      "meaningBn": "সত্ত্বেও (আনুষ্ঠানিক)",
+      "category": "linking",
+      "synonyms": ["despite", "in spite of"],
+      "examples": [ { "en": "Notwithstanding these concerns, the board approved the plan.", "bn": "এসব উদ্বেগ সত্ত্বেও বোর্ড পরিকল্পনাটি অনুমোদন করেছে।" } ]
+    },
+    {
+      "id": "c1-mutually",
+      "word": "mutually",
+      "partOfSpeech": "adverb",
+      "ipa": "ˈmjuːtʃuəli",
+      "definitionEn": "In a way that is felt or done equally by both or all sides.",
+      "meaningBn": "পারস্পরিকভাবে",
+      "category": "negotiation",
+      "examples": [ { "en": "We hope to find a mutually beneficial solution.", "bn": "আমরা উভয় পক্ষের জন্য লাভজনক সমাধান খুঁজে পাওয়ার আশা করি।" } ]
     }
   ],
   "courses": [
@@ -54,19 +532,25 @@
               ],
               "practice": [
                 {
-                  "id": "c1-diplomacy-p1", "type": "multipleChoice", "skill": "writing",
+                  "id": "c1-diplomacy-p1",
+                  "type": "multipleChoice",
+                  "skill": "writing",
                   "prompt": { "en": "Which response raises a concern most diplomatically and clearly?", "bn": "কোন উত্তরটি সবচেয়ে কূটনৈতিক ও স্পষ্টভাবে উদ্বেগ প্রকাশ করে?" },
                   "explanation": { "en": "It acknowledges the proposal, names a specific concern and keeps a respectful tone.", "bn": "এটি প্রস্তাবটিকে স্বীকৃতি দেয়, নির্দিষ্ট উদ্বেগ জানায় এবং সম্মানজনক সুর বজায় রাখে।" },
                   "options": [ { "text": "It's a promising idea, though the schedule may be too tight for proper testing.", "correct": true }, { "text": "That schedule is obviously wrong.", "correct": false }, { "text": "I suppose it could perhaps possibly be something to maybe think about.", "correct": false } ]
                 },
                 {
-                  "id": "c1-diplomacy-p2", "type": "fillBlank", "skill": "grammar",
+                  "id": "c1-diplomacy-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
                   "prompt": { "en": "Sales tend ___ fall during this period.", "bn": "শূন্যস্থান পূরণ করুন।" },
                   "explanation": { "en": "The pattern is \"tend to\" + base verb.", "bn": "গঠনটি হলো \"tend to\" + verb-এর মূল রূপ।" },
                   "acceptedAnswers": ["to"]
                 },
                 {
-                  "id": "c1-diplomacy-p3", "type": "multipleChoice", "skill": "vocabulary",
+                  "id": "c1-diplomacy-p3",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
                   "prompt": { "en": "A plan that can realistically be carried out is ___.", "bn": "সঠিক শব্দটি বেছে নিন।" },
                   "explanation": { "en": "\"Feasible\" means possible to do successfully.", "bn": "\"Feasible\" মানে বাস্তবায়নযোগ্য।" },
                   "options": [ { "text": "feasible", "correct": true }, { "text": "tentative", "correct": false }, { "text": "arbitrary", "correct": false } ]
@@ -74,25 +558,677 @@
               ],
               "assessment": [
                 {
-                  "id": "c1-diplomacy-a1", "type": "multipleChoice", "skill": "grammar",
+                  "id": "c1-diplomacy-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
                   "prompt": { "en": "Which sentence presents the claim as a possibility rather than a certainty?", "bn": "কোন বাক্যটি দাবিটিকে নিশ্চিত সত্য নয়, বরং সম্ভাবনা হিসেবে প্রকাশ করে?" },
                   "explanation": { "en": "\"Might\" signals possibility.", "bn": "\"Might\" সম্ভাবনা বোঝায়।" },
                   "options": [ { "text": "This change might affect performance.", "correct": true }, { "text": "This change will affect performance.", "correct": false }, { "text": "This change affects performance.", "correct": false } ]
                 },
                 {
-                  "id": "c1-diplomacy-a2", "type": "fillBlank", "skill": "vocabulary",
+                  "id": "c1-diplomacy-a2",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
                   "prompt": { "en": "Our forecast relies on the ___ that prices will not change. (assume)", "bn": "বন্ধনীর শব্দটির noun রূপ লিখুন।" },
                   "explanation": { "en": "The noun form of \"assume\" is \"assumption\".", "bn": "\"assume\"-এর noun রূপ \"assumption\"।" },
                   "acceptedAnswers": ["assumption"]
                 },
                 {
-                  "id": "c1-diplomacy-a3", "type": "multipleChoice", "skill": "reading",
+                  "id": "c1-diplomacy-a3",
+                  "type": "multipleChoice",
+                  "skill": "reading",
                   "prompt": { "en": "Read the passage \"A Note to the Team\". What does the writer recommend?", "bn": "\"A Note to the Team\" অনুচ্ছেদটি পড়ুন। লেখক কী সুপারিশ করছেন?" },
                   "explanation": { "en": "The writer suggests a small trial before making a decision on the full move.", "bn": "পুরো পরিবর্তনের সিদ্ধান্ত নেওয়ার আগে লেখক একটি ছোট পরীক্ষামূলক উদ্যোগের পরামর্শ দিয়েছেন।" },
                   "options": [ { "text": "Running a limited trial before deciding on the full move", "correct": true }, { "text": "Rejecting the new platform permanently", "correct": false }, { "text": "Moving every service immediately", "correct": false } ]
+                },
+                {
+                  "id": "c1-diplomacy-a4",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"A Note to the Team\". Which aspect of the proposal does the writer particularly like?", "bn": "\"A Note to the Team\" অনুচ্ছেদটি পড়ুন। প্রস্তাবটির কোন দিকটি লেখকের বিশেষভাবে পছন্দ?" },
+                  "explanation": { "en": "The writer particularly likes the simpler deployment process.", "bn": "লেখকের বিশেষভাবে পছন্দ সহজতর deployment প্রক্রিয়া।" },
+                  "options": [ { "text": "the lower number of services", "correct": false }, { "text": "the simpler deployment process", "correct": true }, { "text": "the detailed cost estimate", "correct": false } ]
+                },
+                {
+                  "id": "c1-diplomacy-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"A Note to the Team\" again. Why is the writer cautious about the cost estimate?", "bn": "অনুচ্ছেদটি আবার পড়ুন। লেখক খরচের হিসাবটি নিয়ে কেন সতর্ক?" },
+                  "explanation": { "en": "It appears to assume that the services can be moved without significant changes, and the writer is not yet convinced.", "bn": "হিসাবটি সম্ভবত ধরে নিয়েছে যে বড় পরিবর্তন ছাড়াই সার্ভিসগুলো সরানো যাবে, আর লেখক এতে এখনও নিশ্চিত নন।" },
+                  "options": [ { "text": "It does not include the cost of a limited trial.", "correct": false }, { "text": "It was prepared before the platform became available.", "correct": false }, { "text": "It seems to assume that moving the services will require no major changes.", "correct": true } ]
                 }
               ],
               "reading": { "id": "c1-reading-note", "titleEn": "A Note to the Team", "bodyEn": "There is much to like about the proposal to move to the new platform, particularly the simpler deployment process. That said, the cost estimate appears to assume that our current services can be moved without significant changes. I am not yet convinced that this is the case. Rather than committing to the full move now, we might begin with a limited trial involving one low-risk service. The results would give us firmer evidence on which to base a decision." }
+            }
+          ]
+        },
+        {
+          "id": "c1-emphatic-speaking",
+          "title": { "en": "Speaking with Impact", "bn": "প্রভাবশালী বক্তব্য" },
+          "lessons": [
+            {
+              "id": "c1-inversion-lesson",
+              "title": { "en": "Adding Emphasis in a Speech", "bn": "বক্তৃতায় জোর যোগ করা" },
+              "description": { "en": "Make key points memorable in formal speeches and writing.", "bn": "আনুষ্ঠানিক বক্তৃতা ও লেখায় মূল কথাগুলো স্মরণীয় করে তুলুন।" },
+              "objective": { "en": "You can use inversion after negative and limiting expressions to emphasize a point accurately.", "bn": "আপনি নেতিবাচক ও সীমাবদ্ধতাসূচক অভিব্যক্তির পরে inversion ব্যবহার করে সঠিকভাবে কোনো কথায় জোর দিতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "c1-inversion",
+              "vocabularyIds": ["c1-unprecedented", "c1-compromise", "c1-underestimate", "c1-surpass", "c1-breakthrough", "c1-commitment", "c1-jeopardize", "c1-resilience"],
+              "sections": [
+                { "kind": "explanation", "en": "When a negative or limiting expression such as \"never\", \"rarely\", \"under no circumstances\" or \"not only\" starts a clause, the auxiliary comes before the subject, as in a question: \"Rarely have we seen such growth.\" If there is no auxiliary, add \"do\", \"does\" or \"did\". With \"no sooner\", use \"than\"; with \"hardly\" or \"scarcely\", use \"when\". Inversion is emphatic and mostly formal, so use it sparingly.", "bn": "\"never\", \"rarely\", \"under no circumstances\" বা \"not only\"-এর মতো নেতিবাচক বা সীমাবদ্ধতাসূচক অভিব্যক্তি দিয়ে clause শুরু হলে প্রশ্নবাক্যের মতো auxiliary verb subject-এর আগে বসে: \"Rarely have we seen such growth.\" কোনো auxiliary না থাকলে \"do\", \"does\" বা \"did\" যোগ করুন। \"no sooner\"-এর সঙ্গে \"than\" এবং \"hardly\" বা \"scarcely\"-এর সঙ্গে \"when\" বসে। Inversion জোরালো ও মূলত আনুষ্ঠানিক, তাই পরিমিতভাবে ব্যবহার করুন।" },
+                { "kind": "explanation", "en": "After \"only after\", \"only when\" or \"not until\", the inversion happens in the main clause, not inside the time clause: \"Only when we spoke to users did we understand the problem.\" Formal conditionals can also be inverted without \"if\": \"Had we known\", \"Were the supplier to withdraw\" and \"Should you need help\". However, \"only\" does not cause inversion when it limits the subject: \"Only two people knew.\"", "bn": "\"only after\", \"only when\" বা \"not until\"-এর পরে inversion সময়সূচক clause-এর ভেতরে নয়, মূল clause-এ হয়: \"Only when we spoke to users did we understand the problem.\" আনুষ্ঠানিক conditional-এও \"if\" বাদ দিয়ে inversion করা যায়: \"Had we known\", \"Were the supplier to withdraw\" ও \"Should you need help\"। তবে \"only\" যখন subject-কে সীমিত করে, তখন inversion হয় না: \"Only two people knew.\"" },
+                { "kind": "example", "en": "Not only did we meet the target, but we also reduced our costs.", "bn": "আমরা শুধু লক্ষ্যই পূরণ করিনি, খরচও কমিয়েছি।" },
+                { "kind": "example", "en": "Under no circumstances should passwords be shared.", "bn": "কোনো অবস্থাতেই পাসওয়ার্ড শেয়ার করা উচিত নয়।" },
+                { "kind": "example", "en": "No sooner had we launched the service than orders began to arrive.", "bn": "আমরা পরিষেবাটি চালু করতে না করতেই অর্ডার আসতে শুরু করল।" },
+                { "kind": "example", "en": "Had we acted earlier, we could have avoided the loss.", "bn": "আমরা আগে পদক্ষেপ নিলে ক্ষতিটি এড়াতে পারতাম।" },
+                { "kind": "commonMistake", "incorrect": "Never we have faced such a challenge.", "en": "Never have we faced such a challenge.", "bn": "বাক্যের শুরুতে \"never\" থাকলে auxiliary (have) subject (we)-এর আগে বসে।" },
+                { "kind": "commonMistake", "incorrect": "Not until did the report arrive we understood the risk.", "en": "Not until the report arrived did we understand the risk.", "bn": "সময়সূচক অংশে স্বাভাবিক শব্দক্রম থাকে; inversion হয় মূল clause-এ (did we understand)।" }
+              ],
+              "practice": [
+                {
+                  "id": "c1-inversion-ex-p1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Rarely ___ such a positive response from customers.", "bn": "সঠিক শব্দক্রমটি বেছে নিন।" },
+                  "explanation": { "en": "After initial \"rarely\", the auxiliary comes before the subject.", "bn": "শুরুতে \"rarely\" থাকলে auxiliary subject-এর আগে বসে।" },
+                  "options": [ { "text": "have we received", "correct": true }, { "text": "we have received", "correct": false }, { "text": "we received", "correct": false } ]
+                },
+                {
+                  "id": "c1-inversion-ex-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "Not only ___ the team finish early, but it also stayed within budget. (auxiliary for the past simple)", "bn": "past simple-এর উপযুক্ত auxiliary লিখুন।" },
+                  "explanation": { "en": "The past simple takes \"did\" in an inverted clause.", "bn": "Past simple-এ inversion করতে \"did\" লাগে।" },
+                  "acceptedAnswers": ["did"]
+                },
+                {
+                  "id": "c1-inversion-ex-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "No sooner had the meeting started ___ the fire alarm rang.", "bn": "সঠিক সংযোজকটি বেছে নিন।" },
+                  "explanation": { "en": "\"No sooner\" pairs with \"than\".", "bn": "\"No sooner\"-এর সঙ্গে \"than\" বসে।" },
+                  "options": [ { "text": "when", "correct": false }, { "text": "that", "correct": false }, { "text": "than", "correct": true } ]
+                },
+                {
+                  "id": "c1-inversion-ex-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "___ we known about the defect, we would have delayed the launch. (replace \"If we had known\")", "bn": "\"if\" বাদ দিয়ে লিখলে যে শব্দটি শুরুতে বসে, তা লিখুন।" },
+                  "explanation": { "en": "In an inverted third conditional, \"had\" moves before the subject.", "bn": "Inverted third conditional-এ \"had\" subject-এর আগে চলে আসে।" },
+                  "acceptedAnswers": ["Had"]
+                },
+                {
+                  "id": "c1-inversion-ex-p5",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Which word means \"never having happened before\"?", "bn": "আগে কখনো ঘটেনি—এমন অর্থ বোঝায় কোন শব্দটি?" },
+                  "explanation": { "en": "\"Unprecedented\" describes something with no earlier example.", "bn": "\"Unprecedented\" মানে যার কোনো পূর্ব নজির নেই।" },
+                  "options": [ { "text": "underestimated", "correct": false }, { "text": "unprecedented", "correct": true }, { "text": "unpredictable", "correct": false } ]
+                },
+                {
+                  "id": "c1-inversion-ex-p6",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "The team's ___ helped it recover quickly after losing a major client. (the noun from \"resilient\")", "bn": "বন্ধনীতে দেওয়া adjective-টির noun রূপ লিখুন।" },
+                  "explanation": { "en": "The noun from \"resilient\" is \"resilience\"; \"resiliency\" is also used.", "bn": "\"resilient\"-এর noun রূপ \"resilience\"; \"resiliency\"-ও ব্যবহৃত হয়।" },
+                  "acceptedAnswers": ["resilience", "resiliency"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "c1-inversion-ex-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "The inversion belongs in the main clause after the \"only when\" clause.", "bn": "\"only when\" অংশের পরে মূল clause-এ inversion হয়।" },
+                  "options": [ { "text": "Only when did we test it we found the fault.", "correct": false }, { "text": "Only when we tested it did we find the fault.", "correct": true }, { "text": "Only when we tested it we did find the fault.", "correct": false } ]
+                },
+                {
+                  "id": "c1-inversion-ex-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "Under no circumstances ___ staff share their login details. (modal meaning obligation: m___)", "bn": "m দিয়ে শুরু হওয়া modal-টি লিখুন।" },
+                  "explanation": { "en": "\"Must\" comes before the subject after \"under no circumstances\".", "bn": "\"under no circumstances\"-এর পরে \"must\" subject-এর আগে বসে।" },
+                  "acceptedAnswers": ["must"]
+                },
+                {
+                  "id": "c1-inversion-ex-a3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"If you need any further information, please contact us.\" Which formal version is correct?", "bn": "আনুষ্ঠানিক সঠিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "\"Should you need\" replaces \"If you need\" in formal English.", "bn": "আনুষ্ঠানিক ইংরেজিতে \"If you need\"-এর বদলে \"Should you need\" বসে।" },
+                  "options": [ { "text": "Should you need any further information, please contact us.", "correct": true }, { "text": "Should you needed any further information, please contact us.", "correct": false }, { "text": "Would you need any further information, please contact us.", "correct": false } ]
+                },
+                {
+                  "id": "c1-inversion-ex-a4",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "We must not ___ our reputation by releasing an unfinished product. (put at risk: j__________)", "bn": "j দিয়ে শুরু হওয়া verb-টি লিখুন।" },
+                  "explanation": { "en": "\"Jeopardize\" means to put something at risk.", "bn": "\"Jeopardize\" মানে কোনো কিছু ঝুঁকিতে ফেলা।" },
+                  "acceptedAnswers": ["jeopardize", "jeopardise"]
+                },
+                {
+                  "id": "c1-inversion-ex-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"A Year to Remember\". What was the team's situation after the first quarter?", "bn": "\"A Year to Remember\" অনুচ্ছেদটি পড়ুন। প্রথম ত্রৈমাসিকের পর দলটির অবস্থা কেমন ছিল?" },
+                  "explanation": { "en": "The team had lost its two largest clients, and some doubted that the business would recover.", "bn": "দলটি তার সবচেয়ে বড় দুই ক্লায়েন্টকে হারিয়েছিল, আর কেউ কেউ ব্যবসার ঘুরে দাঁড়ানো নিয়ে সন্দিহান ছিলেন।" },
+                  "options": [ { "text": "It had already passed its annual revenue target.", "correct": false }, { "text": "It had just launched a new mobile service.", "correct": false }, { "text": "It had lost its two largest clients.", "correct": true } ]
+                },
+                {
+                  "id": "c1-inversion-ex-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage again. Which suggestion did the speaker's team reject?", "bn": "অনুচ্ছেদটি আবার পড়ুন। কোন প্রস্তাবটি দলটি প্রত্যাখ্যান করেছিল?" },
+                  "explanation": { "en": "The team refused to reduce testing in order to release the product sooner.", "bn": "পণ্য আগে বাজারে ছাড়ার জন্য পরীক্ষা কমানোর প্রস্তাব দলটি মানেনি।" },
+                  "options": [ { "text": "cutting back on testing to release the product sooner", "correct": true }, { "text": "asking former customers why they had left", "correct": false }, { "text": "simplifying the process for new customers", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "c1-reading-year", "titleEn": "A Year to Remember", "bodyEn": "Good evening, everyone. Rarely have I felt as proud to stand in front of this team as I do tonight. Twelve months ago, few people outside this room would have predicted the year we have just had.\n\nBy the end of the first quarter, we had lost our two largest clients. Revenue was falling, and some of us openly doubted whether the business would recover. Not once, however, did I hear anyone suggest that we should lower our standards. When it was proposed that we cut back on testing in order to release our new product sooner, the answer was clear: under no circumstances would we compromise the trust of the customers who had stayed with us.\n\nInstead, we listened. Our sales and support teams contacted former customers to ask why they had left. Only after reading their replies did we realize how seriously we had underestimated one problem. Our product was powerful, but new users found it painfully difficult to set up.\n\nWhat followed was not a single dramatic breakthrough. It was months of patient work: rewriting instructions, removing unnecessary steps and testing each change with real people. No sooner had we released the simpler version in September than the feedback began to improve. By December, we had not only won back one of our former clients but also surpassed our annual target for new accounts.\n\nWe should not pretend that every difficulty is behind us. Competition remains intense, and there is still much to learn. Should another difficult quarter arrive, though, we will face it knowing what we are capable of. For your resilience, your honesty and your commitment to one another, thank you." }
+            }
+          ]
+        },
+        {
+          "id": "c1-focused-analysis",
+          "title": { "en": "Focused Analysis", "bn": "লক্ষ্যভিত্তিক বিশ্লেষণ" },
+          "lessons": [
+            {
+              "id": "c1-cleft-lesson",
+              "title": { "en": "Putting the Focus Where It Matters", "bn": "আসল জায়গায় জোর দেওয়া" },
+              "description": { "en": "Highlight causes, priorities and corrections in a discussion.", "bn": "আলোচনায় কারণ, অগ্রাধিকার ও সংশোধনী স্পষ্টভাবে তুলে ধরুন।" },
+              "objective": { "en": "You can use it-clefts and wh-clefts to focus on the information that matters most.", "bn": "আপনি সবচেয়ে গুরুত্বপূর্ণ তথ্যে জোর দিতে it-cleft ও wh-cleft ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "c1-cleft-sentences",
+              "vocabularyIds": ["c1-crux", "c1-bottleneck", "c1-underlying", "c1-retention", "c1-pinpoint", "c1-incentive", "c1-stem-from", "c1-overhaul"],
+              "sections": [
+                { "kind": "explanation", "en": "An it-cleft uses \"it\" + \"be\" + the focused information + a clause beginning with \"that\" or \"who\": \"It was the delay that upset the client.\" It often corrects or contrasts an idea. You can focus on a subject, an object, a time, a place or a reason. In standard formal English, use \"that\" after a focused time or reason: \"It was only yesterday that I found out.\"", "bn": "It-cleft-এর গঠন: \"it\" + \"be\" + যে তথ্যে জোর দেওয়া হচ্ছে + \"that\" বা \"who\" দিয়ে শুরু হওয়া clause: \"It was the delay that upset the client.\" এটি প্রায়ই কোনো ধারণা সংশোধন করে বা বৈপরীত্য দেখায়। Subject, object, সময়, স্থান বা কারণ—যেকোনোটিতে জোর দেওয়া যায়। প্রমিত আনুষ্ঠানিক ইংরেজিতে সময় বা কারণে জোর দিলে পরে \"that\" ব্যবহার করুন: \"It was only yesterday that I found out.\"" },
+                { "kind": "explanation", "en": "A wh-cleft puts known or introductory information first and saves the key point for the end: \"What we need is more time.\" To focus on an action, use \"do\": \"What we did was simplify the form.\" After \"do\", the verb following \"be\" may be a base form or a to-infinitive. \"All\" means \"the only thing\", and phrases such as \"The reason why ... is that\" and \"The thing that\" work in a similar way.", "bn": "Wh-cleft-এ পরিচিত বা ভূমিকামূলক তথ্য আগে আসে, আর মূল কথাটি থাকে শেষে: \"What we need is more time.\" কোনো কাজে জোর দিতে \"do\" ব্যবহার করুন: \"What we did was simplify the form.\" \"do\" থাকলে \"be\"-এর পরের verb মূল রূপে বা to-infinitive রূপে বসতে পারে। \"All\" মানে \"একমাত্র যা\", আর \"The reason why ... is that\" ও \"The thing that\"-এর মতো বাক্যাংশও একইভাবে কাজ করে।" },
+                { "kind": "example", "en": "It is the approval process that causes most of the delay.", "bn": "বিলম্বের বেশিরভাগটাই হয় অনুমোদন প্রক্রিয়ার কারণে।" },
+                { "kind": "example", "en": "What concerns me is the lack of a backup plan.", "bn": "যা আমাকে চিন্তিত করছে তা হলো বিকল্প পরিকল্পনার অভাব।" },
+                { "kind": "example", "en": "What we did was interview every employee who had resigned.", "bn": "আমরা যা করেছি তা হলো পদত্যাগ করা প্রত্যেক কর্মীর সাক্ষাৎকার নেওয়া।" },
+                { "kind": "example", "en": "All I am asking for is one more week.", "bn": "আমি শুধু আর এক সপ্তাহ সময় চাইছি।" },
+                { "kind": "commonMistake", "incorrect": "What we need it is a clear decision.", "en": "What we need is a clear decision.", "bn": "\"What we need\" পুরো অংশটিই subject, তাই এর পরে বাড়তি \"it\" বসে না।" },
+                { "kind": "commonMistake", "incorrect": "It was because the price that they left.", "en": "It was because of the price that they left.", "bn": "\"the price\" একটি noun phrase, তাই এর আগে \"because of\" বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "c1-cleft-p1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Which sentence emphasizes that the TIMING, not something else, was the problem?", "bn": "কোন বাক্যটি জোর দিয়ে বলে যে সমস্যা অন্য কিছু নয়, সময় নির্বাচন?" },
+                  "explanation": { "en": "The it-cleft places \"the timing\" in the focus position.", "bn": "It-cleft-টি \"the timing\"-কে জোরের জায়গায় রাখে।" },
+                  "options": [ { "text": "It was the timing that caused the problem.", "correct": true }, { "text": "The timing caused a problem that was serious.", "correct": false }, { "text": "It was a problem that affected the timing.", "correct": false } ]
+                },
+                {
+                  "id": "c1-cleft-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "___ we need is a more realistic schedule. (begin the wh-cleft)", "bn": "wh-cleft শুরু করার শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"What\" means \"the thing that\" here.", "bn": "এখানে \"What\" মানে \"the thing that\"।" },
+                  "acceptedAnswers": ["What"]
+                },
+                {
+                  "id": "c1-cleft-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "What the manager did ___ the two teams together.", "bn": "সঠিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "After \"What someone did\", use \"was\" + base verb or to-infinitive.", "bn": "\"What someone did\"-এর পরে \"was\" + মূল রূপ বা to-infinitive বসে।" },
+                  "options": [ { "text": "was brought", "correct": false }, { "text": "brought was", "correct": false }, { "text": "was bring", "correct": true } ]
+                },
+                {
+                  "id": "c1-cleft-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "It was not until March ___ we noticed the pattern.", "bn": "শূন্যস্থানে একটি শব্দ বসিয়ে cleft বাক্যটি সম্পূর্ণ করুন।" },
+                  "explanation": { "en": "The standard structure is \"It was not until ... that ...\".", "bn": "প্রমিত গঠন হলো \"It was not until ... that ...\"।" },
+                  "acceptedAnswers": ["that"]
+                },
+                {
+                  "id": "c1-cleft-p5",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "The \"crux\" of an argument is ___.", "bn": "শব্দটির সঠিক অর্থ বেছে নিন।" },
+                  "explanation": { "en": "\"Crux\" means the most important or most difficult part.", "bn": "\"Crux\" মানে সবচেয়ে গুরুত্বপূর্ণ বা কঠিন অংশ।" },
+                  "options": [ { "text": "its opening sentence", "correct": false }, { "text": "its central point", "correct": true }, { "text": "its weakest example", "correct": false } ]
+                },
+                {
+                  "id": "c1-cleft-p6",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Most of these complaints stem ___ a lack of clear information. (complete the phrasal verb)", "bn": "phrasal verb-টি সম্পূর্ণ করুন।" },
+                  "explanation": { "en": "\"Stem from\" means to be caused by.", "bn": "\"Stem from\" মানে কোনো কিছু থেকে উদ্ভূত হওয়া।" },
+                  "acceptedAnswers": ["from"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "c1-cleft-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Someone says, \"So Priya designed the system.\" In fact, Omar did. Which is the best correction?", "bn": "সবচেয়ে উপযুক্ত সংশোধনীটি বেছে নিন।" },
+                  "explanation": { "en": "The it-cleft puts the correct person in focus.", "bn": "It-cleft সঠিক ব্যক্তিকে জোরের জায়গায় আনে।" },
+                  "options": [ { "text": "No, what Omar designed was Priya.", "correct": false }, { "text": "No, it was Omar who designed the system.", "correct": true }, { "text": "No, it was the system that designed Omar.", "correct": false } ]
+                },
+                {
+                  "id": "c1-cleft-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "The reason why we changed suppliers is ___ the old one often delivered late. (formal pattern; do not use \"because\")", "bn": "শূন্যস্থানে একটি সংযোজক শব্দ লিখুন।" },
+                  "explanation": { "en": "Formal English prefers \"The reason ... is that ...\".", "bn": "আনুষ্ঠানিক ইংরেজিতে \"The reason ... is that ...\" গঠনটি পছন্দনীয়।" },
+                  "acceptedAnswers": ["that"]
+                },
+                {
+                  "id": "c1-cleft-a3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"All the client wants is an honest update.\" What does this mean?", "bn": "বাক্যটির সঠিক অর্থ বেছে নিন।" },
+                  "explanation": { "en": "\"All\" here means \"the only thing\".", "bn": "এখানে \"All\" মানে \"একমাত্র যা\"।" },
+                  "options": [ { "text": "An honest update is the only thing the client wants.", "correct": true }, { "text": "Every client wants to give an honest update.", "correct": false }, { "text": "The client wants all the updates except an honest one.", "correct": false } ]
+                },
+                {
+                  "id": "c1-cleft-a4",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "We know that something is slowing the process, but we haven't been able to ___ the exact cause. (identify precisely: p_______)", "bn": "p দিয়ে শুরু হওয়া verb-টি লিখুন।" },
+                  "explanation": { "en": "\"Pinpoint\" means to identify something exactly.", "bn": "\"Pinpoint\" মানে সুনির্দিষ্টভাবে শনাক্ত করা।" },
+                  "acceptedAnswers": ["pinpoint"]
+                },
+                {
+                  "id": "c1-cleft-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"Why Our New Staff Leave\". What did managers initially believe was causing the resignations?", "bn": "\"Why Our New Staff Leave\" অনুচ্ছেদটি পড়ুন। ম্যানেজাররা শুরুতে পদত্যাগের কারণ কী বলে মনে করেছিলেন?" },
+                  "explanation": { "en": "Most managers assumed that pay was the problem.", "bn": "বেশিরভাগ ম্যানেজার ধরে নিয়েছিলেন যে সমস্যাটি বেতন।" },
+                  "options": [ { "text": "a lack of early guidance", "correct": false }, { "text": "long journeys to the office", "correct": false }, { "text": "uncompetitive pay", "correct": true } ]
+                },
+                {
+                  "id": "c1-cleft-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage again. What does the writer propose doing first?", "bn": "অনুচ্ছেদটি আবার পড়ুন। লেখক প্রথমে কী করার প্রস্তাব দিয়েছেন?" },
+                  "explanation": { "en": "The writer proposes a trial in two departments in which every new employee gets a trained mentor.", "bn": "লেখক দুটি বিভাগে পরীক্ষামূলকভাবে প্রত্যেক নতুন কর্মীকে প্রশিক্ষিত mentor দেওয়ার প্রস্তাব করেছেন।" },
+                  "options": [ { "text": "testing a mentoring arrangement in two departments", "correct": true }, { "text": "raising salaries across the whole company", "correct": false }, { "text": "replacing all the department managers", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "c1-reading-retention", "titleEn": "Why Our New Staff Leave", "bodyEn": "Over the past year, almost a third of our new employees resigned within six months of joining. When the figures were first presented, most managers assumed that pay was the problem. It is an understandable explanation, since several competitors offer slightly higher starting salaries. If that were the whole story, the solution would be expensive but simple.\n\nOur interviews with former employees, however, point in a different direction. What many of them described was a confusing first month. Some waited more than a week for access to essential software. Others were given a long list of documents to read but no clear idea of which tasks mattered. Several said that their managers were friendly but rarely available. Only a small minority mentioned salary as their main reason for leaving.\n\nIn other words, it is the lack of early guidance, rather than the level of pay, that appears to be driving many of these departures. This does not mean that pay is irrelevant. We should continue to compare our salaries with the market. But a financial incentive alone is unlikely to help someone who does not know what is expected of them.\n\nWhat I propose is a modest first step instead of a complete overhaul. For the next two quarters, two departments with high turnover would give every new employee a trained mentor. Equipment and software access would be arranged before the first day, and managers would hold a short weekly meeting with each newcomer during the first two months. We would then compare retention in these departments with their earlier figures. Because the groups will be small, we should interpret the results with care. Even so, the trial should show us whether we have pinpointed the right problem before we spend more widely." }
+            }
+          ]
+        },
+        {
+          "id": "c1-formal-writing",
+          "title": { "en": "Formal Writing", "bn": "আনুষ্ঠানিক লেখা" },
+          "lessons": [
+            {
+              "id": "c1-nominalization-lesson",
+              "title": { "en": "Writing in a Formal Register", "bn": "আনুষ্ঠানিক ভাষারীতিতে লেখা" },
+              "description": { "en": "Turn conversational statements into concise professional writing.", "bn": "কথ্য ধাঁচের বক্তব্যকে সংক্ষিপ্ত পেশাগত লেখায় রূপ দিন।" },
+              "objective": { "en": "You can use nominalization to write formal reports while keeping your meaning clear.", "bn": "আপনি অর্থ স্পষ্ট রেখে nominalization ব্যবহার করে আনুষ্ঠানিক প্রতিবেদন লিখতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "c1-nominalization",
+              "vocabularyIds": ["c1-implementation", "c1-allocation", "c1-compliance", "c1-facilitate", "c1-commence", "c1-subsequent", "c1-expenditure", "c1-viability"],
+              "sections": [
+                { "kind": "explanation", "en": "Nominalization turns a verb or an adjective into a noun: \"decide\" becomes \"decision\", \"fail\" becomes \"failure\" and \"able\" becomes \"ability\". The sentence is then rebuilt around the noun: \"We analyzed the data, and this took a week\" becomes \"The analysis of the data took a week.\" This can pack information tightly and make the topic, rather than the people, the focus. Check the preposition that each noun takes, such as \"an increase in costs\" or \"compliance with rules\".", "bn": "Nominalization verb বা adjective-কে noun-এ রূপান্তর করে: \"decide\" থেকে \"decision\", \"fail\" থেকে \"failure\" এবং \"able\" থেকে \"ability\"। এরপর noun-টিকে কেন্দ্র করে বাক্যটি নতুনভাবে গড়া হয়: \"We analyzed the data, and this took a week\" হয়ে যায় \"The analysis of the data took a week.\" এতে অল্প জায়গায় বেশি তথ্য রাখা যায় এবং ব্যক্তির বদলে বিষয়টি গুরুত্ব পায়। কোন noun-এর পরে কোন preposition বসে তা খেয়াল করুন, যেমন \"an increase in costs\" বা \"compliance with rules\"।" },
+                { "kind": "explanation", "en": "A formal register also favors precise verbs, full forms instead of contractions and a neutral tone: \"The costs rose considerably\" rather than \"The costs went up a lot.\" However, formal does not mean complicated. Too many abstract nouns create long, heavy sentences and can hide who is responsible. When readers need to know who must act, name the person and use a clear verb.", "bn": "আনুষ্ঠানিক ভাষারীতিতে সুনির্দিষ্ট verb, contraction-এর বদলে পূর্ণ রূপ এবং নিরপেক্ষ সুর পছন্দনীয়: \"The costs went up a lot\" না লিখে \"The costs rose considerably\"। তবে আনুষ্ঠানিক মানেই জটিল নয়। অতিরিক্ত বিমূর্ত noun বাক্যকে দীর্ঘ ও ভারী করে এবং কে দায়ী তা আড়াল করতে পারে। কাকে কাজটি করতে হবে তা পাঠকের জানা দরকার হলে ব্যক্তির নাম বা পদ উল্লেখ করে স্পষ্ট verb ব্যবহার করুন।" },
+                { "kind": "example", "en": "The introduction of the new system reduced processing time.", "bn": "নতুন ব্যবস্থা চালুর ফলে প্রক্রিয়াকরণের সময় কমেছে।" },
+                { "kind": "example", "en": "There has been a significant increase in expenditure on cloud services.", "bn": "ক্লাউড সেবা বাবদ ব্যয় উল্লেখযোগ্য হারে বেড়েছে।" },
+                { "kind": "example", "en": "Failure to comply with the policy may result in suspension of access.", "bn": "নীতিটি মেনে চলতে ব্যর্থ হলে প্রবেশাধিকার স্থগিত হতে পারে।" },
+                { "kind": "example", "en": "The finance manager will review the budget on Thursday.", "bn": "অর্থ ব্যবস্থাপক বৃহস্পতিবার বাজেট পর্যালোচনা করবেন।" },
+                { "kind": "commonMistake", "incorrect": "There was an increase of the costs.", "en": "There was an increase in costs.", "bn": "কোন জিনিস বেড়েছে তা বোঝাতে সাধারণত \"increase in\" বসে; \"increase of\" বসে সাধারণত বৃদ্ধির পরিমাণের আগে (an increase of 5%)।" },
+                { "kind": "commonMistake", "incorrect": "We discussed about the implementation of the plan.", "en": "We discussed the implementation of the plan.", "bn": "verb \"discuss\"-এর পরে \"about\" বসে না; তবে noun-এর ক্ষেত্রে \"a discussion about\" সঠিক।" }
+              ],
+              "practice": [
+                {
+                  "id": "c1-nominal-p1",
+                  "type": "multipleChoice",
+                  "skill": "writing",
+                  "prompt": { "en": "Which is the best formal version of \"We decided to close the office, and this surprised the staff\"?", "bn": "সবচেয়ে ভালো আনুষ্ঠানিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "\"The decision to close the office\" neatly turns the action into the subject.", "bn": "\"The decision to close the office\" কাজটিকে সুন্দরভাবে subject-এ পরিণত করে।" },
+                  "options": [ { "text": "The decision to close the office surprised the staff.", "correct": true }, { "text": "The deciding of close the office was surprising to staff.", "correct": false }, { "text": "We made a deciding to close the office, which surprised the staff.", "correct": false } ]
+                },
+                {
+                  "id": "c1-nominal-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "The ___ of the new policy took six months. (the noun from \"implement\")", "bn": "বন্ধনীতে দেওয়া verb-টির noun রূপ লিখুন।" },
+                  "explanation": { "en": "The noun from \"implement\" is \"implementation\".", "bn": "\"implement\"-এর noun রূপ \"implementation\"।" },
+                  "acceptedAnswers": ["implementation"]
+                },
+                {
+                  "id": "c1-nominal-p3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "All suppliers must act in compliance ___ the safety standards.", "bn": "উপযুক্ত preposition লিখুন।" },
+                  "explanation": { "en": "The expression is \"in compliance with\".", "bn": "অভিব্যক্তিটি হলো \"in compliance with\"।" },
+                  "acceptedAnswers": ["with"]
+                },
+                {
+                  "id": "c1-nominal-p4",
+                  "type": "multipleChoice",
+                  "skill": "writing",
+                  "prompt": { "en": "Which sentence is most appropriate in a formal report?", "bn": "আনুষ্ঠানিক প্রতিবেদনের জন্য সবচেয়ে উপযুক্ত বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "It uses a precise verb and adverb and a neutral tone.", "bn": "এতে সুনির্দিষ্ট verb ও adverb এবং নিরপেক্ষ সুর আছে।" },
+                  "options": [ { "text": "Customer complaints declined considerably in May.", "correct": true }, { "text": "Complaints went way down in May.", "correct": false }, { "text": "We got loads fewer complaints in May.", "correct": false } ]
+                },
+                {
+                  "id": "c1-nominal-p5",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Which formal verb means \"to make a process easier\"?", "bn": "কোনো প্রক্রিয়া সহজ করা বোঝায় কোন আনুষ্ঠানিক verb-টি?" },
+                  "explanation": { "en": "\"Facilitate\" means to make something easier.", "bn": "\"Facilitate\" মানে সহজতর করা।" },
+                  "options": [ { "text": "fabricate", "correct": false }, { "text": "facilitate", "correct": true }, { "text": "complicate", "correct": false } ]
+                },
+                {
+                  "id": "c1-nominal-p6",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Construction will ___ in January and finish in August. (a formal word for \"begin\": c_______)", "bn": "c দিয়ে শুরু হওয়া আনুষ্ঠানিক শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"Commence\" is a formal word for \"begin\".", "bn": "\"Commence\" হলো \"begin\"-এর আনুষ্ঠানিক রূপ।" },
+                  "acceptedAnswers": ["commence"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "c1-nominal-a1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "The manager's ___ to approve the request caused a delay. (the noun from \"fail\")", "bn": "বন্ধনীতে দেওয়া verb-টির noun রূপ লিখুন।" },
+                  "explanation": { "en": "The noun is \"failure\", as in \"failure to do something\".", "bn": "Noun রূপটি \"failure\", যেমন \"failure to do something\"।" },
+                  "acceptedAnswers": ["failure"]
+                },
+                {
+                  "id": "c1-nominal-a2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"Demand grew rapidly, so we had to hire more staff.\" Which formal version keeps the meaning?", "bn": "অর্থ অপরিবর্তিত রেখেছে এমন আনুষ্ঠানিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "It nominalizes the cause and keeps the direction of cause and effect.", "bn": "এতে কারণটি noun-এ পরিণত হয়েছে এবং কারণ-ফলের দিক ঠিক আছে।" },
+                  "options": [ { "text": "The recruitment of more staff led to rapid growth in demand.", "correct": false }, { "text": "The rapid growing of demand was necessitating we hire more staff.", "correct": false }, { "text": "The rapid growth in demand made it necessary to recruit more staff.", "correct": true } ]
+                },
+                {
+                  "id": "c1-nominal-a3",
+                  "type": "multipleChoice",
+                  "skill": "writing",
+                  "prompt": { "en": "Staff need to know exactly who must send the monthly figures. Which instruction is clearest?", "bn": "কে কী করবেন তা সবচেয়ে স্পষ্টভাবে জানায় কোন নির্দেশনাটি?" },
+                  "explanation": { "en": "It names the person responsible and uses a direct verb.", "bn": "এতে দায়িত্বপ্রাপ্ত ব্যক্তির উল্লেখ আছে এবং সরাসরি verb ব্যবহার করা হয়েছে।" },
+                  "options": [ { "text": "Each team leader must send the monthly figures by Friday.", "correct": true }, { "text": "Submission of the monthly figures is required by Friday.", "correct": false }, { "text": "The sending of monthly figures should take place by Friday.", "correct": false } ]
+                },
+                {
+                  "id": "c1-nominal-a4",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "The study will assess the financial ___ of opening a second branch. (the noun from \"viable\")", "bn": "বন্ধনীতে দেওয়া adjective-টির noun রূপ লিখুন।" },
+                  "explanation": { "en": "The noun from \"viable\" is \"viability\".", "bn": "\"viable\"-এর noun রূপ \"viability\"।" },
+                  "acceptedAnswers": ["viability"]
+                },
+                {
+                  "id": "c1-nominal-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"Review of the Expense System\". What was the main source of delay under the old process?", "bn": "\"Review of the Expense System\" অনুচ্ছেদটি পড়ুন। পুরোনো প্রক্রিয়ায় বিলম্বের প্রধান উৎস কী ছিল?" },
+                  "explanation": { "en": "The report identifies the manual transfer of data from paper forms as the main source of delay.", "bn": "প্রতিবেদন অনুযায়ী, কাগজের ফর্ম থেকে হাতে তথ্য তোলাই ছিল বিলম্বের প্রধান উৎস।" },
+                  "options": [ { "text": "a shortage of funds for payments", "correct": false }, { "text": "employees refusing to submit receipts", "correct": false }, { "text": "manually transferring data from paper forms", "correct": true } ]
+                },
+                {
+                  "id": "c1-nominal-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage again. What does the report recommend about extending the system?", "bn": "অনুচ্ছেদটি আবার পড়ুন। ব্যবস্থাটি সম্প্রসারণ বিষয়ে প্রতিবেদনটি কী সুপারিশ করে?" },
+                  "explanation": { "en": "Extension should be approved, on condition that the two problems are resolved first.", "bn": "প্রথমে সমস্যা দুটি সমাধান করার শর্তে সম্প্রসারণ অনুমোদনের সুপারিশ করা হয়েছে।" },
+                  "options": [ { "text": "Approve it, provided that the two problems are resolved first.", "correct": true }, { "text": "Reject it because the pilot produced no improvement.", "correct": false }, { "text": "Carry it out immediately without any further changes.", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "c1-reading-expense", "titleEn": "Review of the Expense System", "bodyEn": "Purpose\nThis report evaluates the three-month pilot of the online expense system in the finance and sales departments and makes a recommendation regarding its wider implementation.\n\nBackground\nUnder the previous process, employees submitted paper forms with printed receipts. Finance staff then entered the details into the accounting software by hand. This manual transfer of data was the main source of delay and also led to frequent errors. Claims that contained incomplete information were returned to employees, often several weeks after submission.\n\nFindings\nThe introduction of the online system was followed by a considerable reduction in processing time. The average period between submission and payment fell from eighteen days to seven. There was also a decline in the number of claims returned for correction, largely because the system does not accept a form with missing fields. In addition, automatic record keeping has facilitated the monitoring of departmental expenditure.\n\nNevertheless, the pilot revealed two weaknesses. First, several sales staff experienced difficulty in uploading receipts from their phones. Second, managers did not always receive a notification when a claim required their approval. The latter problem accounted for some of the longest delays recorded during the pilot.\n\nRecommendation\nWe recommend approval of the extension of the system to all departments, subject to the resolution of these two problems. The technology team should complete the necessary changes and test them before the extension commences. A short guide should also be made available to all employees. Responsibility for coordinating this work should rest with the finance operations manager, who will report on progress at the end of next month." }
+            }
+          ]
+        },
+        {
+          "id": "c1-sensitive-communication",
+          "title": { "en": "Sensitive Communication", "bn": "সংবেদনশীল যোগাযোগ" },
+          "lessons": [
+            {
+              "id": "c1-sensitive-messages-lesson",
+              "title": { "en": "Delivering Difficult Messages", "bn": "অপ্রিয় বার্তা জানানো" },
+              "description": { "en": "Share bad news, feedback and requests with care and clarity.", "bn": "যত্ন ও স্পষ্টতার সঙ্গে দুঃসংবাদ, মতামত ও অনুরোধ জানান।" },
+              "objective": { "en": "You can use distancing and softening language to handle sensitive messages while keeping the facts and next steps clear.", "bn": "আপনি তথ্য ও পরবর্তী পদক্ষেপ স্পষ্ট রেখে দূরত্বসূচক ও কোমল ভাষায় সংবেদনশীল বার্তা সামলাতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "c1-diplomatic-language",
+              "vocabularyIds": ["c1-reservation", "c1-tentative", "c1-constructive", "c1-shortfall", "c1-candid", "c1-mitigate", "c1-regrettably", "c1-tactful"],
+              "sections": [
+                { "kind": "explanation", "en": "Distancing language makes a sensitive point sound less direct. Common forms include past forms with present meaning (I was wondering whether you could ...; We were hoping to ...) and impersonal structures (It appears that ...; It would seem that ...). Softeners such as \"slightly\", \"somewhat\" and \"not entirely\" reduce the force of criticism: \"I'm not entirely convinced\" is gentler than \"I disagree.\" In context, \"There seems to have been a misunderstanding\" avoids assigning blame.", "bn": "দূরত্বসূচক ভাষা সংবেদনশীল কথাকে কম সরাসরি করে তোলে। প্রচলিত রূপের মধ্যে আছে বর্তমান অর্থে অতীত রূপ (I was wondering whether you could ...; We were hoping to ...) এবং নৈর্ব্যক্তিক গঠন (It appears that ...; It would seem that ...)। \"slightly\", \"somewhat\" ও \"not entirely\"-এর মতো শব্দ সমালোচনার তীব্রতা কমায়: \"I disagree\"-এর চেয়ে \"I'm not entirely convinced\" কোমল। প্রাসঙ্গিক ক্ষেত্রে \"There seems to have been a misunderstanding\" কাউকে দোষ না দিয়ে কথাটি বলে।" },
+                { "kind": "explanation", "en": "Diplomacy should not blur essential facts. When delivering bad news, give brief context, state the news plainly, take responsibility where appropriate and explain what happens next. Dates, amounts and decisions should be exact. Do not hedge something that is certain: writing that a delivery \"may be slightly delayed\" when you know it will be two weeks late is misleading. For feedback, describe the work and its effect, then suggest an improvement.", "bn": "কূটনৈতিক হতে গিয়ে জরুরি তথ্য ঝাপসা করা উচিত নয়। দুঃসংবাদ জানানোর সময় সংক্ষেপে প্রেক্ষাপট দিন, খবরটি সোজাসুজি বলুন, যেখানে প্রযোজ্য দায় স্বীকার করুন এবং এরপর কী হবে তা জানান। তারিখ, পরিমাণ ও সিদ্ধান্ত সুনির্দিষ্ট হওয়া উচিত। নিশ্চিত বিষয়ে hedging করবেন না: সরবরাহ দুই সপ্তাহ পিছাবে জেনেও \"may be slightly delayed\" লেখা বিভ্রান্তিকর। মতামত দেওয়ার সময় কাজটি ও তার প্রভাব বর্ণনা করুন, তারপর উন্নতির উপায় প্রস্তাব করুন।" },
+                { "kind": "example", "en": "I was wondering whether you might be able to send the figures by Thursday.", "bn": "আপনি বৃহস্পতিবারের মধ্যে হিসাবগুলো পাঠাতে পারবেন কি না, জানতে চাইছিলাম।" },
+                { "kind": "example", "en": "It would appear that the payment has not yet reached our account.", "bn": "মনে হচ্ছে অর্থটি এখনও আমাদের অ্যাকাউন্টে পৌঁছায়নি।" },
+                { "kind": "example", "en": "Regrettably, we will not be able to deliver the order until 12 May.", "bn": "দুঃখজনকভাবে, ১২ মে-র আগে আমরা অর্ডারটি সরবরাহ করতে পারব না।" },
+                { "kind": "example", "en": "The report might be even stronger if the main findings came first.", "bn": "মূল ফলাফলগুলো শুরুতে থাকলে প্রতিবেদনটি হয়তো আরও জোরালো হতো।" },
+                { "kind": "commonMistake", "incorrect": "I was wondering could you send me the file.", "en": "I was wondering whether you could send me the file.", "bn": "এখানে পরোক্ষ প্রশ্ন, তাই \"whether\" বা \"if\"-এর পরে স্বাভাবিক শব্দক্রম (you could) বসে।" },
+                { "kind": "commonMistake", "incorrect": "It would seem there is been an error.", "en": "It would seem there has been an error.", "bn": "Present perfect-এ \"there has been\" বসে; \"there is been\" ভুল।" }
+              ],
+              "practice": [
+                {
+                  "id": "c1-sensitive-p1",
+                  "type": "multipleChoice",
+                  "skill": "writing",
+                  "prompt": { "en": "Which message politely reminds a client about an unpaid invoice while stating the facts clearly?", "bn": "কোন বার্তাটি তথ্য স্পষ্ট রেখে ভদ্রভাবে বকেয়া চালানের কথা মনে করিয়ে দেয়?" },
+                  "explanation": { "en": "It is polite, identifies the invoice and gives the due date.", "bn": "এটি ভদ্র, চালানটি চিহ্নিত করে এবং পরিশোধের শেষ তারিখ জানায়।" },
+                  "options": [ { "text": "It appears that invoice 214, due on 3 June, is still unpaid. Could you check its status?", "correct": true }, { "text": "You have ignored invoice 214. Pay it now.", "correct": false }, { "text": "There might possibly be something, sometime, that you may wish to look at.", "correct": false } ]
+                },
+                {
+                  "id": "c1-sensitive-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "I was wondering ___ you could spare ten minutes this afternoon.", "bn": "পরোক্ষ অনুরোধটি সম্পূর্ণ করতে একটি শব্দ লিখুন।" },
+                  "explanation": { "en": "An indirect request can use \"whether\" or \"if\".", "bn": "পরোক্ষ অনুরোধে \"whether\" বা \"if\" বসতে পারে।" },
+                  "acceptedAnswers": ["if", "whether"]
+                },
+                {
+                  "id": "c1-sensitive-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Which is the gentlest way to disagree?", "bn": "দ্বিমত জানানোর সবচেয়ে কোমল উপায় কোনটি?" },
+                  "explanation": { "en": "\"Not entirely sure\" softens the disagreement.", "bn": "\"Not entirely sure\" দ্বিমতকে কোমল করে।" },
+                  "options": [ { "text": "I completely disagree.", "correct": false }, { "text": "That is simply not true.", "correct": false }, { "text": "I'm not entirely sure that I agree.", "correct": true } ]
+                },
+                {
+                  "id": "c1-sensitive-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "There seems ___ have been a misunderstanding about the delivery date.", "bn": "শূন্যস্থানে একটি শব্দ লিখুন।" },
+                  "explanation": { "en": "The structure is \"seem to have\" + past participle.", "bn": "গঠনটি হলো \"seem to have\" + past participle।" },
+                  "acceptedAnswers": ["to"]
+                },
+                {
+                  "id": "c1-sensitive-p5",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "What is a revenue \"shortfall\"?", "bn": "আয়ের \"shortfall\" বলতে কী বোঝায়?" },
+                  "explanation": { "en": "A shortfall is the amount by which something is less than needed or expected.", "bn": "Shortfall হলো প্রয়োজন বা প্রত্যাশার তুলনায় যতটা কম।" },
+                  "options": [ { "text": "a sudden and unexpected rise in revenue", "correct": false }, { "text": "revenue that is lower than needed or expected", "correct": true }, { "text": "a delay in publishing revenue figures", "correct": false } ]
+                },
+                {
+                  "id": "c1-sensitive-p6",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "We cannot remove the risk completely, but regular backups will help to ___ it. (make less serious: m_______)", "bn": "m দিয়ে শুরু হওয়া verb-টি লিখুন।" },
+                  "explanation": { "en": "\"Mitigate\" means to make something less serious.", "bn": "\"Mitigate\" মানে তীব্রতা কমানো।" },
+                  "acceptedAnswers": ["mitigate", "minimize", "minimise"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "c1-sensitive-a1",
+                  "type": "multipleChoice",
+                  "skill": "writing",
+                  "prompt": { "en": "You know that a shipment will be exactly ten days late. Which message is tactful and honest?", "bn": "কোন বার্তাটি কৌশলী এবং একই সঙ্গে সৎ?" },
+                  "explanation": { "en": "It states the certain fact exactly, apologizes and gives a next step.", "bn": "এটি নিশ্চিত তথ্যটি সঠিকভাবে জানায়, দুঃখ প্রকাশ করে এবং পরবর্তী পদক্ষেপ বলে।" },
+                  "options": [ { "text": "There is a small chance that the shipment could be a little late.", "correct": false }, { "text": "I'm sorry to say the shipment will arrive ten days late. We will send tracking details tomorrow.", "correct": true }, { "text": "The shipment is late. There is nothing more to say.", "correct": false } ]
+                },
+                {
+                  "id": "c1-sensitive-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "We were ___ to discuss the renewal terms with you this week. (the verb \"hope\" in a polite past continuous form)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "\"We were hoping to\" is a polite, tentative request.", "bn": "\"We were hoping to\" একটি ভদ্র ও নমনীয় অনুরোধ।" },
+                  "acceptedAnswers": ["hoping"]
+                },
+                {
+                  "id": "c1-sensitive-a3",
+                  "type": "multipleChoice",
+                  "skill": "writing",
+                  "prompt": { "en": "Which comment gives the most constructive feedback on a long presentation?", "bn": "দীর্ঘ একটি উপস্থাপনা নিয়ে কোন মন্তব্যটি সবচেয়ে গঠনমূলক?" },
+                  "explanation": { "en": "It names a specific effect and offers a practical improvement.", "bn": "এটি নির্দিষ্ট প্রভাবটি জানায় এবং বাস্তবসম্মত উন্নতির উপায় দেয়।" },
+                  "options": [ { "text": "The history section ran long, which left little time for questions. Could we shorten it to two slides?", "correct": true }, { "text": "Your presentation was far too long and rather boring.", "correct": false }, { "text": "It was fine, I suppose, although maybe something could possibly be different.", "correct": false } ]
+                },
+                {
+                  "id": "c1-sensitive-a4",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "These dates are only ___; we will confirm them after speaking to the venue. (not yet final: t________)", "bn": "t দিয়ে শুরু হওয়া শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"Tentative\" means not yet certain or final.", "bn": "\"Tentative\" মানে এখনও নিশ্চিত বা চূড়ান্ত নয়।" },
+                  "acceptedAnswers": ["tentative"]
+                },
+                {
+                  "id": "c1-sensitive-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"An Update on Your Project\". What is the new delivery date for the reporting module?", "bn": "\"An Update on Your Project\" অনুচ্ছেদটি পড়ুন। reporting module সরবরাহের নতুন তারিখ কোনটি?" },
+                  "explanation": { "en": "The writer states that the reporting module will be delivered on 28 March.", "bn": "লেখক জানিয়েছেন, reporting module ২৮ মার্চ সরবরাহ করা হবে।" },
+                  "options": [ { "text": "14 March", "correct": false }, { "text": "7 March", "correct": false }, { "text": "28 March", "correct": true } ]
+                },
+                {
+                  "id": "c1-sensitive-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage again. What does the writer admit about the delay?", "bn": "অনুচ্ছেদটি আবার পড়ুন। বিলম্ব সম্পর্কে লেখক কী স্বীকার করেছেন?" },
+                  "explanation": { "en": "The writer admits that the team should have tested with large files earlier and warned the client sooner.", "bn": "লেখক স্বীকার করেছেন যে বড় ফাইল দিয়ে আগেই পরীক্ষা করা এবং ক্লায়েন্টকে আরও আগে জানানো উচিত ছিল।" },
+                  "options": [ { "text": "The team should have tested earlier and warned the client sooner.", "correct": true }, { "text": "The client sent the wrong files to the team.", "correct": false }, { "text": "The delay will probably cancel the whole project.", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "c1-reading-update", "titleEn": "An Update on Your Project", "bodyEn": "Dear Ms. Rahman,\n\nThank you for your time on Tuesday and for your candid comments about the progress of your project. I wanted to follow up with a clear picture of where we stand.\n\nThe account management and payment features are complete and ready for your team to review on 14 March, as originally agreed. Regrettably, the reporting module will not be ready on that date. We will deliver it on 28 March, two weeks later than planned.\n\nDuring recent testing, we found that some reports took several minutes to load when they included a full year of data. While the figures themselves were correct, we do not consider that level of performance acceptable. In retrospect, we should have tested the module with large files much earlier, and we should have alerted you as soon as our first concerns arose. I am sorry that we did not.\n\nWe have assigned an additional engineer to the work. To limit the effect on your month-end process, we can also provide a simple export of your key figures from 14 March. This would not replace the full module, but it may help your finance team in the meantime. There would be no additional charge.\n\nI was wondering whether you might be available for a short call this Thursday to confirm which figures the export should include. We would also welcome the chance to answer any questions about the revised schedule. In addition, I will send you a written progress update every Friday until the module has been delivered.\n\nWe greatly value your trust and are committed to putting this right.\n\nKind regards,\nTanvir Hasan" }
+            }
+          ]
+        },
+        {
+          "id": "c1-presentations-negotiations",
+          "title": { "en": "Presentations and Negotiation", "bn": "উপস্থাপনা ও দরকষাকষি" },
+          "lessons": [
+            {
+              "id": "c1-presentations-negotiation-lesson",
+              "title": { "en": "Presenting and Negotiating", "bn": "উপস্থাপনা ও দরকষাকষি" },
+              "description": { "en": "Structure a proposal and move a discussion toward agreement.", "bn": "একটি প্রস্তাব সাজিয়ে বলুন এবং আলোচনাকে সমঝোতার দিকে এগিয়ে নিন।" },
+              "objective": { "en": "You can use advanced discourse markers and natural collocations in presentations and negotiations.", "bn": "আপনি উপস্থাপনা ও দরকষাকষিতে উন্নত discourse marker এবং স্বাভাবিক collocation ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "c1-discourse-markers",
+              "vocabularyIds": ["c1-concession", "c1-consensus", "c1-deadlock", "c1-stakeholder", "c1-trade-off", "c1-outline", "c1-notwithstanding", "c1-mutually"],
+              "sections": [
+                { "kind": "explanation", "en": "Discourse markers show listeners where you are going. Use \"To begin with\" to open your first point, \"Turning to\" to change topic and \"To sum up\" to conclude. \"Moreover\" adds a supporting point, \"That said\" introduces a limitation, \"In light of\" refers to information that affects a decision, and \"Having said that\" qualifies what you have just said. \"On the contrary\" rejects an idea; for a simple contrast between two facts, use \"by contrast\" or \"on the other hand\".", "bn": "Discourse marker শ্রোতাকে বোঝায় আপনি কোন দিকে যাচ্ছেন। প্রথম কথাটি শুরু করতে \"To begin with\", বিষয় বদলাতে \"Turning to\" এবং শেষ করতে \"To sum up\" ব্যবহার করুন। \"Moreover\" সমর্থনকারী তথ্য যোগ করে, \"That said\" কোনো সীমাবদ্ধতা তুলে ধরে, \"In light of\" সিদ্ধান্তে প্রভাব ফেলে এমন তথ্যের উল্লেখ করে এবং \"Having said that\" সদ্য বলা কথাকে কিছুটা সীমিত করে। \"On the contrary\" কোনো ধারণা নাকচ করে; দুটি তথ্যের সাধারণ বৈপরীত্য বোঝাতে \"by contrast\" বা \"on the other hand\" ব্যবহার করুন।" },
+                { "kind": "explanation", "en": "Collocations are words that naturally go together. In negotiations, we reach an agreement or a consensus, make a concession or a proposal, find common ground, meet someone halfway and break a deadlock. In presentations, we give or deliver a presentation, raise a concern, address a question and draw a conclusion. Conditional offers protect your position: \"We could ... provided that ...\" links each concession to something you need in return.", "bn": "Collocation হলো যেসব শব্দ স্বাভাবিকভাবে একসঙ্গে বসে। দরকষাকষিতে আমরা reach an agreement বা a consensus, make a concession বা a proposal, find common ground, meet someone halfway এবং break a deadlock বলি। উপস্থাপনায় বলি give বা deliver a presentation, raise a concern, address a question এবং draw a conclusion। শর্তযুক্ত প্রস্তাব আপনার অবস্থান রক্ষা করে: \"We could ... provided that ...\" প্রতিটি ছাড়কে বিনিময়ে আপনার প্রয়োজনীয় কিছুর সঙ্গে যুক্ত করে।" },
+                { "kind": "example", "en": "To begin with, I'd like to outline the problem we are trying to solve.", "bn": "শুরুতেই, যে সমস্যাটি আমরা সমাধান করতে চাইছি তার রূপরেখা তুলে ধরতে চাই।" },
+                { "kind": "example", "en": "The new system is faster. That said, it requires additional training.", "bn": "নতুন ব্যবস্থাটি দ্রুততর। তবে এর জন্য বাড়তি প্রশিক্ষণ দরকার।" },
+                { "kind": "example", "en": "We could reduce the price, provided that you sign a two-year contract.", "bn": "আপনারা দুই বছরের চুক্তি স্বাক্ষর করলে আমরা দাম কমাতে পারি।" },
+                { "kind": "example", "en": "Let's see whether we can find some common ground.", "bn": "আসুন দেখি, আমরা কিছু অভিন্ন অবস্থান খুঁজে পাই কি না।" },
+                { "kind": "commonMistake", "incorrect": "We hope to arrive to an agreement today.", "en": "We hope to reach an agreement today.", "bn": "প্রচলিত collocation হলো \"reach an agreement\" (\"arrive at an agreement\"-ও সঠিক); কিন্তু \"arrive to\" ভুল।" },
+                { "kind": "commonMistake", "incorrect": "In the light of to these results, we should change our plan.", "en": "In light of these results, we should change our plan.", "bn": "\"In light of\"-এর পরে সরাসরি noun phrase বসে; বাড়তি \"to\" লাগে না।" }
+              ],
+              "practice": [
+                {
+                  "id": "c1-negotiation-p1",
+                  "type": "multipleChoice",
+                  "skill": "speaking",
+                  "prompt": { "en": "You have finished discussing costs and want to move to the schedule. What do you say?", "bn": "বিষয় পরিবর্তনের সবচেয়ে উপযুক্ত বাক্যাংশটি বেছে নিন।" },
+                  "explanation": { "en": "\"Turning to\" signals a change of topic.", "bn": "\"Turning to\" বিষয় পরিবর্তনের ইঙ্গিত দেয়।" },
+                  "options": [ { "text": "Turning to the schedule, ...", "correct": true }, { "text": "To sum up the schedule, ...", "correct": false }, { "text": "On the contrary, the schedule ...", "correct": false } ]
+                },
+                {
+                  "id": "c1-negotiation-p2",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "After two hours of discussion, we finally managed to ___ an agreement. (the usual verb: r____)", "bn": "agreement-এর সঙ্গে প্রচলিত verb-টি লিখুন।" },
+                  "explanation": { "en": "The collocation is \"reach an agreement\".", "bn": "Collocation-টি হলো \"reach an agreement\"।" },
+                  "acceptedAnswers": ["reach"]
+                },
+                {
+                  "id": "c1-negotiation-p3",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "We are prepared to ___ a concession on delivery fees.", "bn": "সঠিক collocation-এর verb-টি বেছে নিন।" },
+                  "explanation": { "en": "We \"make a concession\".", "bn": "ইংরেজিতে \"make a concession\" বলা হয়।" },
+                  "options": [ { "text": "do", "correct": false }, { "text": "say", "correct": false }, { "text": "make", "correct": true } ]
+                },
+                {
+                  "id": "c1-negotiation-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "In ___ of the latest figures, we have revised our proposal. (a phrase meaning \"considering\")", "bn": "\"বিবেচনা করে\" অর্থের বাক্যাংশটি সম্পূর্ণ করুন।" },
+                  "explanation": { "en": "\"In light of\" means \"considering\"; \"in view of\" has the same meaning.", "bn": "\"In light of\" মানে \"বিবেচনা করে\"; \"in view of\"-ও একই অর্থ দেয়।" },
+                  "acceptedAnswers": ["light", "view"]
+                },
+                {
+                  "id": "c1-negotiation-p5",
+                  "type": "multipleChoice",
+                  "skill": "speaking",
+                  "prompt": { "en": "Which reply makes a conditional offer?", "bn": "কোন উত্তরটি শর্তযুক্ত প্রস্তাব দেয়?" },
+                  "explanation": { "en": "It offers a concession in return for a specific condition.", "bn": "এটি একটি নির্দিষ্ট শর্তের বিনিময়ে ছাড় দেয়।" },
+                  "options": [ { "text": "We have already extended the warranty for everyone.", "correct": false }, { "text": "We could extend the warranty, provided that you order this month.", "correct": true }, { "text": "We cannot discuss the warranty at all.", "correct": false } ]
+                },
+                {
+                  "id": "c1-negotiation-p6",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Neither side would change its position, so the negotiation reached a ___. (no progress possible: d_______)", "bn": "d দিয়ে শুরু হওয়া শব্দটি লিখুন।" },
+                  "explanation": { "en": "A \"deadlock\" is a situation in which no progress can be made.", "bn": "\"Deadlock\" হলো এমন অবস্থা যেখানে কোনো অগ্রগতি হয় না।" },
+                  "acceptedAnswers": ["deadlock"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "c1-negotiation-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "The pilot was successful. ___, we cannot assume that a national rollout will work equally well.", "bn": "বাক্য দুটির সম্পর্ক অনুযায়ী সঠিক marker-টি বেছে নিন।" },
+                  "explanation": { "en": "\"That said\" introduces a limitation to the previous statement.", "bn": "\"That said\" আগের বক্তব্যের একটি সীমাবদ্ধতা তুলে ধরে।" },
+                  "options": [ { "text": "Moreover", "correct": false }, { "text": "That said", "correct": true }, { "text": "Consequently", "correct": false } ]
+                },
+                {
+                  "id": "c1-negotiation-a2",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Let's focus on the points we agree on and try to find some common ___.", "bn": "পরিচিত collocation-টি সম্পূর্ণ করুন।" },
+                  "explanation": { "en": "\"Common ground\" means shared opinions or interests.", "bn": "\"Common ground\" মানে অভিন্ন মত বা স্বার্থ।" },
+                  "acceptedAnswers": ["ground"]
+                },
+                {
+                  "id": "c1-negotiation-a3",
+                  "type": "multipleChoice",
+                  "skill": "speaking",
+                  "prompt": { "en": "\"We're willing to meet you halfway.\" What does the speaker mean?", "bn": "বক্তা কী বোঝাতে চাইছেন?" },
+                  "explanation": { "en": "To meet someone halfway is to compromise.", "bn": "Meet someone halfway মানে আপস করা।" },
+                  "options": [ { "text": "We are prepared to compromise.", "correct": true }, { "text": "We will travel part of the way to your office.", "correct": false }, { "text": "We accept every one of your demands.", "correct": false } ]
+                },
+                {
+                  "id": "c1-negotiation-a4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "We could offer a larger discount, provided ___ you increase the order. (one word)", "bn": "শর্তবাচক বাক্যাংশটি সম্পূর্ণ করতে একটি শব্দ লিখুন।" },
+                  "explanation": { "en": "The phrase is \"provided that\".", "bn": "বাক্যাংশটি হলো \"provided that\"।" },
+                  "acceptedAnswers": ["that"]
+                },
+                {
+                  "id": "c1-negotiation-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"Opening the Renewal Talks\". What was the client's main concern about the previous contract?", "bn": "\"Opening the Renewal Talks\" অনুচ্ছেদটি পড়ুন। আগের চুক্তি নিয়ে ক্লায়েন্টের প্রধান উদ্বেগ কী ছিল?" },
+                  "explanation": { "en": "The speaker says the client's main concern was the response time for urgent problems.", "bn": "বক্তা বলেছেন, ক্লায়েন্টের প্রধান উদ্বেগ ছিল জরুরি সমস্যায় সাড়া দিতে যে সময় লাগে।" },
+                  "options": [ { "text": "the length of the staff training sessions", "correct": false }, { "text": "the number of people using the software", "correct": false }, { "text": "how quickly urgent problems received a response", "correct": true } ]
+                },
+                {
+                  "id": "c1-negotiation-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage again. On what condition would the supplier offer faster urgent support at no extra cost?", "bn": "অনুচ্ছেদটি আবার পড়ুন। কোন শর্তে সরবরাহকারী বাড়তি খরচ ছাড়াই দ্রুততর জরুরি সহায়তা দেবে?" },
+                  "explanation": { "en": "The offer applies if the client agrees to a three-year contract.", "bn": "ক্লায়েন্ট তিন বছরের চুক্তিতে রাজি হলে প্রস্তাবটি প্রযোজ্য হবে।" },
+                  "options": [ { "text": "The client signs a three-year contract.", "correct": true }, { "text": "The client pays the full annual fee in advance.", "correct": false }, { "text": "The client reduces the number of urgent requests.", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "c1-reading-renewal", "titleEn": "Opening the Renewal Talks", "bodyEn": "Good morning, and thank you for making time for us. We have worked together for two years, and we very much hope to continue. To begin with, I'd like to outline what we have heard from your team. After that, I will present a proposal, and we can then discuss any concerns.\n\nOverall, your feedback on the software has been positive. Your staff find it reliable, and the training sessions were well received. That said, you have told us that our response to urgent problems is too slow. At present, we promise to reply within eight working hours. For a team that serves customers throughout the day, that can mean losing most of a day's business. We understand why this is your main concern.\n\nTurning to our proposal, we can reduce the response time for urgent problems to two hours. Providing this service means that we will need to reorganize our support team and train two more specialists. Normally, we would charge an additional annual fee. However, we would be prepared to include faster support at no extra cost, provided that you agree to a three-year contract. The longer commitment would allow us to plan and pay for that investment.\n\nWe recognize that this involves a trade-off. You would gain better support but give up some flexibility. In light of that, we are open to discussing a review after the first eighteen months, with clear conditions under which you could end the agreement if we failed to meet our promises. We would need to agree on the exact wording with our legal colleagues.\n\nTo sum up, our aim is to find an arrangement that is mutually beneficial. Before we go into the details, may I ask how this approach sounds to you, and whether there are other stakeholders whose needs we should consider?" }
             }
           ]
         }

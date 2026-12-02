@@ -12,3 +12,5 @@ export 'package:fluentpath/core/design_system/widgets/app_error_state.dart';
 export 'package:fluentpath/core/design_system/widgets/app_page.dart';
 export 'package:fluentpath/core/design_system/widgets/app_progress_indicator.dart';
 export 'package:fluentpath/core/design_system/widgets/app_text_field.dart';
+
+export 'widgets/code_point_limit.dart';

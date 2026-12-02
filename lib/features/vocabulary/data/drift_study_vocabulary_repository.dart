@@ -102,7 +102,7 @@ class DriftStudyVocabularyRepository implements StudyVocabularyRepository {
   @override
   Future<void> saveNote(int profileId, String vocabularyId, String note) {
     final trimmed = note.trim();
-    if (trimmed.length > StudyVocabularyRepository.maxNoteLength) {
+    if (trimmed.runes.length > StudyVocabularyRepository.maxNoteLength) {
       throw ArgumentError.value(trimmed.length, 'note', 'is too long');
     }
     return _write(

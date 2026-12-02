@@ -42,6 +42,13 @@ abstract interface class ActivityRepository {
 
   Future<int> totalXp(int profileId);
 
+  /// Source keys starting with [prefix] that have already earned XP. This is
+  /// how finished scenarios, passages and assessments are remembered.
+  Future<Set<String>> earnedSources(int profileId, String prefix);
+
+  /// Activities with logged study today, such as `writing` or `listening`.
+  Future<Set<String>> activitiesToday(int profileId);
+
   /// Grants any newly earned badges and returns all earned codes.
   Future<Set<String>> syncAchievements(int profileId, LearnerTotals totals);
 

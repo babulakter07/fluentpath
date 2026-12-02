@@ -146,3 +146,44 @@ store title such as "FluentPath: Learn English" on Google Play.
 
 The icon shows "ABC" in a speech bubble. Regenerate PNGs with
 `tool/generate_icons.ps1`.
+
+## Decisions added in version 1.1
+
+- **No schema change.** The database stays at version 3. Writing uses the
+  existing writing tables. Finished passages, role-plays and level tests are
+  marked by unique `user_xp_history.source_key` values (`reading:<id>`,
+  `listening:<id>`, `scenario:<id>`, `levelTest:<level>`, `weekly:<monday>`),
+  so deleting learning history also resets them. The writing goal is in
+  `app_settings`. `conversation_scenarios` is still unused: scripted role-plays
+  are read from assets.
+- **Level advance** now needs the lesson rule *and* 75% on a 20-question level
+  test across the level.
+- **Backup** is a versioned JSON file of learner tables with a SHA-256
+  checksum, restored in one transaction. The checksum detects damage, not
+  deliberate editing. Column names are checked against the schema and values
+  are bound. Content is not included, so a backup that refers to unknown
+  content is refused.
+- **Android automatic backup is off.** The in-app backup replaces it.
+- **Tutor and writing checker** sit behind `AiTutorProvider` and
+  `WritingCorrector`. Both are offline rules and say so in the UI.
+- **Voice recordings** are one temporary file, deleted on leaving the screen.
+  Recording is separate from recognition because Android gives the microphone
+  to one at a time.
+- **Reminders** are inexact daily notifications. Settings are device
+  preferences and are not backed up.
+- **Listening** uses text-to-speech on the lesson passages. Listening answers
+  are not stored, so they do not distort reading accuracy.
+- **Study is saved when the app is hidden**, because Android may close it without
+  disposing screens. Background time is not counted.
+- **Daily-challenge XP is awarded when study is logged**, not when a screen is
+  drawn.
+- **On start and on return**, reminders are scheduled again (current timezone and
+  language), and figures refresh if the date has changed.
+- **Text limits count Unicode code points**, so Bangla text accepted by a field
+  is also accepted when saved.
+- **Load several lessons with `lessonsByIds`**, not `lesson` in a loop.
+- **Online word search** is the only network use. It sits behind
+  `OnlineDictionary`, sends only what `searchableTerm` accepts, and uses
+  services that need no key, so no secret ships in the APK. Google, ChatGPT and
+  Gemini are opened outside the app: showing their answers inside it would need a
+  paid key held on a server. Tests use a fake and never reach the internet.

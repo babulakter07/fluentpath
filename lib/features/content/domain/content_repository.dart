@@ -84,6 +84,10 @@ abstract interface class ContentRepository {
   /// Null when the lesson does not exist or is retired.
   Future<LessonDetail?> lesson(String lessonId);
 
+  /// The current lessons among [ids], in the order given. Use this instead of
+  /// calling [lesson] in a loop.
+  Future<List<LessonDetail>> lessonsByIds(List<String> ids);
+
   /// Current words among [ids], in no particular order.
   Future<List<VocabularyEntry>> vocabularyByIds(List<String> ids);
 

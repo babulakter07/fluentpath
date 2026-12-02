@@ -17,7 +17,9 @@ import 'package:material_ui/material_ui.dart';
 enum _Step { welcome, language, goals, time, name, level, test, result }
 
 class OnboardingScreen extends ConsumerStatefulWidget {
-  const OnboardingScreen({super.key});
+  const OnboardingScreen({this.onRestoreBackup, super.key});
+
+  final VoidCallback? onRestoreBackup;
 
   @override
   ConsumerState<OnboardingScreen> createState() => _OnboardingScreenState();
@@ -154,6 +156,13 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
           const SizedBox(height: AppSpacing.md),
           Text(l10n.onboardingIntro),
           next(_Step.language),
+          if (widget.onRestoreBackup != null)
+            AppButton(
+              label: l10n.restoreFromBackup,
+              variant: AppButtonVariant.text,
+              expand: true,
+              onPressed: widget.onRestoreBackup,
+            ),
         ];
       case _Step.language:
         final settings = ref.watch(settingsControllerProvider);

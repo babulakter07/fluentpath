@@ -1,0 +1,75 @@
+{
+  "formatVersion": 1,
+  "prompts": [
+    {
+      "id": "w-a0-about-me", "levelCode": "A0", "kind": "sentence", "minimumWords": 8,
+      "title": { "en": "About Me", "bn": "আমার পরিচয়" },
+      "task": { "en": "Write three short sentences about yourself: your name, your country and your job.", "bn": "নিজের সম্পর্কে তিনটি ছোট বাক্য লিখুন: আপনার নাম, দেশ ও পেশা।" },
+      "checklist": [ { "en": "Each sentence starts with a capital letter.", "bn": "প্রতিটি বাক্য বড় হাতের অক্ষর দিয়ে শুরু হয়েছে।" }, { "en": "I used \"a\" or \"an\" before my job.", "bn": "পেশার আগে \"a\" বা \"an\" দিয়েছি।" } ],
+      "modelAnswer": "My name is Rafi. I am from Bangladesh. I am a student."
+    },
+    {
+      "id": "w-a1-my-day", "levelCode": "A1", "kind": "paragraph", "minimumWords": 30,
+      "title": { "en": "My Day", "bn": "আমার দিন" },
+      "task": { "en": "Describe a normal day. Use the present simple and say when you do things.", "bn": "আপনার একটি সাধারণ দিনের বর্ণনা দিন। Present simple ব্যবহার করুন এবং কখন কী করেন তা বলুন।" },
+      "checklist": [ { "en": "I used the present simple.", "bn": "Present simple ব্যবহার করেছি।" }, { "en": "I used words like \"first\", \"then\" or \"after that\".", "bn": "\"first\", \"then\" বা \"after that\"-এর মতো শব্দ ব্যবহার করেছি।" } ],
+      "modelAnswer": "I get up at six o'clock. First, I wash my face and have breakfast. Then I go to work by bus. I work from nine to five. After that, I go home and have dinner with my family. I go to bed at eleven."
+    },
+    {
+      "id": "w-a2-last-weekend", "levelCode": "A2", "kind": "story", "minimumWords": 50,
+      "title": { "en": "A Day I Remember", "bn": "মনে রাখার মতো একটি দিন" },
+      "task": { "en": "Tell a short story about a day you remember well. Say what happened and how you felt.", "bn": "মনে রাখার মতো একটি দিনের ছোট গল্প লিখুন। কী হয়েছিল এবং আপনার কেমন লেগেছিল তা বলুন।" },
+      "checklist": [ { "en": "I used the past simple correctly.", "bn": "Past simple সঠিকভাবে ব্যবহার করেছি।" }, { "en": "My story has a beginning, a middle and an end.", "bn": "গল্পে শুরু, মাঝখান ও শেষ আছে।" } ],
+      "modelAnswer": "Last summer I visited my village with my family. We woke up early and took the train. When we arrived, my grandmother was waiting at the gate. In the afternoon we walked by the river and ate fresh mangoes. It rained on the way home, but nobody minded. I felt very happy because we were all together."
+    },
+    {
+      "id": "w-a2-invite-email", "levelCode": "A2", "kind": "email", "minimumWords": 35,
+      "title": { "en": "Invite a Friend", "bn": "বন্ধুকে আমন্ত্রণ" },
+      "task": { "en": "Write an email inviting a friend to dinner. Give the day, time and place, and ask for a reply.", "bn": "বন্ধুকে রাতের খাবারে আমন্ত্রণ জানিয়ে ইমেইল লিখুন। দিন, সময় ও জায়গা জানান এবং উত্তর চান।" },
+      "checklist": [ { "en": "I added a greeting and my name at the end.", "bn": "শুরুতে সম্ভাষণ ও শেষে নিজের নাম দিয়েছি।" }, { "en": "I gave the day, time and place.", "bn": "দিন, সময় ও জায়গা দিয়েছি।" } ],
+      "modelAnswer": "Hi Sam,\nAre you free on Friday evening? I am going to cook dinner at my flat. Can you come at eight o'clock? Mina and Tanvir are coming too. You do not need to bring anything. Please let me know by Wednesday.\nBest wishes,\nNadia"
+    },
+    {
+      "id": "w-b1-opinion", "levelCode": "B1", "kind": "paragraph", "minimumWords": 80,
+      "title": { "en": "Online or In Person?", "bn": "অনলাইন, নাকি সরাসরি?" },
+      "task": { "en": "Do you prefer learning online or in a classroom? Give your opinion with two reasons and an example.", "bn": "আপনি অনলাইনে শেখা পছন্দ করেন, নাকি শ্রেণিকক্ষে? দুটি কারণ ও একটি উদাহরণসহ মতামত দিন।" },
+      "checklist": [ { "en": "My first sentence states my opinion clearly.", "bn": "প্রথম বাক্যে মতামত স্পষ্টভাবে বলেছি।" }, { "en": "I used linking words such as \"because\", \"however\" and \"for example\".", "bn": "\"because\", \"however\", \"for example\"-এর মতো সংযোজক শব্দ ব্যবহার করেছি।" } ],
+      "modelAnswer": "In my opinion, learning online is better for busy people. The first reason is that it saves time. Because I do not have to travel, I can study before work. The second reason is that I can repeat a difficult lesson as many times as I like. For example, last month I watched one grammar explanation three times until I understood it. However, classrooms are better for speaking practice, so I try to join a conversation group once a week."
+    },
+    {
+      "id": "w-b1-job-email", "levelCode": "B1", "kind": "professional", "minimumWords": 60,
+      "title": { "en": "Ask for Leave", "bn": "ছুটির আবেদন" },
+      "task": { "en": "Write to your manager asking for two days of leave. Give the dates and reason, and explain who will cover your work.", "bn": "ম্যানেজারের কাছে দুই দিনের ছুটি চেয়ে লিখুন। তারিখ ও কারণ জানান এবং আপনার কাজ কে দেখবেন তা বলুন।" },
+      "checklist": [ { "en": "My tone is polite and formal.", "bn": "আমার ভাষা ভদ্র ও আনুষ্ঠানিক।" }, { "en": "I included a clear subject, dates and a handover plan.", "bn": "স্পষ্ট বিষয়, তারিখ ও কাজ হস্তান্তরের পরিকল্পনা দিয়েছি।" } ],
+      "modelAnswer": "Subject: Leave request for 12 and 13 March\nDear Ms Rahman,\nI would like to request two days of leave on 12 and 13 March because I need to attend a family event outside the city. I will finish the monthly report before I go. Karim has kindly agreed to answer urgent client messages while I am away. Please let me know if this is possible.\nKind regards,\nImran"
+    },
+    {
+      "id": "w-b2-project-update", "levelCode": "B2", "kind": "professional", "minimumWords": 100,
+      "title": { "en": "A Project Delay", "bn": "প্রকল্পে বিলম্ব" },
+      "task": { "en": "Tell a client that a delivery will be late. Explain the cause, the effect, what you are doing and a new date, without making excuses.", "bn": "একজন ক্লায়েন্টকে জানান যে ডেলিভারি দেরি হবে। অজুহাত না দিয়ে কারণ, প্রভাব, গৃহীত পদক্ষেপ ও নতুন তারিখ বলুন।" },
+      "checklist": [ { "en": "I stated the delay in the first two sentences.", "bn": "প্রথম দুই বাক্যের মধ্যে বিলম্বের কথা বলেছি।" }, { "en": "I offered a concrete plan and a new date.", "bn": "নির্দিষ্ট পরিকল্পনা ও নতুন তারিখ দিয়েছি।" }, { "en": "I did not blame anyone.", "bn": "কাউকে দোষ দিইনি।" } ],
+      "modelAnswer": "Subject: Revised delivery date for the reporting module\nDear Mr Ahmed,\nI am writing to let you know that the reporting module will not be ready on 20 June. The new delivery date is 27 June, so your finance team will receive the module one week later than planned. During final testing, we found that large reports took too long to load, which would have affected your finance team's daily work. We have identified the cause and are rewriting the slowest queries. In the meantime, we can release the rest of the update on the original date if that would help. I will send you a progress note on Monday. I am sorry for the inconvenience, and I am happy to discuss the plan by phone.\nKind regards,\nFarhana"
+    },
+    {
+      "id": "w-b2-story", "levelCode": "B2", "kind": "story", "minimumWords": 120,
+      "title": { "en": "The Message I Almost Missed", "bn": "যে বার্তাটি প্রায় চোখ এড়িয়ে গিয়েছিল" },
+      "task": { "en": "Write a story that begins: \"I had nearly deleted the message when I noticed the sender's name.\" Use past simple, past continuous and past perfect.", "bn": "এই বাক্য দিয়ে গল্প শুরু করুন: \"I had nearly deleted the message when I noticed the sender's name.\" Past simple, past continuous ও past perfect ব্যবহার করুন।" },
+      "checklist": [ { "en": "I used all three past forms.", "bn": "তিন ধরনের past form ব্যবহার করেছি।" }, { "en": "The order of events is clear.", "bn": "ঘটনার ক্রম স্পষ্ট।" } ],
+      "modelAnswer": "I had nearly deleted the message when I noticed the sender's name. It was from Mr Hasan, the teacher who had first encouraged me to write. I was sitting on a crowded bus, and I had to read the message twice. He explained that he had found one of my old stories while he was clearing out his desk. He had kept it for twelve years. Now his school was starting a writing club, and he wondered whether I would speak to the students. At first I wanted to refuse because I had not written anything for a long time. Then I remembered how nervous I had felt on the day I showed him that story, and how kind he had been. I replied before the bus reached my stop."
+    },
+    {
+      "id": "w-c1-proposal", "levelCode": "C1", "kind": "professional", "minimumWords": 150,
+      "title": { "en": "Propose a Change", "bn": "একটি পরিবর্তনের প্রস্তাব" },
+      "task": { "en": "Propose one change to the way your team works. Describe the problem, your recommendation, the trade-offs and how success would be measured. Use measured, diplomatic language.", "bn": "আপনার দলের কাজের পদ্ধতিতে একটি পরিবর্তনের প্রস্তাব দিন। সমস্যা, সুপারিশ, সুবিধা-অসুবিধা ও সাফল্য মাপার উপায় বর্ণনা করুন। সংযত ও কূটনৈতিক ভাষা ব্যবহার করুন।" },
+      "checklist": [ { "en": "I acknowledged at least one disadvantage honestly.", "bn": "অন্তত একটি অসুবিধা সততার সাথে স্বীকার করেছি।" }, { "en": "I used hedging where the evidence is uncertain.", "bn": "যেখানে প্রমাণ অনিশ্চিত, সেখানে সতর্ক ভাষা ব্যবহার করেছি।" }, { "en": "A reader would know what decision I need.", "bn": "পাঠক বুঝবেন আমি কোন সিদ্ধান্ত চাই।" } ],
+      "modelAnswer": "I would like to propose that we reserve two meeting-free mornings each week. At present, most of us have meetings scattered throughout the day, which appears to leave little uninterrupted time for design and review work. Several recent defects were introduced during rushed changes, although we cannot be certain that interruptions were the main cause. My recommendation is a six-week trial in which no internal meetings are booked before midday on Tuesdays and Thursdays. Client calls and production incidents would be exempt. The obvious drawback is that the remaining slots will become more crowded, so we may need to shorten or cancel some recurring meetings. To judge the trial, I suggest comparing the number of reopened defects and asking each team member for brief feedback at the end. If neither shows an improvement, we should simply return to the current arrangement. Could we agree on a start date at Thursday's meeting?"
+    },
+    {
+      "id": "w-c1-argument", "levelCode": "C1", "kind": "paragraph", "minimumWords": 150,
+      "title": { "en": "Weigh Two Sides", "bn": "দুই দিক বিবেচনা" },
+      "task": { "en": "\"Remote work benefits employees more than employers.\" To what extent do you agree? Present a counter-argument fairly before giving your conclusion.", "bn": "\"দূর থেকে কাজ করা নিয়োগকর্তার চেয়ে কর্মীদের বেশি উপকার করে।\" আপনি কতটা একমত? উপসংহারের আগে বিপক্ষের যুক্তি নিরপেক্ষভাবে তুলে ধরুন।" },
+      "checklist": [ { "en": "I stated how far I agree.", "bn": "কতটা একমত তা বলেছি।" }, { "en": "I gave the other side its strongest argument.", "bn": "বিপক্ষের সবচেয়ে শক্তিশালী যুক্তিটি দিয়েছি।" }, { "en": "I used a range of discourse markers.", "bn": "বিভিন্ন discourse marker ব্যবহার করেছি।" } ],
+      "modelAnswer": "While remote work undoubtedly offers employees considerable advantages, I agree only partly that employers gain less. The benefits to staff are easy to see: no commute, greater control over the day and, for many, more time with family. Admittedly, employers may find it harder to train new recruits, who learn a great deal simply by overhearing experienced colleagues. That is a serious cost and should not be dismissed. Nevertheless, organisations can recruit from a far wider area and may spend less on office space. They may also keep people who would otherwise have left for family reasons. Whether these gains outweigh the losses depends largely on the kind of work involved and on how deliberately managers support their teams. On balance, then, I would argue that the advantages are shared more evenly than the statement suggests, provided that employers are prepared to change their habits rather than merely move meetings online."
+    }
+  ]
+}

@@ -1,13 +1,38 @@
 {
   "formatVersion": 1,
   "packId": "starter-a1",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "levelCode": "A1",
   "grammarTopics": [
     {
       "id": "a1-present-simple",
       "title": { "en": "Present Simple", "bn": "Present Simple (সাধারণ বর্তমান কাল)" },
       "summary": { "en": "Use the present simple for habits and routines.", "bn": "অভ্যাস ও নিয়মিত কাজ বোঝাতে present simple ব্যবহার করুন।" }
+    },
+    {
+      "id": "a1-nouns-plurals",
+      "title": { "en": "Nouns and plurals", "bn": "Noun ও বহুবচন" },
+      "summary": { "en": "A noun names a person, place or thing. Most plurals add -s.", "bn": "ব্যক্তি, স্থান বা জিনিসের নাম হলো noun। বেশিরভাগ বহুবচনে -s যোগ হয়।" }
+    },
+    {
+      "id": "a1-pronouns",
+      "title": { "en": "Subject and object pronouns", "bn": "Subject ও object pronoun" },
+      "summary": { "en": "Use I, he, she, we, they before the verb and me, him, her, us, them after it.", "bn": "verb-এর আগে I, he, she, we, they এবং পরে me, him, her, us, them ব্যবহার করুন।" }
+    },
+    {
+      "id": "a1-there-is-are",
+      "title": { "en": "Adjectives and there is / there are", "bn": "Adjective এবং there is / there are" },
+      "summary": { "en": "Use \"there is\" for one thing and \"there are\" for more than one.", "bn": "একটি জিনিসের জন্য \"there is\" এবং একাধিক জিনিসের জন্য \"there are\" ব্যবহার করুন।" }
+    },
+    {
+      "id": "a1-prepositions-articles",
+      "title": { "en": "Prepositions and articles", "bn": "Preposition ও article" },
+      "summary": { "en": "Use prepositions for place and time, and a, an or the before nouns.", "bn": "স্থান ও সময় বোঝাতে preposition এবং noun-এর আগে a, an বা the ব্যবহার করুন।" }
+    },
+    {
+      "id": "a1-continuous-can",
+      "title": { "en": "Present continuous and can / can't", "bn": "Present continuous এবং can / can't" },
+      "summary": { "en": "Use am/is/are + -ing for actions happening now, and can for ability or requests.", "bn": "এখন চলছে এমন কাজে am/is/are + -ing এবং সামর্থ্য বা অনুরোধ বোঝাতে can ব্যবহার করুন।" }
     }
   ],
   "vocabulary": [
@@ -27,6 +52,237 @@
       "definitionEn": "Most of the time.", "meaningBn": "সাধারণত", "category": "frequency",
       "synonyms": ["normally"], "antonyms": ["rarely"],
       "examples": [ { "en": "We usually walk to school.", "bn": "আমরা সাধারণত হেঁটে স্কুলে যাই।" } ]
+    },
+    {
+      "id": "a1-child", "word": "child", "partOfSpeech": "noun", "ipa": "tʃaɪld",
+      "definitionEn": "A young person who is not yet an adult.",
+      "meaningBn": "শিশু",
+      "category": "people",
+      "synonyms": ["kid"],
+      "antonyms": ["adult"],
+      "examples": [ { "en": "The child is playing.", "bn": "শিশুটি খেলছে।" }, { "en": "Two children are in the park.", "bn": "পার্কে দুটি শিশু আছে।" } ]
+    },
+    {
+      "id": "a1-city", "word": "city", "partOfSpeech": "noun", "ipa": "ˈsɪti",
+      "definitionEn": "A large and important town.",
+      "meaningBn": "শহর, নগরী",
+      "category": "places",
+      "examples": [ { "en": "Dhaka is a big city.", "bn": "ঢাকা একটি বড় শহর।" } ]
+    },
+    {
+      "id": "a1-market", "word": "market", "partOfSpeech": "noun", "ipa": "ˈmɑːrkɪt",
+      "definitionEn": "A place where people buy and sell things.",
+      "meaningBn": "বাজার",
+      "category": "places",
+      "examples": [ { "en": "My mother goes to the market.", "bn": "আমার মা বাজারে যান।" } ]
+    },
+    {
+      "id": "a1-box", "word": "box", "partOfSpeech": "noun", "ipa": "bɑːks",
+      "definitionEn": "A container with flat sides, often with a lid.",
+      "meaningBn": "বাক্স",
+      "category": "objects",
+      "examples": [ { "en": "There are books in the box.", "bn": "বাক্সে বই আছে।" } ]
+    },
+    {
+      "id": "a1-knife", "word": "knife", "partOfSpeech": "noun", "ipa": "naɪf",
+      "definitionEn": "A tool with a sharp blade that you use for cutting.",
+      "meaningBn": "ছুরি",
+      "category": "objects",
+      "examples": [ { "en": "This knife is very sharp.", "bn": "এই ছুরিটি খুব ধারালো।" } ]
+    },
+    {
+      "id": "a1-vegetable", "word": "vegetable", "partOfSpeech": "noun", "ipa": "ˈvedʒtəbəl",
+      "definitionEn": "A plant or part of a plant that people eat as food, such as a potato or a carrot.",
+      "meaningBn": "সবজি",
+      "category": "food",
+      "examples": [ { "en": "We buy fresh vegetables.", "bn": "আমরা তাজা সবজি কিনি।" } ]
+    },
+    {
+      "id": "a1-neighbor", "word": "neighbor", "partOfSpeech": "noun", "ipa": "ˈneɪbər",
+      "definitionEn": "A person who lives near you.",
+      "meaningBn": "প্রতিবেশী",
+      "category": "people",
+      "examples": [ { "en": "Our neighbor is very kind.", "bn": "আমাদের প্রতিবেশী খুব দয়ালু।" } ]
+    },
+    {
+      "id": "a1-help", "word": "help", "partOfSpeech": "verb", "ipa": "help",
+      "definitionEn": "To make it easier for someone to do something.",
+      "meaningBn": "সাহায্য করা",
+      "category": "actions",
+      "synonyms": ["assist"],
+      "examples": [ { "en": "Can you help me?", "bn": "আপনি কি আমাকে সাহায্য করতে পারেন?" } ]
+    },
+    {
+      "id": "a1-call", "word": "call", "partOfSpeech": "verb", "ipa": "kɔːl",
+      "definitionEn": "To speak to someone by phone.",
+      "meaningBn": "ফোন করা",
+      "category": "communication",
+      "synonyms": ["phone"],
+      "examples": [ { "en": "I call my mother every day.", "bn": "আমি প্রতিদিন মাকে ফোন করি।" } ]
+    },
+    {
+      "id": "a1-message", "word": "message", "partOfSpeech": "noun", "ipa": "ˈmesɪdʒ",
+      "definitionEn": "A short piece of information that you send or leave for someone.",
+      "meaningBn": "বার্তা",
+      "category": "communication",
+      "examples": [ { "en": "Please send me a message.", "bn": "অনুগ্রহ করে আমাকে একটি বার্তা পাঠান।" } ]
+    },
+    {
+      "id": "a1-invite", "word": "invite", "partOfSpeech": "verb", "ipa": "ɪnˈvaɪt",
+      "definitionEn": "To ask someone to come to a place or an event.",
+      "meaningBn": "আমন্ত্রণ জানানো, দাওয়াত দেওয়া",
+      "category": "communication",
+      "examples": [ { "en": "We invite them to dinner.", "bn": "আমরা তাদের রাতের খাবারের দাওয়াত দিই।" } ]
+    },
+    {
+      "id": "a1-together", "word": "together", "partOfSpeech": "adverb", "ipa": "təˈɡeðər",
+      "definitionEn": "With each other.",
+      "meaningBn": "একসাথে",
+      "category": "daily life",
+      "antonyms": ["separately"],
+      "examples": [ { "en": "We study together.", "bn": "আমরা একসাথে পড়ি।" } ]
+    },
+    {
+      "id": "a1-room", "word": "room", "partOfSpeech": "noun", "ipa": "ruːm",
+      "definitionEn": "A part of a building with its own walls.",
+      "meaningBn": "ঘর, কক্ষ",
+      "category": "home",
+      "examples": [ { "en": "My house has three rooms.", "bn": "আমার বাড়িতে তিনটি ঘর আছে।" } ]
+    },
+    {
+      "id": "a1-kitchen", "word": "kitchen", "partOfSpeech": "noun", "ipa": "ˈkɪtʃən",
+      "definitionEn": "A room where people cook food.",
+      "meaningBn": "রান্নাঘর",
+      "category": "home",
+      "examples": [ { "en": "My father is in the kitchen.", "bn": "আমার বাবা রান্নাঘরে আছেন।" } ]
+    },
+    {
+      "id": "a1-big", "word": "big", "partOfSpeech": "adjective", "ipa": "bɪɡ",
+      "definitionEn": "Large in size.",
+      "meaningBn": "বড়",
+      "category": "describing",
+      "synonyms": ["large"],
+      "antonyms": ["small"],
+      "examples": [ { "en": "We have a big window.", "bn": "আমাদের একটি বড় জানালা আছে।" } ]
+    },
+    {
+      "id": "a1-small", "word": "small", "partOfSpeech": "adjective", "ipa": "smɔːl",
+      "definitionEn": "Not large in size.",
+      "meaningBn": "ছোট",
+      "category": "describing",
+      "synonyms": ["little"],
+      "antonyms": ["big", "large"],
+      "examples": [ { "en": "The kitchen is small.", "bn": "রান্নাঘরটি ছোট।" } ]
+    },
+    {
+      "id": "a1-clean", "word": "clean", "partOfSpeech": "adjective", "ipa": "kliːn",
+      "definitionEn": "Not dirty.",
+      "meaningBn": "পরিষ্কার",
+      "category": "describing",
+      "antonyms": ["dirty"],
+      "examples": [ { "en": "Her room is always clean.", "bn": "তার ঘর সবসময় পরিষ্কার থাকে।" } ]
+    },
+    {
+      "id": "a1-quiet", "word": "quiet", "partOfSpeech": "adjective", "ipa": "ˈkwaɪət",
+      "definitionEn": "Making very little noise or having very little noise.",
+      "meaningBn": "শান্ত, নিরিবিলি",
+      "category": "describing",
+      "antonyms": ["noisy", "loud"],
+      "examples": [ { "en": "This is a quiet street.", "bn": "এটি একটি নিরিবিলি রাস্তা।" } ]
+    },
+    {
+      "id": "a1-under", "word": "under", "partOfSpeech": "preposition", "ipa": "ˈʌndər",
+      "definitionEn": "In or to a lower place than something.",
+      "meaningBn": "নিচে",
+      "category": "place",
+      "antonyms": ["over"],
+      "examples": [ { "en": "The cat is under the table.", "bn": "বিড়ালটি টেবিলের নিচে।" } ]
+    },
+    {
+      "id": "a1-behind", "word": "behind", "partOfSpeech": "preposition", "ipa": "bɪˈhaɪnd",
+      "definitionEn": "At the back of someone or something.",
+      "meaningBn": "পেছনে",
+      "category": "place",
+      "antonyms": ["in front of"],
+      "examples": [ { "en": "The garden is behind the house.", "bn": "বাগানটি বাড়ির পেছনে।" } ]
+    },
+    {
+      "id": "a1-between", "word": "between", "partOfSpeech": "preposition", "ipa": "bɪˈtwiːn",
+      "definitionEn": "In the space that separates two people or things.",
+      "meaningBn": "মাঝখানে (দুটির মধ্যে)",
+      "category": "place",
+      "examples": [ { "en": "I sit between Rafi and Mina.", "bn": "আমি রাফি ও মিনার মাঝখানে বসি।" } ]
+    },
+    {
+      "id": "a1-next-to", "word": "next to", "partOfSpeech": "preposition", "ipa": "ˈnekst tuː",
+      "definitionEn": "Very close to the side of someone or something.",
+      "meaningBn": "পাশে",
+      "category": "place",
+      "synonyms": ["beside"],
+      "examples": [ { "en": "The bank is next to the school.", "bn": "ব্যাংকটি স্কুলের পাশে।" } ]
+    },
+    {
+      "id": "a1-station", "word": "station", "partOfSpeech": "noun", "ipa": "ˈsteɪʃən",
+      "definitionEn": "A place where trains or buses stop for passengers.",
+      "meaningBn": "স্টেশন",
+      "category": "places",
+      "examples": [ { "en": "The station is near the market.", "bn": "স্টেশনটি বাজারের কাছে।" } ]
+    },
+    {
+      "id": "a1-evening", "word": "evening", "partOfSpeech": "noun", "ipa": "ˈiːvnɪŋ",
+      "definitionEn": "The part of the day between the afternoon and night.",
+      "meaningBn": "সন্ধ্যা",
+      "category": "time",
+      "examples": [ { "en": "We watch television in the evening.", "bn": "আমরা সন্ধ্যায় টেলিভিশন দেখি।" } ]
+    },
+    {
+      "id": "a1-buy", "word": "buy", "partOfSpeech": "verb", "ipa": "baɪ",
+      "definitionEn": "To get something by paying money for it.",
+      "meaningBn": "কেনা",
+      "category": "shopping",
+      "synonyms": ["purchase"],
+      "antonyms": ["sell"],
+      "examples": [ { "en": "I want to buy a shirt.", "bn": "আমি একটি শার্ট কিনতে চাই।" } ]
+    },
+    {
+      "id": "a1-price", "word": "price", "partOfSpeech": "noun", "ipa": "praɪs",
+      "definitionEn": "The amount of money that you pay for something.",
+      "meaningBn": "দাম",
+      "category": "shopping",
+      "synonyms": ["cost"],
+      "examples": [ { "en": "What is the price of this bag?", "bn": "এই ব্যাগটির দাম কত?" } ]
+    },
+    {
+      "id": "a1-expensive", "word": "expensive", "partOfSpeech": "adjective", "ipa": "ɪkˈspensɪv",
+      "definitionEn": "Costing a lot of money.",
+      "meaningBn": "দামি",
+      "category": "shopping",
+      "synonyms": ["costly"],
+      "antonyms": ["cheap", "inexpensive"],
+      "examples": [ { "en": "This phone is too expensive.", "bn": "এই ফোনটি অনেক বেশি দামি।" } ]
+    },
+    {
+      "id": "a1-cheap", "word": "cheap", "partOfSpeech": "adjective", "ipa": "tʃiːp",
+      "definitionEn": "Costing little money.",
+      "meaningBn": "সস্তা",
+      "category": "shopping",
+      "synonyms": ["inexpensive"],
+      "antonyms": ["expensive"],
+      "examples": [ { "en": "These bananas are cheap.", "bn": "এই কলাগুলো সস্তা।" } ]
+    },
+    {
+      "id": "a1-turn", "word": "turn", "partOfSpeech": "verb", "ipa": "tɜːrn",
+      "definitionEn": "To change direction.",
+      "meaningBn": "মোড় নেওয়া, ঘোরা",
+      "category": "directions",
+      "examples": [ { "en": "Turn left at the bank.", "bn": "ব্যাংকের কাছে বাঁ দিকে মোড় নিন।" } ]
+    },
+    {
+      "id": "a1-straight", "word": "straight", "partOfSpeech": "adverb", "ipa": "streɪt",
+      "definitionEn": "In one direction, without turning.",
+      "meaningBn": "সোজা",
+      "category": "directions",
+      "examples": [ { "en": "Go straight for two minutes.", "bn": "দুই মিনিট সোজা যান।" } ]
     }
   ],
   "courses": [
@@ -34,6 +290,204 @@
       "id": "a1-everyday-english",
       "title": { "en": "Everyday English", "bn": "দৈনন্দিন ইংরেজি" },
       "modules": [
+        {
+          "id": "a1-words-and-sentences",
+          "title": { "en": "Words and Sentences", "bn": "শব্দ ও বাক্য" },
+          "lessons": [
+            {
+              "id": "a1-nouns-and-plurals",
+              "title": { "en": "Word Jobs: Nouns and Plurals", "bn": "শব্দের কাজ: Noun ও বহুবচন" },
+              "description": { "en": "Learn the main parts of speech and make nouns plural.", "bn": "প্রধান parts of speech চিনুন এবং noun-এর বহুবচন বানান।" },
+              "objective": { "en": "You can recognize nouns, verbs and adjectives and talk about more than one thing.", "bn": "আপনি noun, verb ও adjective চিনতে এবং একাধিক জিনিস সম্পর্কে বলতে পারবেন।" },
+              "estimatedMinutes": 15,
+              "grammarTopicId": "a1-nouns-plurals",
+              "vocabularyIds": ["a1-child", "a1-city", "a1-market", "a1-box", "a1-knife", "a1-vegetable"],
+              "sections": [
+                { "kind": "explanation", "en": "Words have different jobs. A noun names a person, place or thing (child, city, box). A verb shows an action or a state (run, eat, be). An adjective describes a noun (big, red). An adverb often describes a verb (slowly).", "bn": "বাক্যে একেক শব্দের একেক কাজ। noun হলো ব্যক্তি, স্থান বা জিনিসের নাম (child, city, box)। verb কাজ বা অবস্থা বোঝায় (run, eat, be)। adjective কোনো noun-এর বর্ণনা দেয় (big, red)। adverb প্রায়ই verb-এর বর্ণনা দেয় (slowly)।" },
+                { "kind": "explanation", "en": "To make most nouns plural, add -s: book → books. After -s, -x, -ch or -sh, add -es: box → boxes. For a consonant + y, change y to i and add -es: city → cities. Many words ending in -f or -fe change to -ves: knife → knives. Some plurals are irregular: child → children, man → men, woman → women.", "bn": "বেশিরভাগ noun-এর বহুবচনে -s যোগ হয়: book → books। -s, -x, -ch বা -sh-এর পরে -es যোগ হয়: box → boxes। শেষে consonant + y থাকলে y-এর জায়গায় i বসিয়ে -es যোগ করুন: city → cities। -f বা -fe দিয়ে শেষ হওয়া অনেক শব্দে -ves হয়: knife → knives। কিছু বহুবচন অনিয়মিত: child → children, man → men, woman → women।" },
+                { "kind": "example", "en": "The children are at school.", "bn": "বাচ্চারা স্কুলে আছে।" },
+                { "kind": "example", "en": "Dhaka and Khulna are cities.", "bn": "ঢাকা ও খুলনা শহর।" },
+                { "kind": "example", "en": "I have two boxes.", "bn": "আমার দুটি বাক্স আছে।" },
+                { "kind": "example", "en": "These vegetables are fresh.", "bn": "এই সবজিগুলো তাজা।" },
+                { "kind": "commonMistake", "incorrect": "She has two childs.", "en": "She has two children.", "bn": "\"child\"-এর বহুবচন অনিয়মিত: children।" },
+                { "kind": "commonMistake", "incorrect": "I need three box.", "en": "I need three boxes.", "bn": "একের বেশি হলে noun বহুবচন হয়; \"box\"-এর সাথে -es যোগ হয়।" }
+              ],
+              "practice": [
+                {
+                  "id": "a1-nouns-p1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "I can see two ___. (box)", "bn": "বন্ধনীর শব্দটির বহুবচন লিখুন।" },
+                  "explanation": { "en": "Add -es after x: boxes.", "bn": "x-এর পরে -es যোগ হয়: boxes।" },
+                  "acceptedAnswers": ["boxes"]
+                },
+                {
+                  "id": "a1-nouns-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "There are many big ___ in India. (city)", "bn": "বন্ধনীর শব্দটির বহুবচন লিখুন।" },
+                  "explanation": { "en": "Change y to i and add -es: cities.", "bn": "y-এর জায়গায় i বসিয়ে -es যোগ করুন: cities।" },
+                  "acceptedAnswers": ["cities"]
+                },
+                {
+                  "id": "a1-nouns-p3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Which word is a noun?", "bn": "কোন শব্দটি noun?" },
+                  "explanation": { "en": "\"Market\" is the name of a place.", "bn": "\"Market\" একটি স্থানের নাম।" },
+                  "options": [ { "text": "market", "correct": true }, { "text": "quickly", "correct": false }, { "text": "beautiful", "correct": false } ]
+                },
+                {
+                  "id": "a1-nouns-p4", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "The cook has three sharp ___. (knife)", "bn": "বন্ধনীর শব্দটির বহুবচন লিখুন।" },
+                  "explanation": { "en": "\"Knife\" becomes \"knives\".", "bn": "\"knife\" হয়ে যায় \"knives\"।" },
+                  "acceptedAnswers": ["knives"]
+                },
+                {
+                  "id": "a1-nouns-p5", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "In \"a red box\", what is the word \"red\"?", "bn": "\"a red box\"-এ \"red\" কোন ধরনের শব্দ?" },
+                  "explanation": { "en": "\"Red\" describes the noun \"box\", so it is an adjective.", "bn": "\"Red\" noun \"box\"-এর বর্ণনা দেয়, তাই এটি adjective।" },
+                  "options": [ { "text": "an adjective", "correct": true }, { "text": "a noun", "correct": false }, { "text": "a verb", "correct": false } ]
+                },
+                {
+                  "id": "a1-nouns-p6", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Which one is a vegetable?", "bn": "কোনটি সবজি?" },
+                  "explanation": { "en": "A carrot is a vegetable.", "bn": "carrot (গাজর) একটি সবজি।" },
+                  "options": [ { "text": "a carrot", "correct": true }, { "text": "a knife", "correct": false }, { "text": "a box", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a1-nouns-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct plural of \"child\".", "bn": "\"child\"-এর সঠিক বহুবচন বেছে নিন।" },
+                  "explanation": { "en": "The plural of \"child\" is \"children\".", "bn": "\"child\"-এর বহুবচন \"children\"।" },
+                  "options": [ { "text": "children", "correct": true }, { "text": "childs", "correct": false }, { "text": "childrens", "correct": false } ]
+                },
+                {
+                  "id": "a1-nouns-a2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "Two ___ are waiting for the bus. (woman)", "bn": "বন্ধনীর শব্দটির বহুবচন লিখুন।" },
+                  "explanation": { "en": "\"Woman\" becomes \"women\".", "bn": "\"woman\" হয়ে যায় \"women\"।" },
+                  "acceptedAnswers": ["women"]
+                },
+                {
+                  "id": "a1-nouns-a3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "In \"The boys play football\", which word is the verb?", "bn": "\"The boys play football\" বাক্যে verb কোনটি?" },
+                  "explanation": { "en": "\"Play\" shows the action.", "bn": "\"Play\" কাজটি বোঝায়।" },
+                  "options": [ { "text": "play", "correct": true }, { "text": "boys", "correct": false }, { "text": "football", "correct": false } ]
+                },
+                {
+                  "id": "a1-nouns-a4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Where do people usually go to buy fish and vegetables?", "bn": "মাছ ও সবজি কিনতে মানুষ সাধারণত কোথায় যায়?" },
+                  "explanation": { "en": "People buy food at a market.", "bn": "মানুষ market থেকে খাবার কেনে।" },
+                  "options": [ { "text": "a market", "correct": true }, { "text": "a box", "correct": false }, { "text": "a knife", "correct": false } ]
+                },
+                {
+                  "id": "a1-nouns-a5", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "How many children does Mrs. Karim have?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says she has two children.", "bn": "পাঠ্যাংশ অনুযায়ী তার দুটি সন্তান।" },
+                  "options": [ { "text": "two", "correct": true }, { "text": "three", "correct": false }, { "text": "four", "correct": false } ]
+                },
+                {
+                  "id": "a1-nouns-a6", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "Mrs. Karim puts the ___ in two boxes.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "She puts the vegetables in two boxes.", "bn": "তিনি সবজিগুলো দুটি বাক্সে রাখেন।" },
+                  "acceptedAnswers": ["vegetables"]
+                }
+              ],
+              "reading": { "id": "a1-reading-market-day", "titleEn": "Market Day", "bodyEn": "Mrs. Karim lives in a big city. She has two children. On Fridays, they go to the market. They buy fish, fruit and vegetables. At home, Mrs. Karim puts the vegetables in two boxes." }
+            },
+            {
+              "id": "a1-subject-object-pronouns",
+              "title": { "en": "I and Me: Pronouns", "bn": "I ও Me: Pronoun" },
+              "description": { "en": "Replace names with subject and object pronouns.", "bn": "নামের বদলে subject ও object pronoun ব্যবহার করুন।" },
+              "objective": { "en": "You can use pronouns correctly before and after a verb.", "bn": "আপনি verb-এর আগে ও পরে সঠিক pronoun ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 15,
+              "grammarTopicId": "a1-pronouns",
+              "vocabularyIds": ["a1-neighbor", "a1-help", "a1-call", "a1-message", "a1-invite", "a1-together"],
+              "sections": [
+                { "kind": "explanation", "en": "A pronoun takes the place of a noun. Subject pronouns do the action and usually come before the verb: I, you, he, she, it, we, they.", "bn": "pronoun noun-এর জায়গায় বসে। subject pronoun কাজটি করে এবং সাধারণত verb-এর আগে বসে: I, you, he, she, it, we, they।" },
+                { "kind": "explanation", "en": "Object pronouns receive the action. They come after a verb or a preposition such as \"to\", \"for\" or \"with\": me, you, him, her, it, us, them.", "bn": "object pronoun-এর উপর কাজটি ঘটে। এগুলো verb বা \"to\", \"for\", \"with\"-এর মতো preposition-এর পরে বসে: me, you, him, her, it, us, them।" },
+                { "kind": "example", "en": "She is our neighbor.", "bn": "তিনি আমাদের প্রতিবেশী।" },
+                { "kind": "example", "en": "I call him every evening.", "bn": "আমি প্রতিদিন সন্ধ্যায় তাকে ফোন করি।" },
+                { "kind": "example", "en": "They help us.", "bn": "তারা আমাদের সাহায্য করে।" },
+                { "kind": "example", "en": "Come with me.", "bn": "আমার সাথে আসুন।" },
+                { "kind": "commonMistake", "incorrect": "Him is my friend.", "en": "He is my friend.", "bn": "verb-এর আগে কর্তা হিসেবে \"him\" নয়, \"he\" বসে।" },
+                { "kind": "commonMistake", "incorrect": "Please help I.", "en": "Please help me.", "bn": "verb-এর পরে \"I\" নয়, \"me\" বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "a1-pronouns-p1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "Mina is my sister. ___ is a student. (She / Her)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "The pronoun is the subject, so use \"She\".", "bn": "pronoun-টি কর্তা, তাই \"She\"।" },
+                  "acceptedAnswers": ["She"]
+                },
+                {
+                  "id": "a1-pronouns-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "Rahim is busy. Please don't call ___ now. (he / him)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "After the verb \"call\", use \"him\".", "bn": "verb \"call\"-এর পরে \"him\"।" },
+                  "acceptedAnswers": ["him"]
+                },
+                {
+                  "id": "a1-pronouns-p3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "My friends are here. I want to invite ___ to lunch.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"My friends\" becomes \"them\" after a verb.", "bn": "verb-এর পরে \"my friends\"-এর বদলে \"them\" বসে।" },
+                  "options": [ { "text": "them", "correct": true }, { "text": "they", "correct": false }, { "text": "their", "correct": false } ]
+                },
+                {
+                  "id": "a1-pronouns-p4", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Karim and I are classmates. ___ study together.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Karim and I\" means \"we\".", "bn": "\"Karim and I\" মানে \"we\"।" },
+                  "options": [ { "text": "We", "correct": true }, { "text": "Us", "correct": false }, { "text": "Them", "correct": false } ]
+                },
+                {
+                  "id": "a1-pronouns-p5", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "My mother is at home. I help ___ in the kitchen. (she / her)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "After \"help\", use the object pronoun \"her\".", "bn": "\"help\"-এর পরে object pronoun \"her\"।" },
+                  "acceptedAnswers": ["her"]
+                },
+                {
+                  "id": "a1-pronouns-p6", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "A person who lives next to your house is your ___.", "bn": "আপনার পাশের বাড়িতে যিনি থাকেন, তিনি আপনার কী?" },
+                  "explanation": { "en": "A neighbor lives near you.", "bn": "neighbor আপনার কাছাকাছি থাকেন।" },
+                  "options": [ { "text": "neighbor", "correct": true }, { "text": "message", "correct": false }, { "text": "market", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a1-pronouns-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Use subject \"We\" before the verb and object \"them\" after it.", "bn": "verb-এর আগে \"We\" এবং পরে \"them\" বসে।" },
+                  "options": [ { "text": "We know them.", "correct": true }, { "text": "Us know them.", "correct": false }, { "text": "We know they.", "correct": false } ]
+                },
+                {
+                  "id": "a1-pronouns-a2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "I have a new phone. I like ___ very much. (it / them)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "One phone is \"it\".", "bn": "একটি ফোনের জন্য \"it\"।" },
+                  "acceptedAnswers": ["it"]
+                },
+                {
+                  "id": "a1-pronouns-a3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "This message is for you and me. It is for ___.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"You and me\" is \"us\".", "bn": "\"you and me\" মানে \"us\"।" },
+                  "options": [ { "text": "us", "correct": true }, { "text": "we", "correct": false }, { "text": "our", "correct": false } ]
+                },
+                {
+                  "id": "a1-pronouns-a4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Which word means \"to ask someone to come to an event\"?", "bn": "কাউকে কোনো অনুষ্ঠানে আসতে বলা বোঝায় কোন শব্দটি?" },
+                  "explanation": { "en": "\"Invite\" means to ask someone to come.", "bn": "\"Invite\" মানে কাউকে আসতে বলা।" },
+                  "options": [ { "text": "invite", "correct": true }, { "text": "help", "correct": false }, { "text": "message", "correct": false } ]
+                },
+                {
+                  "id": "a1-pronouns-a5", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "Who is Mrs. Das?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says she is our neighbor.", "bn": "পাঠ্যাংশ অনুযায়ী তিনি প্রতিবেশী।" },
+                  "options": [ { "text": "the writer's neighbor", "correct": true }, { "text": "the writer's sister", "correct": false }, { "text": "the writer's teacher", "correct": false } ]
+                },
+                {
+                  "id": "a1-pronouns-a6", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "Mrs. Das often helps the writer's little brother with his ___.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The passage says she helps him with his homework.", "bn": "পাঠ্যাংশ অনুযায়ী তিনি তাকে বাড়ির কাজে সাহায্য করেন।" },
+                  "acceptedAnswers": ["homework"]
+                }
+              ],
+              "reading": { "id": "a1-reading-neighbor", "titleEn": "A Good Neighbor", "bodyEn": "Mrs. Das is our neighbor. She is very kind. My little brother likes her. She often helps him with his homework. On Saturdays, we invite her to lunch, and we eat together." }
+            }
+          ]
+        },
         {
           "id": "a1-daily-life",
           "title": { "en": "Daily Life", "bn": "দৈনন্দিন জীবন" },
@@ -91,9 +545,322 @@
                   "prompt": { "en": "Which word means \"most of the time\"?", "bn": "কোন শব্দটির অর্থ \"বেশিরভাগ সময়\"?" },
                   "explanation": { "en": "\"Usually\" means most of the time.", "bn": "\"Usually\" মানে সাধারণত বা বেশিরভাগ সময়।" },
                   "options": [ { "text": "usually", "correct": true }, { "text": "never", "correct": false }, { "text": "yesterday", "correct": false } ]
+                },
+                {
+                  "id": "a1-routine-r1", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "What time does Sami usually wake up?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says Sami usually wakes up at six.", "bn": "পাঠ্যাংশ অনুযায়ী সামি সাধারণত ছয়টায় জাগে।" },
+                  "options": [ { "text": "at six", "correct": true }, { "text": "at seven", "correct": false }, { "text": "at eight", "correct": false } ]
+                },
+                {
+                  "id": "a1-routine-r2", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "Sami goes to school by ___.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The passage says he goes to school by bus.", "bn": "পাঠ্যাংশ অনুযায়ী সে বাসে স্কুলে যায়।" },
+                  "acceptedAnswers": ["bus"]
                 }
               ],
               "reading": { "id": "a1-reading-sami", "titleEn": "Sami's Morning", "bodyEn": "Sami usually wakes up at six. He eats breakfast with his family. Then he goes to school by bus." }
+            }
+          ]
+        },
+        {
+          "id": "a1-homes-and-places",
+          "title": { "en": "Homes and Places", "bn": "বাড়ি ও বিভিন্ন স্থান" },
+          "lessons": [
+            {
+              "id": "a1-there-is-there-are",
+              "title": { "en": "Describing a Home", "bn": "বাড়ির বর্ণনা" },
+              "description": { "en": "Describe rooms with adjectives and there is / there are.", "bn": "adjective এবং there is / there are দিয়ে ঘরের বর্ণনা দিন।" },
+              "objective": { "en": "You can say what is in a place and what it is like.", "bn": "আপনি কোনো জায়গায় কী আছে এবং সেটি কেমন তা বলতে পারবেন।" },
+              "estimatedMinutes": 15,
+              "grammarTopicId": "a1-there-is-are",
+              "vocabularyIds": ["a1-room", "a1-kitchen", "a1-big", "a1-small", "a1-clean", "a1-quiet"],
+              "sections": [
+                { "kind": "explanation", "en": "An adjective describes a noun. It can come before the noun (a small room) or after \"be\" (The room is small). English adjectives do not take a plural -s: two small rooms.", "bn": "adjective কোনো noun-এর বর্ণনা দেয়। এটি noun-এর আগে (a small room) অথবা \"be\" verb-এর পরে (The room is small) বসতে পারে। ইংরেজি adjective-এ বহুবচনের -s যোগ হয় না: two small rooms।" },
+                { "kind": "explanation", "en": "Use \"there is\" (there's) with one thing and \"there are\" with two or more things. For negatives, say \"there isn't\" or \"there aren't\". For questions, say \"Is there ...?\" or \"Are there ...?\" We often use \"a\" or \"an\" after \"there is\", and \"any\" in plural questions and negatives.", "bn": "একটি জিনিসের সাথে \"there is\" (there's) এবং দুই বা তার বেশি জিনিসের সাথে \"there are\" ব্যবহার করুন। না-বোধকে বলুন \"there isn't\" বা \"there aren't\"। প্রশ্নে বলুন \"Is there ...?\" বা \"Are there ...?\"। \"there is\"-এর পরে প্রায়ই \"a\" বা \"an\" বসে, আর বহুবচনের প্রশ্ন ও না-বোধক বাক্যে \"any\" বসে।" },
+                { "kind": "example", "en": "There is a big window in my room.", "bn": "আমার ঘরে একটি বড় জানালা আছে।" },
+                { "kind": "example", "en": "There are two small rooms.", "bn": "দুটি ছোট ঘর আছে।" },
+                { "kind": "example", "en": "Is there a kitchen? Yes, there is.", "bn": "কোনো রান্নাঘর আছে কি? হ্যাঁ, আছে।" },
+                { "kind": "example", "en": "There aren't any chairs here.", "bn": "এখানে কোনো চেয়ার নেই।" },
+                { "kind": "commonMistake", "incorrect": "There are two bigs rooms.", "en": "There are two big rooms.", "bn": "adjective-এ বহুবচনের -s যোগ হয় না।" },
+                { "kind": "commonMistake", "incorrect": "There have a park near my house.", "en": "There is a park near my house.", "bn": "বাংলার \"আছে\" বোঝাতে এখানে \"have\" নয়, \"there is\" বা \"there are\" বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "a1-there-p1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "There ___ four chairs in the room. (is / are)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Use \"are\" with four chairs.", "bn": "চারটি চেয়ারের সাথে \"are\"।" },
+                  "acceptedAnswers": ["are"]
+                },
+                {
+                  "id": "a1-there-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "There ___ a table near the window. (is / are)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Use \"is\" with one table.", "bn": "একটি টেবিলের সাথে \"is\"।" },
+                  "acceptedAnswers": ["is"]
+                },
+                {
+                  "id": "a1-there-p3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "The adjective comes before the noun.", "bn": "adjective noun-এর আগে বসে।" },
+                  "options": [ { "text": "She has a clean room.", "correct": true }, { "text": "She has a room clean.", "correct": false }, { "text": "She has a cleans room.", "correct": false } ]
+                },
+                {
+                  "id": "a1-there-p4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "What is the opposite of \"noisy\"?", "bn": "\"noisy\"-এর বিপরীত শব্দ কোনটি?" },
+                  "explanation": { "en": "\"Quiet\" means with little noise.", "bn": "\"Quiet\" মানে যেখানে শব্দ খুব কম।" },
+                  "options": [ { "text": "quiet", "correct": true }, { "text": "big", "correct": false }, { "text": "clean", "correct": false } ]
+                },
+                {
+                  "id": "a1-there-p5", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "___ there any shops near your house? (Is / Are)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "\"Shops\" is plural, so use \"Are\".", "bn": "\"shops\" বহুবচন, তাই \"Are\"।" },
+                  "acceptedAnswers": ["Are"]
+                },
+                {
+                  "id": "a1-there-p6", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "In which room do people usually cook?", "bn": "সাধারণত কোন ঘরে রান্না করা হয়?" },
+                  "explanation": { "en": "People cook in a kitchen.", "bn": "kitchen-এ রান্না করা হয়।" },
+                  "options": [ { "text": "the kitchen", "correct": true }, { "text": "the bedroom", "correct": false }, { "text": "the bathroom", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a1-there-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "\"Is there a bank near here?\" Choose the correct short answer.", "bn": "সঠিক ছোট উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "Answer \"Is there ...?\" with \"there\".", "bn": "\"Is there ...?\" প্রশ্নের উত্তরে \"there\" থাকে।" },
+                  "options": [ { "text": "No, there isn't.", "correct": true }, { "text": "No, it aren't.", "correct": false }, { "text": "No, there aren't.", "correct": false } ]
+                },
+                {
+                  "id": "a1-there-a2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "There ___ any books on the table. It is empty. (isn't / aren't)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "\"Books\" is plural, so use \"aren't\".", "bn": "\"books\" বহুবচন, তাই \"aren't\"।" },
+                  "acceptedAnswers": ["aren't"]
+                },
+                {
+                  "id": "a1-there-a3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Which sentence is correct?", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Adjectives have no plural form.", "bn": "adjective-এর বহুবচন হয় না।" },
+                  "options": [ { "text": "They are small boxes.", "correct": true }, { "text": "They are smalls boxes.", "correct": false }, { "text": "They are boxes small.", "correct": false } ]
+                },
+                {
+                  "id": "a1-there-a4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "What is the opposite of \"dirty\"?", "bn": "\"dirty\"-এর বিপরীত শব্দ কোনটি?" },
+                  "explanation": { "en": "\"Clean\" means not dirty.", "bn": "\"Clean\" মানে যা ময়লা নয়।" },
+                  "options": [ { "text": "clean", "correct": true }, { "text": "quiet", "correct": false }, { "text": "small", "correct": false } ]
+                },
+                {
+                  "id": "a1-there-a5", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "How many bedrooms are there in Tuli's flat?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says there are three bedrooms.", "bn": "পাঠ্যাংশ অনুযায়ী তিনটি শোবার ঘর আছে।" },
+                  "options": [ { "text": "three", "correct": true }, { "text": "two", "correct": false }, { "text": "four", "correct": false } ]
+                },
+                {
+                  "id": "a1-there-a6", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "Tuli's kitchen is small but very ___.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The passage says the kitchen is small but very clean.", "bn": "পাঠ্যাংশ অনুযায়ী রান্নাঘরটি ছোট হলেও খুব পরিষ্কার।" },
+                  "acceptedAnswers": ["clean"]
+                }
+              ],
+              "reading": { "id": "a1-reading-tuli-flat", "titleEn": "Tuli's Flat", "bodyEn": "Tuli lives in a flat. There are three bedrooms and a kitchen. The kitchen is small but very clean. In Tuli's room, there is a big window. There isn't a television in her room, so it is quiet." }
+            },
+            {
+              "id": "a1-place-and-time",
+              "title": { "en": "Where and When?", "bn": "কোথায় ও কখন?" },
+              "description": { "en": "Use prepositions of place and time, and the articles a, an and the.", "bn": "স্থান ও সময়ের preposition এবং a, an, the article ব্যবহার করুন।" },
+              "objective": { "en": "You can say where something is, when something happens and use basic articles.", "bn": "আপনি কোনো কিছু কোথায় ও কখন তা বলতে এবং সাধারণ article ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 18,
+              "grammarTopicId": "a1-prepositions-articles",
+              "vocabularyIds": ["a1-under", "a1-behind", "a1-between", "a1-next-to", "a1-station", "a1-evening"],
+              "sections": [
+                { "kind": "explanation", "en": "For place, use \"in\" for inside something, \"on\" for touching a surface and \"at\" for a point or location: in the box, on the table, at the station. Other useful words are under, behind, between and next to.", "bn": "স্থান বোঝাতে কোনো কিছুর ভেতরে হলে \"in\", কোনো তলের উপর লেগে থাকলে \"on\" এবং নির্দিষ্ট জায়গা বা অবস্থান বোঝাতে \"at\" ব্যবহার করুন: in the box, on the table, at the station। আরও কিছু দরকারি শব্দ হলো under, behind, between ও next to।" },
+                { "kind": "explanation", "en": "For time, use \"at\" with clock times (at 7 o'clock), \"on\" with days and dates (on Monday), and \"in\" with months, years and parts of the day (in May, in the evening). We say \"at night\".", "bn": "সময় বোঝাতে ঘড়ির সময়ের সাথে \"at\" (at 7 o'clock), দিন ও তারিখের সাথে \"on\" (on Monday), এবং মাস, বছর ও দিনের বিভিন্ন ভাগের সাথে \"in\" (in May, in the evening) বসে। তবে বলা হয় \"at night\"।" },
+                { "kind": "explanation", "en": "Use \"a\" or \"an\" when you mention one thing for the first time. Use \"the\" when the listener knows which one you mean: I see a dog. The dog is black. Use \"the\" with things that are the only one around us, such as the sun.", "bn": "কোনো একটি জিনিসের কথা প্রথমবার বলতে \"a\" বা \"an\" বসে। শ্রোতা যখন জানেন কোনটির কথা বলা হচ্ছে, তখন \"the\" বসে: I see a dog. The dog is black.। যা একটিই আছে বলে আমরা ধরি, যেমন the sun, তার আগেও \"the\" বসে।" },
+                { "kind": "example", "en": "Your keys are on the table.", "bn": "আপনার চাবিগুলো টেবিলের উপর আছে।" },
+                { "kind": "example", "en": "The shop is between the bank and the school.", "bn": "দোকানটি ব্যাংক ও স্কুলের মাঝখানে।" },
+                { "kind": "example", "en": "The class starts at nine o'clock on Sunday.", "bn": "রবিবার ক্লাস নয়টায় শুরু হয়।" },
+                { "kind": "example", "en": "I have a bag. The bag is new.", "bn": "আমার একটি ব্যাগ আছে। ব্যাগটি নতুন।" },
+                { "kind": "commonMistake", "incorrect": "I study on the evening.", "en": "I study in the evening.", "bn": "\"the evening\"-এর আগে সাধারণত \"in\" বসে।" },
+                { "kind": "commonMistake", "incorrect": "Sun is very hot today.", "en": "The sun is very hot today.", "bn": "\"sun\"-এর আগে \"the\" বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "a1-prep-p1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "The meeting is ___ Monday. (at / on / in)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Use \"on\" with days.", "bn": "দিনের নামের সাথে \"on\"।" },
+                  "acceptedAnswers": ["on"]
+                },
+                {
+                  "id": "a1-prep-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "The shop opens ___ ten o'clock. (at / on / in)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Use \"at\" with clock times.", "bn": "ঘড়ির সময়ের সাথে \"at\"।" },
+                  "acceptedAnswers": ["at"]
+                },
+                {
+                  "id": "a1-prep-p3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "My birthday is ___ June.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "Use \"in\" with months.", "bn": "মাসের নামের সাথে \"in\"।" },
+                  "options": [ { "text": "in", "correct": true }, { "text": "on", "correct": false }, { "text": "at", "correct": false } ]
+                },
+                {
+                  "id": "a1-prep-p4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "A bank is on the left of a shop, and a school is on the right of it. Where is the shop?", "bn": "দোকানের বাঁ পাশে ব্যাংক, ডান পাশে স্কুল। দোকানটি কোথায়?" },
+                  "explanation": { "en": "It has one on each side, so it is between them.", "bn": "দুই পাশে দুটি থাকায় এটি মাঝখানে।" },
+                  "options": [ { "text": "between the bank and the school", "correct": true }, { "text": "behind the bank and the school", "correct": false }, { "text": "under the bank and the school", "correct": false } ]
+                },
+                {
+                  "id": "a1-prep-p5", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "Rina mentions the fruit for the first time: \"I have ___ orange in my bag.\" (a / an)", "bn": "বন্ধনী থেকে সঠিক article-টি লিখুন।" },
+                  "explanation": { "en": "It is mentioned for the first time and starts with a vowel sound: an orange.", "bn": "প্রথমবার বলা হচ্ছে এবং vowel ধ্বনিতে শুরু: an orange।" },
+                  "acceptedAnswers": ["an"]
+                },
+                {
+                  "id": "a1-prep-p6", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "I have a cat and a dog. ___ cat is white.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "The cat was already mentioned, so use \"The\".", "bn": "বিড়ালটির কথা আগেই বলা হয়েছে, তাই \"The\"।" },
+                  "options": [ { "text": "The", "correct": true }, { "text": "A", "correct": false }, { "text": "An", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a1-prep-a1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "I drink tea ___ the morning. (at / on / in)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "We say \"in the morning\".", "bn": "বলা হয় \"in the morning\"।" },
+                  "acceptedAnswers": ["in"]
+                },
+                {
+                  "id": "a1-prep-a2", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "The milk is inside the glass. Where is the milk?", "bn": "দুধ গ্লাসের ভেতরে আছে। দুধ কোথায়?" },
+                  "explanation": { "en": "Use \"in\" for inside something.", "bn": "ভেতরে বোঝাতে \"in\"।" },
+                  "options": [ { "text": "in the glass", "correct": true }, { "text": "on the glass", "correct": false }, { "text": "under the glass", "correct": false } ]
+                },
+                {
+                  "id": "a1-prep-a3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Use \"a\" the first time and \"the\" the second time.", "bn": "প্রথমবার \"a\", দ্বিতীয়বার \"the\"।" },
+                  "options": [ { "text": "I saw a bird. The bird was small.", "correct": true }, { "text": "I saw bird. A bird was small.", "correct": false }, { "text": "I saw an bird. The bird was small.", "correct": false } ]
+                },
+                {
+                  "id": "a1-prep-a4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Which word has almost the same meaning as \"beside\"?", "bn": "\"beside\"-এর প্রায় একই অর্থ কোনটির?" },
+                  "explanation": { "en": "\"Next to\" means beside.", "bn": "\"Next to\" মানে পাশে।" },
+                  "options": [ { "text": "next to", "correct": true }, { "text": "under", "correct": false }, { "text": "behind", "correct": false } ]
+                },
+                {
+                  "id": "a1-prep-a5", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "Where is Mr. Alam's tea shop?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says it is next to the station.", "bn": "পাঠ্যাংশ অনুযায়ী এটি স্টেশনের পাশে।" },
+                  "options": [ { "text": "next to the station", "correct": true }, { "text": "behind the market", "correct": false }, { "text": "inside the school", "correct": false } ]
+                },
+                {
+                  "id": "a1-prep-a6", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "The shop is very busy in the ___.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The passage says the shop is very busy in the evening.", "bn": "পাঠ্যাংশ অনুযায়ী সন্ধ্যায় দোকানটি খুব ব্যস্ত থাকে।" },
+                  "acceptedAnswers": ["evening"]
+                }
+              ],
+              "reading": { "id": "a1-reading-tea-shop", "titleEn": "The Tea Shop", "bodyEn": "Mr. Alam has a small tea shop next to the station. The shop opens at six o'clock in the morning. It is very busy in the evening. There is a long bench in front of the shop. On Fridays, the shop is closed." }
+            }
+          ]
+        },
+        {
+          "id": "a1-out-and-about",
+          "title": { "en": "Out and About", "bn": "বাইরে চলাফেরা" },
+          "lessons": [
+            {
+              "id": "a1-shopping-and-directions",
+              "title": { "en": "Shopping and Finding the Way", "bn": "কেনাকাটা ও পথ খোঁজা" },
+              "description": { "en": "Say what is happening now, and use can and can't while shopping or asking the way.", "bn": "এখন কী ঘটছে তা বলুন, এবং কেনাকাটা বা পথ জিজ্ঞেস করার সময় can ও can't ব্যবহার করুন।" },
+              "objective": { "en": "You can describe current actions, ask for help and follow simple directions.", "bn": "আপনি চলমান কাজ বর্ণনা করতে, সাহায্য চাইতে এবং সহজ পথনির্দেশ বুঝতে পারবেন।" },
+              "estimatedMinutes": 18,
+              "grammarTopicId": "a1-continuous-can",
+              "vocabularyIds": ["a1-buy", "a1-price", "a1-expensive", "a1-cheap", "a1-turn", "a1-straight"],
+              "sections": [
+                { "kind": "explanation", "en": "Use the present continuous for an action happening now: am / is / are + verb-ing. For most verbs, add -ing (buy → buying). Drop a silent final e (make → making). Some short verbs double the last letter (sit → sitting). Make a negative with \"not\". For a question, put am, is or are first: Are you waiting?", "bn": "এই মুহূর্তে চলছে এমন কাজ বোঝাতে present continuous ব্যবহার করুন: am / is / are + verb-ing। বেশিরভাগ verb-এ শুধু -ing যোগ হয় (buy → buying)। শেষের অনুচ্চারিত e বাদ যায় (make → making)। কিছু ছোট verb-এর শেষ অক্ষর দুইবার হয় (sit → sitting)। \"not\" দিয়ে না-বোধক করুন। প্রশ্নে am, is বা are আগে বসান: Are you waiting?" },
+                { "kind": "explanation", "en": "Use \"can\" + base verb to say that someone is able to do something, or to ask for something: I can swim. Can I see that bag? The negative is \"can't\" or \"cannot\". \"Can\" has the same form for every subject, and we do not use \"to\" after it. For directions, use the base verb: Go straight. Turn right.", "bn": "কেউ কিছু করতে পারে তা বোঝাতে বা কিছু চাইতে \"can\" + verb-এর মূল রূপ ব্যবহার করুন: I can swim. Can I see that bag? না-বোধক রূপ \"can't\" বা \"cannot\"। সব subject-এর সাথে \"can\" একই থাকে এবং এর পরে \"to\" বসে না। পথনির্দেশ দিতে verb-এর মূল রূপ ব্যবহার করুন: Go straight. Turn right.।" },
+                { "kind": "example", "en": "I am looking for a blue shirt.", "bn": "আমি একটি নীল শার্ট খুঁজছি।" },
+                { "kind": "example", "en": "She is buying vegetables now.", "bn": "সে এখন সবজি কিনছে।" },
+                { "kind": "example", "en": "Can you tell me the price, please?", "bn": "অনুগ্রহ করে দামটা বলবেন?" },
+                { "kind": "example", "en": "You can't turn right here. Go straight.", "bn": "এখানে ডানে মোড় নেওয়া যাবে না। সোজা যান।" },
+                { "kind": "commonMistake", "incorrect": "He buying a bag now.", "en": "He is buying a bag now.", "bn": "present continuous-এ -ing যুক্ত verb-এর আগে am, is বা are লাগে।" },
+                { "kind": "commonMistake", "incorrect": "She can to speak English.", "en": "She can speak English.", "bn": "\"can\"-এর পরে \"to\" বসে না; verb-এর মূল রূপ বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "a1-shop-p1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "Look! The man ___ fish now. (sell)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "Use \"is selling\" for an action happening now.", "bn": "এখন চলছে এমন কাজে \"is selling\"।" },
+                  "acceptedAnswers": ["is selling"]
+                },
+                {
+                  "id": "a1-shop-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "We are ___ on a bench now. (sit)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "\"Sit\" doubles the t: sitting.", "bn": "\"sit\"-এ t দুইবার হয়: sitting।" },
+                  "acceptedAnswers": ["sitting"]
+                },
+                {
+                  "id": "a1-shop-p3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct question.", "bn": "সঠিক প্রশ্নটি বেছে নিন।" },
+                  "explanation": { "en": "After \"Can you\", use the base verb.", "bn": "\"Can you\"-এর পরে verb-এর মূল রূপ।" },
+                  "options": [ { "text": "Can you help me?", "correct": true }, { "text": "Can you to help me?", "correct": false }, { "text": "Can you helping me?", "correct": false } ]
+                },
+                {
+                  "id": "a1-shop-p4", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "Sorry, I ___ read this. The letters are too small. (can / can't)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Small letters make it impossible, so use \"can't\".", "bn": "অক্ষর খুব ছোট হওয়ায় পড়া যাচ্ছে না, তাই \"can't\"।" },
+                  "acceptedAnswers": ["can't", "cannot"]
+                },
+                {
+                  "id": "a1-shop-p5", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "This watch costs a lot of money. It is ___.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Expensive\" means costing a lot of money.", "bn": "\"Expensive\" মানে অনেক দামের।" },
+                  "options": [ { "text": "expensive", "correct": true }, { "text": "cheap", "correct": false }, { "text": "straight", "correct": false } ]
+                },
+                {
+                  "id": "a1-shop-p6", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "You want to know how much money a bag costs. What do you ask?", "bn": "ব্যাগটি কিনতে কত টাকা লাগবে তা জানতে কী জিজ্ঞেস করবেন?" },
+                  "explanation": { "en": "Ask about the price.", "bn": "দাম সম্পর্কে জিজ্ঞেস করতে হয়।" },
+                  "options": [ { "text": "What is the price of this bag?", "correct": true }, { "text": "Where is this bag?", "correct": false }, { "text": "Can you carry this bag?", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a1-shop-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence about now.", "bn": "এখনকার কাজ সম্পর্কে সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Use \"are + -ing\" with \"they\".", "bn": "\"they\"-এর সাথে \"are + -ing\"।" },
+                  "options": [ { "text": "They are waiting for the bus.", "correct": true }, { "text": "They waiting for the bus.", "correct": false }, { "text": "They is waiting for the bus.", "correct": false } ]
+                },
+                {
+                  "id": "a1-shop-a2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "My sister can ___ very well. (cook)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "After \"can\", use the base verb.", "bn": "\"can\"-এর পরে verb-এর মূল রূপ।" },
+                  "acceptedAnswers": ["cook"]
+                },
+                {
+                  "id": "a1-shop-a3", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "She ___ a cake now. (make)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "Use \"is making\"; the e in \"make\" is dropped.", "bn": "\"is making\" হবে; \"make\"-এর e বাদ যায়।" },
+                  "acceptedAnswers": ["is making"]
+                },
+                {
+                  "id": "a1-shop-a4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "\"Do not turn left or right.\" Which direction means the same?", "bn": "বাঁয়ে বা ডানে মোড় না নেওয়ার নির্দেশের সমান কোনটি?" },
+                  "explanation": { "en": "\"Go straight\" means continue without turning.", "bn": "\"Go straight\" মানে মোড় না নিয়ে এগিয়ে যাওয়া।" },
+                  "options": [ { "text": "Go straight.", "correct": true }, { "text": "Go back.", "correct": false }, { "text": "Stop here.", "correct": false } ]
+                },
+                {
+                  "id": "a1-shop-a5", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "What is Nadia looking for?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says she is looking for a bag.", "bn": "পাঠ্যাংশ অনুযায়ী সে একটি ব্যাগ খুঁজছে।" },
+                  "options": [ { "text": "a bag", "correct": true }, { "text": "a shirt", "correct": false }, { "text": "a phone", "correct": false } ]
+                },
+                {
+                  "id": "a1-shop-a6", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "The red bag is too ___ for Nadia.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The passage says the red bag is too expensive.", "bn": "পাঠ্যাংশ অনুযায়ী লাল ব্যাগটি অনেক বেশি দামি।" },
+                  "acceptedAnswers": ["expensive"]
+                }
+              ],
+              "reading": { "id": "a1-reading-nadia-shopping", "titleEn": "Nadia Goes Shopping", "bodyEn": "Nadia is at the market today. She is looking for a bag. The red bag is nice, but it is too expensive. The black bag is cheap, so she is buying it. Now she is asking for directions. A man says, \"Go straight and turn left. You can see the bus station there.\"" }
             }
           ]
         }

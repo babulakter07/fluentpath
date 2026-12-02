@@ -1,13 +1,38 @@
 {
   "formatVersion": 1,
   "packId": "starter-a0",
-  "contentVersion": 1,
+  "contentVersion": 3,
   "levelCode": "A0",
   "grammarTopics": [
     {
       "id": "a0-i-am",
       "title": { "en": "I am / I'm", "bn": "I am / I'm" },
       "summary": { "en": "Use \"I am\" to say who you are.", "bn": "নিজের পরিচয় দিতে \"I am\" ব্যবহার করুন।" }
+    },
+    {
+      "id": "a0-spelling-questions",
+      "title": { "en": "Asking about spelling and names", "bn": "বানান ও নাম জিজ্ঞেস করা" },
+      "summary": { "en": "Use \"What is your name?\" and \"How do you spell it?\"", "bn": "\"What is your name?\" এবং \"How do you spell it?\" ব্যবহার করুন।" }
+    },
+    {
+      "id": "a0-numbers-time",
+      "title": { "en": "It is ... / on + day", "bn": "It is ... / on + দিনের নাম" },
+      "summary": { "en": "Use \"It is\" for the time and the day. Use \"on\" before a day.", "bn": "সময় ও দিন বলতে \"It is\" ব্যবহার করুন। দিনের নামের আগে \"on\" বসান।" }
+    },
+    {
+      "id": "a0-possessives",
+      "title": { "en": "my, your, his, her", "bn": "my, your, his, her (সম্বন্ধবাচক শব্দ)" },
+      "summary": { "en": "These words show who something or someone belongs to.", "bn": "কোনো কিছু বা কেউ কার, তা এই শব্দগুলো দিয়ে বোঝানো হয়।" }
+    },
+    {
+      "id": "a0-this-that",
+      "title": { "en": "this / that with a / an", "bn": "this / that এবং a / an" },
+      "summary": { "en": "Use \"this\" for near things and \"that\" for far things.", "bn": "কাছের জিনিসের জন্য \"this\" এবং দূরের জিনিসের জন্য \"that\" ব্যবহার করুন।" }
+    },
+    {
+      "id": "a0-be-questions",
+      "title": { "en": "be: questions and negatives", "bn": "be verb: প্রশ্ন ও না-বোধক বাক্য" },
+      "summary": { "en": "Put am, is or are first to ask a question. Add \"not\" to say no.", "bn": "প্রশ্ন করতে am, is বা are শুরুতে বসান। না-বোধক করতে \"not\" যোগ করুন।" }
     }
   ],
   "vocabulary": [
@@ -34,6 +59,225 @@
       "definitionEn": "A person who is studying.", "meaningBn": "শিক্ষার্থী",
       "category": "people",
       "examples": [ { "en": "I am a student.", "bn": "আমি একজন শিক্ষার্থী।" } ]
+    },
+    {
+      "id": "a0-letter", "word": "letter", "partOfSpeech": "noun", "ipa": "ˈletər",
+      "definitionEn": "One of the signs of the alphabet, such as A, B or C.",
+      "meaningBn": "অক্ষর, বর্ণ",
+      "category": "alphabet",
+      "examples": [ { "en": "A is the first letter.", "bn": "A হলো প্রথম অক্ষর।" } ]
+    },
+    {
+      "id": "a0-spell", "word": "spell", "partOfSpeech": "verb", "ipa": "spel",
+      "definitionEn": "To say or write the letters of a word in the correct order.",
+      "meaningBn": "বানান করা",
+      "category": "alphabet",
+      "examples": [ { "en": "Can you spell your name?", "bn": "আপনি কি আপনার নামের বানান বলতে পারেন?" } ]
+    },
+    {
+      "id": "a0-morning", "word": "morning", "partOfSpeech": "noun", "ipa": "ˈmɔːrnɪŋ",
+      "definitionEn": "The early part of the day, before noon.",
+      "meaningBn": "সকাল",
+      "category": "greetings",
+      "examples": [ { "en": "Good morning, sir.", "bn": "সুপ্রভাত, স্যার।" } ]
+    },
+    {
+      "id": "a0-fine", "word": "fine", "partOfSpeech": "adjective", "ipa": "faɪn",
+      "definitionEn": "Well or all right.",
+      "meaningBn": "ভালো, ঠিকঠাক",
+      "category": "greetings",
+      "synonyms": ["well"],
+      "examples": [ { "en": "I'm fine, thank you.", "bn": "আমি ভালো আছি, ধন্যবাদ।" } ]
+    },
+    {
+      "id": "a0-please", "word": "please", "partOfSpeech": "adverb", "ipa": "pliːz",
+      "definitionEn": "A word you use to ask for something politely.",
+      "meaningBn": "অনুগ্রহ করে, দয়া করে",
+      "category": "polite words",
+      "examples": [ { "en": "Please spell it.", "bn": "অনুগ্রহ করে এটির বানান বলুন।" } ]
+    },
+    {
+      "id": "a0-thank-you", "word": "thank you", "partOfSpeech": "exclamation", "ipa": "ˈθæŋk juː",
+      "definitionEn": "Words you say to show that you are grateful.",
+      "meaningBn": "ধন্যবাদ",
+      "category": "polite words",
+      "synonyms": ["thanks"],
+      "examples": [ { "en": "Thank you for your help.", "bn": "আপনার সাহায্যের জন্য ধন্যবাদ।" } ]
+    },
+    {
+      "id": "a0-number", "word": "number", "partOfSpeech": "noun", "ipa": "ˈnʌmbər",
+      "definitionEn": "A word or sign such as one, two, 3 or 4.",
+      "meaningBn": "সংখ্যা, নম্বর",
+      "category": "numbers",
+      "examples": [ { "en": "Seven is my favorite number.", "bn": "সাত আমার প্রিয় সংখ্যা।" } ]
+    },
+    {
+      "id": "a0-time", "word": "time", "partOfSpeech": "noun", "ipa": "taɪm",
+      "definitionEn": "The hour of the day shown on a clock.",
+      "meaningBn": "সময়",
+      "category": "time",
+      "examples": [ { "en": "What time is it?", "bn": "এখন কয়টা বাজে?" } ]
+    },
+    {
+      "id": "a0-oclock", "word": "o'clock", "partOfSpeech": "adverb", "ipa": "əˈklɑːk",
+      "definitionEn": "A word used after a number to say an exact hour.",
+      "meaningBn": "টা (ঘড়ির পূর্ণ ঘণ্টা বোঝাতে)",
+      "category": "time",
+      "examples": [ { "en": "It is five o'clock.", "bn": "এখন পাঁচটা বাজে।" } ]
+    },
+    {
+      "id": "a0-today", "word": "today", "partOfSpeech": "adverb", "ipa": "təˈdeɪ",
+      "definitionEn": "On this day.",
+      "meaningBn": "আজ",
+      "category": "days",
+      "examples": [ { "en": "Today is Sunday.", "bn": "আজ রবিবার।" } ]
+    },
+    {
+      "id": "a0-tomorrow", "word": "tomorrow", "partOfSpeech": "adverb", "ipa": "təˈmɑːroʊ",
+      "definitionEn": "On the day after today.",
+      "meaningBn": "আগামীকাল",
+      "category": "days",
+      "examples": [ { "en": "I have a class tomorrow.", "bn": "আগামীকাল আমার একটি ক্লাস আছে।" } ]
+    },
+    {
+      "id": "a0-week", "word": "week", "partOfSpeech": "noun", "ipa": "wiːk",
+      "definitionEn": "A period of seven days.",
+      "meaningBn": "সপ্তাহ",
+      "category": "days",
+      "examples": [ { "en": "There are seven days in a week.", "bn": "এক সপ্তাহে সাত দিন।" } ]
+    },
+    {
+      "id": "a0-family", "word": "family", "partOfSpeech": "noun", "ipa": "ˈfæməli",
+      "definitionEn": "A group of people who are related, such as parents and children.",
+      "meaningBn": "পরিবার",
+      "category": "family",
+      "examples": [ { "en": "My family is small.", "bn": "আমার পরিবার ছোট।" } ]
+    },
+    {
+      "id": "a0-mother", "word": "mother", "partOfSpeech": "noun", "ipa": "ˈmʌðər",
+      "definitionEn": "A female parent.",
+      "meaningBn": "মা",
+      "category": "family",
+      "synonyms": ["mom"],
+      "examples": [ { "en": "My mother is a teacher.", "bn": "আমার মা একজন শিক্ষিকা।" } ]
+    },
+    {
+      "id": "a0-father", "word": "father", "partOfSpeech": "noun", "ipa": "ˈfɑːðər",
+      "definitionEn": "A male parent.",
+      "meaningBn": "বাবা",
+      "category": "family",
+      "synonyms": ["dad"],
+      "examples": [ { "en": "His father is a doctor.", "bn": "তার বাবা একজন ডাক্তার।" } ]
+    },
+    {
+      "id": "a0-brother", "word": "brother", "partOfSpeech": "noun", "ipa": "ˈbrʌðər",
+      "definitionEn": "A boy or man who has the same parents as you.",
+      "meaningBn": "ভাই",
+      "category": "family",
+      "examples": [ { "en": "I have one brother.", "bn": "আমার একজন ভাই আছে।" } ]
+    },
+    {
+      "id": "a0-sister", "word": "sister", "partOfSpeech": "noun", "ipa": "ˈsɪstər",
+      "definitionEn": "A girl or woman who has the same parents as you.",
+      "meaningBn": "বোন",
+      "category": "family",
+      "examples": [ { "en": "Her sister is a student.", "bn": "তার বোন একজন শিক্ষার্থী।" } ]
+    },
+    {
+      "id": "a0-friend", "word": "friend", "partOfSpeech": "noun", "ipa": "frend",
+      "definitionEn": "A person you like and know well.",
+      "meaningBn": "বন্ধু",
+      "category": "people",
+      "antonyms": ["enemy"],
+      "examples": [ { "en": "Karim is my friend.", "bn": "করিম আমার বন্ধু।" } ]
+    },
+    {
+      "id": "a0-book", "word": "book", "partOfSpeech": "noun", "ipa": "bʊk",
+      "definitionEn": "A set of pages with words or pictures that you read.",
+      "meaningBn": "বই",
+      "category": "classroom",
+      "examples": [ { "en": "This is my book.", "bn": "এটি আমার বই।" } ]
+    },
+    {
+      "id": "a0-pen", "word": "pen", "partOfSpeech": "noun", "ipa": "pen",
+      "definitionEn": "A thing that you use to write with ink.",
+      "meaningBn": "কলম",
+      "category": "classroom",
+      "examples": [ { "en": "That is a blue pen.", "bn": "ওটি একটি নীল কলম।" } ]
+    },
+    {
+      "id": "a0-bag", "word": "bag", "partOfSpeech": "noun", "ipa": "bæɡ",
+      "definitionEn": "A thing that you use to carry other things.",
+      "meaningBn": "ব্যাগ, থলে",
+      "category": "classroom",
+      "examples": [ { "en": "My book is in my bag.", "bn": "আমার বই আমার ব্যাগে আছে।" } ]
+    },
+    {
+      "id": "a0-chair", "word": "chair", "partOfSpeech": "noun", "ipa": "tʃer",
+      "definitionEn": "A seat for one person, usually with a back.",
+      "meaningBn": "চেয়ার",
+      "category": "home",
+      "examples": [ { "en": "This is a new chair.", "bn": "এটি একটি নতুন চেয়ার।" } ]
+    },
+    {
+      "id": "a0-table", "word": "table", "partOfSpeech": "noun", "ipa": "ˈteɪbəl",
+      "definitionEn": "A piece of furniture with a flat top and legs.",
+      "meaningBn": "টেবিল",
+      "category": "home",
+      "examples": [ { "en": "The pen is on the table.", "bn": "কলমটি টেবিলের উপর আছে।" } ]
+    },
+    {
+      "id": "a0-umbrella", "word": "umbrella", "partOfSpeech": "noun", "ipa": "ʌmˈbrelə",
+      "definitionEn": "A thing that you hold over your head to keep off rain or sun.",
+      "meaningBn": "ছাতা",
+      "category": "home",
+      "examples": [ { "en": "I have an umbrella.", "bn": "আমার একটি ছাতা আছে।" } ]
+    },
+    {
+      "id": "a0-teacher", "word": "teacher", "partOfSpeech": "noun", "ipa": "ˈtiːtʃər",
+      "definitionEn": "A person whose job is to teach.",
+      "meaningBn": "শিক্ষক, শিক্ষিকা",
+      "category": "jobs",
+      "examples": [ { "en": "Is she a teacher?", "bn": "তিনি কি শিক্ষিকা?" } ]
+    },
+    {
+      "id": "a0-doctor", "word": "doctor", "partOfSpeech": "noun", "ipa": "ˈdɑːktər",
+      "definitionEn": "A person whose job is to treat sick people.",
+      "meaningBn": "ডাক্তার, চিকিৎসক",
+      "category": "jobs",
+      "examples": [ { "en": "He is not a doctor.", "bn": "তিনি ডাক্তার নন।" } ]
+    },
+    {
+      "id": "a0-happy", "word": "happy", "partOfSpeech": "adjective", "ipa": "ˈhæpi",
+      "definitionEn": "Feeling good and pleased.",
+      "meaningBn": "খুশি, সুখী",
+      "category": "feelings",
+      "synonyms": ["glad"],
+      "antonyms": ["sad", "unhappy"],
+      "examples": [ { "en": "Are you happy?", "bn": "আপনি কি খুশি?" } ]
+    },
+    {
+      "id": "a0-hungry", "word": "hungry", "partOfSpeech": "adjective", "ipa": "ˈhʌŋɡri",
+      "definitionEn": "Wanting to eat food.",
+      "meaningBn": "ক্ষুধার্ত",
+      "category": "feelings",
+      "examples": [ { "en": "I am not hungry.", "bn": "আমার ক্ষুধা নেই।" } ]
+    },
+    {
+      "id": "a0-busy", "word": "busy", "partOfSpeech": "adjective", "ipa": "ˈbɪzi",
+      "definitionEn": "Having a lot of things to do.",
+      "meaningBn": "ব্যস্ত",
+      "category": "feelings",
+      "antonyms": ["free"],
+      "examples": [ { "en": "My father is busy today.", "bn": "আমার বাবা আজ ব্যস্ত।" } ]
+    },
+    {
+      "id": "a0-ready", "word": "ready", "partOfSpeech": "adjective", "ipa": "ˈredi",
+      "definitionEn": "Prepared to do something.",
+      "meaningBn": "প্রস্তুত, তৈরি",
+      "category": "feelings",
+      "synonyms": ["prepared"],
+      "examples": [ { "en": "We are ready for class.", "bn": "আমরা ক্লাসের জন্য প্রস্তুত।" } ]
     }
   ],
   "courses": [
@@ -69,13 +313,13 @@
                 },
                 {
                   "id": "a0-intro-p2", "type": "fillBlank", "skill": "grammar",
-                  "prompt": { "en": "I ___ Karim.", "bn": "শূন্যস্থান পূরণ করুন।" },
+                  "prompt": { "en": "I ___ Karim. (am / is / are)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
                   "explanation": { "en": "Use \"am\" after \"I\".", "bn": "\"I\"-এর পরে \"am\" বসে।" },
                   "acceptedAnswers": ["am"]
                 },
                 {
                   "id": "a0-intro-p3", "type": "fillBlank", "skill": "vocabulary",
-                  "prompt": { "en": "My ___ is Rina.", "bn": "শূন্যস্থান পূরণ করুন: আমার ___ রিনা।" },
+                  "prompt": { "en": "Rina introduces herself: \"My ___ is Rina.\"", "bn": "রিনা নিজের পরিচয় দিচ্ছে। শূন্যস্থান পূরণ করুন।" },
                   "explanation": { "en": "\"My name is ...\" tells people your name.", "bn": "\"My name is ...\" দিয়ে নিজের নাম জানানো হয়।" },
                   "acceptedAnswers": ["name"]
                 }
@@ -98,9 +342,519 @@
                   "prompt": { "en": "___ am Rina.", "bn": "শূন্যস্থান পূরণ করুন: আমি রিনা।" },
                   "explanation": { "en": "\"I\" means yourself and goes with \"am\".", "bn": "\"I\" মানে আমি, এর সাথে \"am\" বসে।" },
                   "acceptedAnswers": ["I"]
+                },
+                {
+                  "id": "a0-intro-r1", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "In the story, who says \"My name is ...\"?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says, \"My name is Rina.\"", "bn": "পাঠ্যাংশে আছে, \"My name is Rina.\"" },
+                  "options": [ { "text": "Rina", "correct": true }, { "text": "Karim", "correct": false }, { "text": "Mitu", "correct": false } ]
+                },
+                {
+                  "id": "a0-intro-r2", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "Rina is a ___.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The passage says, \"I am a student.\"", "bn": "পাঠ্যাংশে আছে, \"I am a student.\"" },
+                  "acceptedAnswers": ["student"]
                 }
               ],
               "reading": { "id": "a0-reading-rina", "titleEn": "Rina", "bodyEn": "Hello! My name is Rina. I am a student. Goodbye!" }
+            }
+          ]
+        },
+        {
+          "id": "a0-letters-numbers",
+          "title": { "en": "Letters and Numbers", "bn": "অক্ষর ও সংখ্যা" },
+          "lessons": [
+            {
+              "id": "a0-spell-your-name",
+              "title": { "en": "Spell Your Name", "bn": "নিজের নামের বানান বলুন" },
+              "description": { "en": "Use the alphabet to spell names, and learn more polite greetings.", "bn": "বর্ণমালা দিয়ে নামের বানান বলুন এবং আরও কিছু ভদ্র সম্ভাষণ শিখুন।" },
+              "objective": { "en": "You can ask for a name, spell your own name and greet people politely.", "bn": "আপনি কারো নাম জিজ্ঞেস করতে, নিজের নামের বানান বলতে এবং ভদ্রভাবে সম্ভাষণ জানাতে পারবেন।" },
+              "estimatedMinutes": 12,
+              "grammarTopicId": "a0-spelling-questions",
+              "vocabularyIds": ["a0-letter", "a0-spell", "a0-morning", "a0-fine", "a0-please", "a0-thank-you"],
+              "sections": [
+                { "kind": "explanation", "en": "The English alphabet has 26 letters. Five of them are vowel letters: A, E, I, O and U. The others are consonant letters. When you spell a word, say the name of each letter one by one.", "bn": "ইংরেজি বর্ণমালায় ২৬টি অক্ষর আছে। এর মধ্যে পাঁচটি vowel অক্ষর: A, E, I, O এবং U। বাকিগুলো consonant অক্ষর। কোনো শব্দের বানান বলতে প্রতিটি অক্ষরের নাম একটি একটি করে বলুন।" },
+                { "kind": "explanation", "en": "Ask \"What is your name?\" and \"How do you spell it?\" You can say \"Good morning\", \"Good afternoon\" or \"Good evening\" when you meet someone. \"Good night\" is for saying goodbye at night or before sleep. If someone asks \"How are you?\", you can answer \"I'm fine, thank you.\"", "bn": "নাম ও বানান জানতে বলুন \"What is your name?\" এবং \"How do you spell it?\"। কারো সাথে দেখা হলে সময় অনুযায়ী \"Good morning\", \"Good afternoon\" বা \"Good evening\" বলতে পারেন। \"Good night\" বলা হয় রাতে বিদায় নেওয়ার সময় বা ঘুমাতে যাওয়ার আগে। কেউ \"How are you?\" জিজ্ঞেস করলে বলতে পারেন \"I'm fine, thank you.\"" },
+                { "kind": "example", "en": "What is your name?", "bn": "আপনার নাম কী?" },
+                { "kind": "example", "en": "How do you spell it?", "bn": "এটির বানান কী?" },
+                { "kind": "example", "en": "My name is Mitu: M-I-T-U.", "bn": "আমার নাম মিতু: M-I-T-U।" },
+                { "kind": "example", "en": "Good morning! How are you?", "bn": "সুপ্রভাত! আপনি কেমন আছেন?" },
+                { "kind": "commonMistake", "incorrect": "How you spell it?", "en": "How do you spell it?", "bn": "এই প্রশ্নে \"you\"-এর আগে \"do\" বসাতে হয়।" },
+                { "kind": "commonMistake", "incorrect": "What your name?", "en": "What is your name?", "bn": "প্রশ্নটিতে \"is\" বাদ দেওয়া যায় না।" }
+              ],
+              "practice": [
+                {
+                  "id": "a0-spell-p1", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "You meet your teacher at 8 o'clock in the morning. What do you say?", "bn": "সকাল ৮টায় শিক্ষকের সাথে দেখা হলো। আপনি কী বলবেন?" },
+                  "explanation": { "en": "Use \"Good morning\" when you meet someone in the morning.", "bn": "সকালে কারো সাথে দেখা হলে \"Good morning\" বলা হয়।" },
+                  "options": [ { "text": "Good morning", "correct": true }, { "text": "Good night", "correct": false }, { "text": "Good evening", "correct": false } ]
+                },
+                {
+                  "id": "a0-spell-p2", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "How do you ___ your name? Is it R-A-F-I?", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "We ask \"How do you spell ...?\" to learn the letters of a word.", "bn": "কোনো শব্দের অক্ষরগুলো জানতে \"How do you spell ...?\" বলা হয়।" },
+                  "options": [ { "text": "spell", "correct": true }, { "text": "letter", "correct": false }, { "text": "please", "correct": false } ]
+                },
+                {
+                  "id": "a0-spell-p3", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Which one is a vowel letter?", "bn": "কোনটি vowel অক্ষর?" },
+                  "explanation": { "en": "The vowel letters are A, E, I, O and U.", "bn": "Vowel অক্ষরগুলো হলো A, E, I, O এবং U।" },
+                  "options": [ { "text": "E", "correct": true }, { "text": "B", "correct": false }, { "text": "T", "correct": false } ]
+                },
+                {
+                  "id": "a0-spell-p4", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "What ___ your name? (am / is / are)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Use \"is\" with \"your name\".", "bn": "\"your name\"-এর সাথে \"is\" বসে।" },
+                  "acceptedAnswers": ["is"]
+                },
+                {
+                  "id": "a0-spell-p5", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Someone asks, \"How are you?\" What is a good answer?", "bn": "কেউ জিজ্ঞেস করল, \"How are you?\" কোন উত্তরটি ঠিক?" },
+                  "explanation": { "en": "\"I'm fine, thank you\" answers a question about how you are.", "bn": "কেমন আছেন জানতে চাইলে \"I'm fine, thank you\" বলা হয়।" },
+                  "options": [ { "text": "I'm fine, thank you.", "correct": true }, { "text": "My name is Mitu.", "correct": false }, { "text": "M-I-T-U.", "correct": false } ]
+                },
+                {
+                  "id": "a0-spell-p6", "type": "fillBlank", "skill": "vocabulary",
+                  "prompt": { "en": "A, B and C are the first three ___ of the alphabet.", "bn": "শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "A, B and C are letters. Use the plural after \"three\".", "bn": "A, B ও C হলো অক্ষর। \"three\"-এর পরে বহুবচন বসে।" },
+                  "acceptedAnswers": ["letters"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a0-spell-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct question.", "bn": "সঠিক প্রশ্নটি বেছে নিন।" },
+                  "explanation": { "en": "The correct order is: How do you spell it?", "bn": "সঠিক ক্রম: How do you spell it?" },
+                  "options": [ { "text": "How do you spell it?", "correct": true }, { "text": "How you spell it?", "correct": false }, { "text": "How spell you it?", "correct": false } ]
+                },
+                {
+                  "id": "a0-spell-a2", "type": "fillBlank", "skill": "vocabulary",
+                  "prompt": { "en": "A: Can you spell your name, ___? B: Yes. R-A-F-I. (a polite word that begins with p)", "bn": "p দিয়ে শুরু একটি ভদ্রতাসূচক শব্দ লিখুন।" },
+                  "explanation": { "en": "\"Please\" makes a request polite.", "bn": "\"Please\" অনুরোধকে ভদ্র করে।" },
+                  "acceptedAnswers": ["please"]
+                },
+                {
+                  "id": "a0-spell-a3", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "A friend gives you a pen. What do you say?", "bn": "এক বন্ধু আপনাকে একটি কলম দিল। আপনি কী বলবেন?" },
+                  "explanation": { "en": "Say \"Thank you\" when someone gives you something.", "bn": "কেউ কিছু দিলে \"Thank you\" বলুন।" },
+                  "options": [ { "text": "Thank you.", "correct": true }, { "text": "Good night.", "correct": false }, { "text": "How do you spell it?", "correct": false } ]
+                },
+                {
+                  "id": "a0-spell-a4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "How many letters are there in the English alphabet?", "bn": "ইংরেজি বর্ণমালায় কয়টি অক্ষর আছে?" },
+                  "explanation": { "en": "The English alphabet has 26 letters.", "bn": "ইংরেজি বর্ণমালায় ২৬টি অক্ষর আছে।" },
+                  "options": [ { "text": "26", "correct": true }, { "text": "24", "correct": false }, { "text": "28", "correct": false } ]
+                },
+                {
+                  "id": "a0-spell-a5", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "How does Nila spell her name?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says: N-I-L-A.", "bn": "পাঠ্যাংশে আছে: N-I-L-A।" },
+                  "options": [ { "text": "N-I-L-A", "correct": true }, { "text": "N-E-L-A", "correct": false }, { "text": "N-I-L-L-A", "correct": false } ]
+                },
+                {
+                  "id": "a0-spell-a6", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "Nila says, \"Good ___!\"", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "Nila begins with \"Good morning\".", "bn": "নিলা \"Good morning\" দিয়ে শুরু করে।" },
+                  "acceptedAnswers": ["morning"]
+                }
+              ],
+              "reading": { "id": "a0-reading-nila", "titleEn": "A New Friend", "bodyEn": "Good morning! My name is Nila. You spell it N-I-L-A. I am fine today. What is your name? Please spell it. Thank you!" }
+            },
+            {
+              "id": "a0-numbers-time-days",
+              "title": { "en": "Numbers, Time and Days", "bn": "সংখ্যা, সময় ও দিন" },
+              "description": { "en": "Count, tell the time on the hour and name the days of the week.", "bn": "গণনা করুন, ঘণ্টার সময় বলুন এবং সপ্তাহের দিনগুলোর নাম বলুন।" },
+              "objective": { "en": "You can use numbers 1 to 20, say the time and say what day it is.", "bn": "আপনি ১ থেকে ২০ পর্যন্ত সংখ্যা ব্যবহার করতে, সময় বলতে এবং আজ কী বার তা বলতে পারবেন।" },
+              "estimatedMinutes": 15,
+              "grammarTopicId": "a0-numbers-time",
+              "vocabularyIds": ["a0-number", "a0-time", "a0-oclock", "a0-today", "a0-tomorrow", "a0-week"],
+              "sections": [
+                { "kind": "explanation", "en": "Numbers 1 to 20: one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty. To ask the time, say \"What time is it?\" For an exact hour, say \"It is\" + number + \"o'clock\".", "bn": "১ থেকে ২০ পর্যন্ত সংখ্যা: one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty। সময় জানতে বলুন \"What time is it?\"। পূর্ণ ঘণ্টা বোঝাতে \"It is\" + সংখ্যা + \"o'clock\" বলুন।" },
+                { "kind": "explanation", "en": "The days are Sunday, Monday, Tuesday, Wednesday, Thursday, Friday and Saturday. Day names always begin with a capital letter. Use \"on\" before a day: on Monday. Use \"at\" before a time: at six o'clock.", "bn": "দিনগুলো হলো Sunday, Monday, Tuesday, Wednesday, Thursday, Friday এবং Saturday। দিনের নাম সবসময় বড় হাতের অক্ষর দিয়ে শুরু হয়। দিনের আগে \"on\" বসে: on Monday। সময়ের আগে \"at\" বসে: at six o'clock।" },
+                { "kind": "example", "en": "It is three o'clock.", "bn": "এখন তিনটা বাজে।" },
+                { "kind": "example", "en": "Today is Monday.", "bn": "আজ সোমবার।" },
+                { "kind": "example", "en": "Tomorrow is Tuesday.", "bn": "আগামীকাল মঙ্গলবার।" },
+                { "kind": "example", "en": "My class is on Friday at ten o'clock.", "bn": "আমার ক্লাস শুক্রবার দশটায়।" },
+                { "kind": "commonMistake", "incorrect": "Today is monday.", "en": "Today is Monday.", "bn": "দিনের নামের প্রথম অক্ষর বড় হাতের হয়।" },
+                { "kind": "commonMistake", "incorrect": "I have a class in Sunday.", "en": "I have a class on Sunday.", "bn": "দিনের নামের আগে \"in\" নয়, \"on\" বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "a0-numbers-p1", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Which word is the number 12?", "bn": "কোন শব্দটি ১২ সংখ্যাটি বোঝায়?" },
+                  "explanation": { "en": "12 is \"twelve\".", "bn": "১২ হলো \"twelve\"।" },
+                  "options": [ { "text": "twelve", "correct": true }, { "text": "twenty", "correct": false }, { "text": "two", "correct": false } ]
+                },
+                {
+                  "id": "a0-numbers-p2", "type": "fillBlank", "skill": "vocabulary",
+                  "prompt": { "en": "The day after Monday is ___.", "bn": "শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "Tuesday comes after Monday.", "bn": "Monday-এর পরে আসে Tuesday।" },
+                  "acceptedAnswers": ["Tuesday"]
+                },
+                {
+                  "id": "a0-numbers-p3", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "My English class is ___ Sunday. (at / on / in)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Use \"on\" before a day.", "bn": "দিনের নামের আগে \"on\" বসে।" },
+                  "acceptedAnswers": ["on"]
+                },
+                {
+                  "id": "a0-numbers-p4", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "The clock shows 4:00. Which sentence is correct?", "bn": "ঘড়িতে ৪:০০ বাজে। কোন বাক্যটি সঠিক?" },
+                  "explanation": { "en": "Say \"It is four o'clock.\"", "bn": "বলতে হয় \"It is four o'clock.\"" },
+                  "options": [ { "text": "It is four o'clock.", "correct": true }, { "text": "It is o'clock four.", "correct": false }, { "text": "Is four o'clock it.", "correct": false } ]
+                },
+                {
+                  "id": "a0-numbers-p5", "type": "fillBlank", "skill": "vocabulary",
+                  "prompt": { "en": "A week has ___ days. (write the number)", "bn": "সংখ্যাটি লিখুন।" },
+                  "explanation": { "en": "There are seven days in a week.", "bn": "এক সপ্তাহে সাত দিন।" },
+                  "acceptedAnswers": ["seven", "7"]
+                },
+                {
+                  "id": "a0-numbers-p6", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Today is Friday. What day is tomorrow?", "bn": "আজ শুক্রবার হলে আগামীকাল কী বার?" },
+                  "explanation": { "en": "Saturday comes after Friday.", "bn": "Friday-এর পরে Saturday।" },
+                  "options": [ { "text": "Saturday", "correct": true }, { "text": "Thursday", "correct": false }, { "text": "Sunday", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a0-numbers-a1", "type": "fillBlank", "skill": "vocabulary",
+                  "prompt": { "en": "Five, six, seven, ___. (write the next number)", "bn": "পরের সংখ্যাটি লিখুন।" },
+                  "explanation": { "en": "After seven comes eight.", "bn": "সাতের পরে আট।" },
+                  "acceptedAnswers": ["eight", "8"]
+                },
+                {
+                  "id": "a0-numbers-a2", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct question about the time.", "bn": "সময় জানতে চাওয়ার সঠিক প্রশ্নটি বেছে নিন।" },
+                  "explanation": { "en": "We ask \"What time is it?\"", "bn": "আমরা বলি \"What time is it?\"" },
+                  "options": [ { "text": "What time is it?", "correct": true }, { "text": "What time it is?", "correct": false }, { "text": "What is time it?", "correct": false } ]
+                },
+                {
+                  "id": "a0-numbers-a3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Which sentence is correct?", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Use \"on\" before the name of a day.", "bn": "দিনের নামের আগে \"on\" বসে।" },
+                  "options": [ { "text": "I play on Saturday.", "correct": true }, { "text": "I play at Saturday.", "correct": false }, { "text": "I play in Saturday.", "correct": false } ]
+                },
+                {
+                  "id": "a0-numbers-a4", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "My class is ___ nine o'clock. (at / on / in)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Use \"at\" before a clock time.", "bn": "ঘড়ির সময়ের আগে \"at\" বসে।" },
+                  "acceptedAnswers": ["at"]
+                },
+                {
+                  "id": "a0-numbers-a5", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "What day is Rafi's class?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says the class is today, and today is Sunday.", "bn": "পাঠ্যাংশ অনুযায়ী ক্লাস আজ, আর আজ রবিবার।" },
+                  "options": [ { "text": "Sunday", "correct": true }, { "text": "Monday", "correct": false }, { "text": "Friday", "correct": false } ]
+                },
+                {
+                  "id": "a0-numbers-a6", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "Rafi's class is at ___ o'clock.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The class is at ten o'clock.", "bn": "ক্লাস দশটায়।" },
+                  "acceptedAnswers": ["ten", "10"]
+                }
+              ],
+              "reading": { "id": "a0-reading-rafi-week", "titleEn": "Rafi's Class", "bodyEn": "Hello! I am Rafi. Today is Sunday. I have an English class today at ten o'clock. Tomorrow is Monday. I have no class tomorrow." }
+            }
+          ]
+        },
+        {
+          "id": "a0-my-world",
+          "title": { "en": "My World", "bn": "আমার চারপাশ" },
+          "lessons": [
+            {
+              "id": "a0-my-family",
+              "title": { "en": "My Family", "bn": "আমার পরিবার" },
+              "description": { "en": "Talk about your family with my, your, his and her.", "bn": "my, your, his ও her দিয়ে নিজের পরিবার সম্পর্কে বলুন।" },
+              "objective": { "en": "You can introduce family members and say their names.", "bn": "আপনি পরিবারের সদস্যদের পরিচয় দিতে এবং তাদের নাম বলতে পারবেন।" },
+              "estimatedMinutes": 15,
+              "grammarTopicId": "a0-possessives",
+              "vocabularyIds": ["a0-family", "a0-mother", "a0-father", "a0-brother", "a0-sister", "a0-friend"],
+              "sections": [
+                { "kind": "explanation", "en": "Use \"my\" for something connected to me and \"your\" for something connected to you. These words come before a noun: my mother, your name.", "bn": "আমার বোঝাতে \"my\" এবং আপনার বা তোমার বোঝাতে \"your\" ব্যবহার করুন। এই শব্দগুলো noun-এর আগে বসে: my mother, your name।" },
+                { "kind": "explanation", "en": "Use \"his\" for a man or boy and \"her\" for a woman or girl. Choose the word by looking at the owner, not the thing that comes after it: Rina's brother is \"her brother\", and Karim's sister is \"his sister\".", "bn": "পুরুষ বা ছেলের ক্ষেত্রে \"his\" এবং নারী বা মেয়ের ক্ষেত্রে \"her\" ব্যবহার করুন। পরের জিনিসটি নয়, কার সম্পর্কে বলা হচ্ছে তা দেখে শব্দটি বেছে নিন: রিনার ভাই হলো \"her brother\", আর করিমের বোন হলো \"his sister\"।" },
+                { "kind": "example", "en": "This is my mother.", "bn": "ইনি আমার মা।" },
+                { "kind": "example", "en": "What is your father's name?", "bn": "তোমার বাবার নাম কী?" },
+                { "kind": "example", "en": "Karim has a sister. His sister is Mitu.", "bn": "করিমের একজন বোন আছে। তার বোন মিতু।" },
+                { "kind": "example", "en": "Rina has a brother. Her brother is Sami.", "bn": "রিনার একজন ভাই আছে। তার ভাই সামি।" },
+                { "kind": "commonMistake", "incorrect": "Rina is a student. His name is Rina.", "en": "Rina is a student. Her name is Rina.", "bn": "রিনা একজন মেয়ে, তাই \"his\" নয়, \"her\" হবে।" },
+                { "kind": "commonMistake", "incorrect": "This is I mother.", "en": "This is my mother.", "bn": "noun-এর আগে \"I\" নয়, \"my\" বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "a0-family-p1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "Karim is a boy. ___ sister is Mitu. (His / Her)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Karim is a boy, so use \"His\".", "bn": "করিম ছেলে, তাই \"His\" হবে।" },
+                  "acceptedAnswers": ["His"]
+                },
+                {
+                  "id": "a0-family-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "I am a student. ___ name is Sami. (My / Your)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "I am talking about myself, so use \"My\".", "bn": "নিজের কথা বলা হচ্ছে, তাই \"My\"।" },
+                  "acceptedAnswers": ["My"]
+                },
+                {
+                  "id": "a0-family-p3", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Your mother and your father have a son. He is not you. Who is he?", "bn": "আপনার মা-বাবার একটি ছেলে আছে, সে আপনি নন। সে আপনার কী হয়?" },
+                  "explanation": { "en": "A boy with the same parents as you is your brother.", "bn": "একই মা-বাবার ছেলে সন্তান হলো আপনার brother।" },
+                  "options": [ { "text": "my brother", "correct": true }, { "text": "my sister", "correct": false }, { "text": "my father", "correct": false } ]
+                },
+                {
+                  "id": "a0-family-p4", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Mitu is a girl. Choose the correct sentence.", "bn": "মিতু একজন মেয়ে। সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Use \"her\" for a girl.", "bn": "মেয়ের ক্ষেত্রে \"her\" বসে।" },
+                  "options": [ { "text": "Her father is a doctor.", "correct": true }, { "text": "His father is a doctor.", "correct": false }, { "text": "She father is a doctor.", "correct": false } ]
+                },
+                {
+                  "id": "a0-family-p5", "type": "fillBlank", "skill": "vocabulary",
+                  "prompt": { "en": "My father's wife is my ___. She is my parent.", "bn": "শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "Your female parent is your mother.", "bn": "আপনার নারী অভিভাবক হলেন আপনার mother।" },
+                  "acceptedAnswers": ["mother", "mom", "mum"]
+                },
+                {
+                  "id": "a0-family-p6", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "You are talking to a new friend. You want to know your friend's name. Which question is correct?", "bn": "আপনি নতুন এক বন্ধুর সাথে কথা বলছেন এবং তার নাম জানতে চান। কোন প্রশ্নটি সঠিক?" },
+                  "explanation": { "en": "When you speak to a person, use \"your\".", "bn": "যার সাথে কথা বলছেন তার ক্ষেত্রে \"your\" বসে।" },
+                  "options": [ { "text": "What is your name?", "correct": true }, { "text": "What is you name?", "correct": false }, { "text": "What is my name?", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a0-family-a1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "My sister is a student. ___ name is Nila. (His / Her)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "A sister is female, so use \"Her\".", "bn": "বোন নারী, তাই \"Her\"।" },
+                  "acceptedAnswers": ["Her"]
+                },
+                {
+                  "id": "a0-family-a2", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "\"My\" comes before a noun.", "bn": "noun-এর আগে \"my\" বসে।" },
+                  "options": [ { "text": "He is my brother.", "correct": true }, { "text": "He is me brother.", "correct": false }, { "text": "He is I brother.", "correct": false } ]
+                },
+                {
+                  "id": "a0-family-a3", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Which word means a male parent?", "bn": "কোন শব্দটি পুরুষ অভিভাবক বোঝায়?" },
+                  "explanation": { "en": "A male parent is a father.", "bn": "পুরুষ অভিভাবক হলেন father।" },
+                  "options": [ { "text": "father", "correct": true }, { "text": "mother", "correct": false }, { "text": "sister", "correct": false } ]
+                },
+                {
+                  "id": "a0-family-a4", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "My brother is a doctor. ___ name is Rafi. (His / Her)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "A brother is male, so use \"His\".", "bn": "ভাই পুরুষ, তাই \"His\"।" },
+                  "acceptedAnswers": ["His"]
+                },
+                {
+                  "id": "a0-family-a5", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "What is the mother's name?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says, \"Her name is Salma.\"", "bn": "পাঠ্যাংশে আছে, \"Her name is Salma.\"" },
+                  "options": [ { "text": "Salma", "correct": true }, { "text": "Mitu", "correct": false }, { "text": "Rafi", "correct": false } ]
+                },
+                {
+                  "id": "a0-family-a6", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "Mitu's brother is a ___.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The passage says that her brother is a student.", "bn": "পাঠ্যাংশ অনুযায়ী তার ভাই একজন শিক্ষার্থী।" },
+                  "acceptedAnswers": ["student"]
+                }
+              ],
+              "reading": { "id": "a0-reading-mitu-family", "titleEn": "Mitu's Family", "bodyEn": "My name is Mitu. This is my family. My mother is a teacher. Her name is Salma. My father is a doctor. His name is Jamal. I have one brother. His name is Rafi. He is a student." }
+            },
+            {
+              "id": "a0-this-and-that",
+              "title": { "en": "This and That: Things Around Me", "bn": "This ও That: আমার চারপাশের জিনিস" },
+              "description": { "en": "Name classroom and home objects with this, that, a and an.", "bn": "this, that, a ও an ব্যবহার করে শ্রেণিকক্ষ ও বাড়ির জিনিসের নাম বলুন।" },
+              "objective": { "en": "You can ask what something is and name near and far objects.", "bn": "আপনি কোনো জিনিস কী তা জিজ্ঞেস করতে এবং কাছের ও দূরের জিনিসের নাম বলতে পারবেন।" },
+              "estimatedMinutes": 15,
+              "grammarTopicId": "a0-this-that",
+              "vocabularyIds": ["a0-book", "a0-pen", "a0-bag", "a0-chair", "a0-table", "a0-umbrella"],
+              "sections": [
+                { "kind": "explanation", "en": "Use \"this\" for one thing that is near you. Use \"that\" for one thing that is far from you. Ask \"What is this?\" or \"What is that?\" and answer \"It is ...\".", "bn": "কাছের একটি জিনিস বোঝাতে \"this\" এবং দূরের একটি জিনিস বোঝাতে \"that\" ব্যবহার করুন। প্রশ্ন করুন \"What is this?\" বা \"What is that?\", আর উত্তর দিন \"It is ...\" দিয়ে।" },
+                { "kind": "explanation", "en": "Use \"a\" or \"an\" before one thing that you can count. Use \"an\" before a vowel sound: an umbrella, an apple. Use \"a\" before a consonant sound: a book, a chair. Do not use \"a\" or \"an\" together with \"my\" or \"your\".", "bn": "গণনা করা যায় এমন একটি জিনিসের আগে \"a\" বা \"an\" বসান। vowel ধ্বনির আগে \"an\" বসে: an umbrella, an apple। consonant ধ্বনির আগে \"a\" বসে: a book, a chair। \"my\" বা \"your\"-এর সাথে \"a\" বা \"an\" ব্যবহার করবেন না।" },
+                { "kind": "example", "en": "This is a pen.", "bn": "এটি একটি কলম।" },
+                { "kind": "example", "en": "That is a table.", "bn": "ওটি একটি টেবিল।" },
+                { "kind": "example", "en": "Is that an umbrella?", "bn": "ওটি কি একটি ছাতা?" },
+                { "kind": "example", "en": "What is this? It is a bag.", "bn": "এটি কী? এটি একটি ব্যাগ।" },
+                { "kind": "commonMistake", "incorrect": "This is a umbrella.", "en": "This is an umbrella.", "bn": "\"umbrella\" vowel ধ্বনি দিয়ে শুরু হয়, তাই \"an\" বসে।" },
+                { "kind": "commonMistake", "incorrect": "This is book.", "en": "This is a book.", "bn": "একটি গণনাযোগ্য জিনিসের আগে \"a\" বা \"an\" দরকার।" }
+              ],
+              "practice": [
+                {
+                  "id": "a0-objects-p1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "It is ___ umbrella. (a / an)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "\"Umbrella\" starts with a vowel sound, so use \"an\".", "bn": "\"umbrella\" vowel ধ্বনিতে শুরু, তাই \"an\"।" },
+                  "acceptedAnswers": ["an"]
+                },
+                {
+                  "id": "a0-objects-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "It is ___ chair. (a / an)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "\"Chair\" starts with a consonant sound, so use \"a\".", "bn": "\"chair\" consonant ধ্বনিতে শুরু, তাই \"a\"।" },
+                  "acceptedAnswers": ["a"]
+                },
+                {
+                  "id": "a0-objects-p3", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "A pen is in your hand. What do you say?", "bn": "একটি কলম আপনার হাতে আছে। আপনি কী বলবেন?" },
+                  "explanation": { "en": "The pen is near, so use \"this\".", "bn": "কলমটি কাছে, তাই \"this\"।" },
+                  "options": [ { "text": "This is a pen.", "correct": true }, { "text": "That is a pen.", "correct": false }, { "text": "This is an pen.", "correct": false } ]
+                },
+                {
+                  "id": "a0-objects-p4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Which thing do you use to write?", "bn": "লেখার জন্য কোন জিনিসটি ব্যবহার করা হয়?" },
+                  "explanation": { "en": "You write with a pen.", "bn": "pen দিয়ে লেখা হয়।" },
+                  "options": [ { "text": "a pen", "correct": true }, { "text": "a chair", "correct": false }, { "text": "an umbrella", "correct": false } ]
+                },
+                {
+                  "id": "a0-objects-p5", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "What is this? ___ is a book.", "bn": "শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "Answer a \"What is this?\" question with \"It is ...\".", "bn": "\"What is this?\" প্রশ্নের উত্তর \"It is ...\" দিয়ে দিন।" },
+                  "acceptedAnswers": ["It", "This", "That"]
+                },
+                {
+                  "id": "a0-objects-p6", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "It is raining. Which thing keeps the rain off your head?", "bn": "বৃষ্টি হচ্ছে। কোন জিনিসটি মাথাকে বৃষ্টি থেকে বাঁচায়?" },
+                  "explanation": { "en": "An umbrella keeps off the rain.", "bn": "umbrella বৃষ্টি থেকে রক্ষা করে।" },
+                  "options": [ { "text": "an umbrella", "correct": true }, { "text": "a table", "correct": false }, { "text": "a book", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a0-objects-a1", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "A table is far from you. What do you say?", "bn": "একটি টেবিল আপনার থেকে দূরে। আপনি কী বলবেন?" },
+                  "explanation": { "en": "Use \"that\" for a thing that is far.", "bn": "দূরের জিনিসের জন্য \"that\"।" },
+                  "options": [ { "text": "That is a table.", "correct": true }, { "text": "This is a table.", "correct": false }, { "text": "That is table.", "correct": false } ]
+                },
+                {
+                  "id": "a0-objects-a2", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Do not use \"a\" together with \"my\".", "bn": "\"my\"-এর সাথে \"a\" বসে না।" },
+                  "options": [ { "text": "This is my bag.", "correct": true }, { "text": "This is a my bag.", "correct": false }, { "text": "This is my a bag.", "correct": false } ]
+                },
+                {
+                  "id": "a0-objects-a3", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "This is ___ apple. (a / an)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "\"Apple\" starts with a vowel sound.", "bn": "\"apple\" vowel ধ্বনিতে শুরু হয়।" },
+                  "acceptedAnswers": ["an"]
+                },
+                {
+                  "id": "a0-objects-a4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "Which thing do you sit on?", "bn": "কোন জিনিসটির উপর বসা হয়?" },
+                  "explanation": { "en": "You sit on a chair.", "bn": "chair-এ বসা হয়।" },
+                  "options": [ { "text": "a chair", "correct": true }, { "text": "a pen", "correct": false }, { "text": "a book", "correct": false } ]
+                },
+                {
+                  "id": "a0-objects-a5", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "What is on the table?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says the book is on the table.", "bn": "পাঠ্যাংশে আছে, বইটি টেবিলের উপর।" },
+                  "options": [ { "text": "a book", "correct": true }, { "text": "a bag", "correct": false }, { "text": "an umbrella", "correct": false } ]
+                },
+                {
+                  "id": "a0-objects-a6", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "The pen is in Sami's ___.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The passage says, \"My pen is in my bag.\"", "bn": "পাঠ্যাংশে আছে, \"My pen is in my bag.\"" },
+                  "acceptedAnswers": ["bag"]
+                }
+              ],
+              "reading": { "id": "a0-reading-sami-room", "titleEn": "Sami's Room", "bodyEn": "I am Sami. This is my room. This is a table. My book is on the table. That is a chair. That is my bag. My pen is in my bag. I have an umbrella too." }
+            }
+          ]
+        },
+        {
+          "id": "a0-simple-questions",
+          "title": { "en": "Simple Questions", "bn": "সহজ প্রশ্ন" },
+          "lessons": [
+            {
+              "id": "a0-be-questions-negatives",
+              "title": { "en": "Are You a Student? Yes or No", "bn": "আপনি কি শিক্ষার্থী? হ্যাঁ বা না" },
+              "description": { "en": "Ask and answer simple questions with am, is and are.", "bn": "am, is ও are দিয়ে সহজ প্রশ্ন করুন এবং উত্তর দিন।" },
+              "objective": { "en": "You can ask yes/no questions and make negative sentences with be.", "bn": "আপনি be verb দিয়ে হ্যাঁ/না প্রশ্ন করতে এবং না-বোধক বাক্য বানাতে পারবেন।" },
+              "estimatedMinutes": 15,
+              "grammarTopicId": "a0-be-questions",
+              "vocabularyIds": ["a0-teacher", "a0-doctor", "a0-happy", "a0-hungry", "a0-busy", "a0-ready"],
+              "sections": [
+                { "kind": "explanation", "en": "Use \"am\" with I, \"is\" with he, she and it, and \"are\" with you, we and they. To ask a question, put am, is or are before the person: You are ready. → Are you ready?", "bn": "I-এর সাথে \"am\", he, she ও it-এর সাথে \"is\", এবং you, we ও they-এর সাথে \"are\" বসে। প্রশ্ন করতে am, is বা are কর্তার আগে নিয়ে আসুন: You are ready. → Are you ready?" },
+                { "kind": "explanation", "en": "To make a negative sentence, add \"not\" after am, is or are. Short forms are \"I'm not\", \"isn't\" and \"aren't\". Short answers are \"Yes, I am.\" / \"No, I'm not.\" and \"Yes, he is.\" / \"No, he isn't.\" Do not use a short form in a short \"Yes\" answer.", "bn": "না-বোধক বাক্য বানাতে am, is বা are-এর পরে \"not\" যোগ করুন। সংক্ষিপ্ত রূপ হলো \"I'm not\", \"isn't\" ও \"aren't\"। ছোট উত্তর: \"Yes, I am.\" / \"No, I'm not.\" এবং \"Yes, he is.\" / \"No, he isn't.\"। \"Yes\" দিয়ে ছোট উত্তরে সংক্ষিপ্ত রূপ ব্যবহার করবেন না।" },
+                { "kind": "example", "en": "Are you a teacher? No, I'm not.", "bn": "আপনি কি শিক্ষক? না, আমি নই।" },
+                { "kind": "example", "en": "Is he busy? Yes, he is.", "bn": "সে কি ব্যস্ত? হ্যাঁ।" },
+                { "kind": "example", "en": "She isn't hungry.", "bn": "তার ক্ষুধা নেই।" },
+                { "kind": "example", "en": "They are not ready.", "bn": "তারা প্রস্তুত নয়।" },
+                { "kind": "commonMistake", "incorrect": "Is you happy? Yes, I'm.", "en": "Are you happy? Yes, I am.", "bn": "\"you\"-এর সাথে \"Are\" বসে। \"Yes\" দিয়ে ছোট উত্তরে \"I'm\" নয়, \"I am\" বলুন।" },
+                { "kind": "commonMistake", "incorrect": "He no is a doctor.", "en": "He is not a doctor.", "bn": "\"no\" নয়, \"is\"-এর পরে \"not\" বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "a0-be-p1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "___ you ready? (Am / Is / Are)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Use \"Are\" with \"you\".", "bn": "\"you\"-এর সাথে \"Are\" বসে।" },
+                  "acceptedAnswers": ["Are"]
+                },
+                {
+                  "id": "a0-be-p2", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "___ she a teacher? (Am / Is / Are)", "bn": "বন্ধনী থেকে সঠিক শব্দটি বেছে লিখুন।" },
+                  "explanation": { "en": "Use \"Is\" with \"she\".", "bn": "\"she\"-এর সাথে \"Is\" বসে।" },
+                  "acceptedAnswers": ["Is"]
+                },
+                {
+                  "id": "a0-be-p3", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "I ___ hungry. (use the negative of \"am\")", "bn": "বন্ধনীর নির্দেশ অনুযায়ী না-বোধক রূপ লিখুন।" },
+                  "explanation": { "en": "The negative of \"am\" is \"am not\".", "bn": "\"am\"-এর না-বোধক রূপ \"am not\"।" },
+                  "acceptedAnswers": ["am not"]
+                },
+                {
+                  "id": "a0-be-p4", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "\"Is he a doctor?\" Choose the correct short answer.", "bn": "সঠিক ছোট উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "A question with \"Is he\" takes \"No, he isn't.\"", "bn": "\"Is he\" প্রশ্নের উত্তরে \"No, he isn't.\" হয়।" },
+                  "options": [ { "text": "No, he isn't.", "correct": true }, { "text": "No, he aren't.", "correct": false }, { "text": "No, he not.", "correct": false } ]
+                },
+                {
+                  "id": "a0-be-p5", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "You want to eat. How do you feel?", "bn": "আপনি খেতে চান। আপনার কেমন লাগছে?" },
+                  "explanation": { "en": "\"Hungry\" means wanting food.", "bn": "\"Hungry\" মানে খাবার খেতে চাওয়া।" },
+                  "options": [ { "text": "hungry", "correct": true }, { "text": "ready", "correct": false }, { "text": "busy", "correct": false } ]
+                },
+                {
+                  "id": "a0-be-p6", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "Choose the correct question.", "bn": "সঠিক প্রশ্নটি বেছে নিন।" },
+                  "explanation": { "en": "Put \"Are\" before \"they\".", "bn": "\"they\"-এর আগে \"Are\" বসান।" },
+                  "options": [ { "text": "Are they students?", "correct": true }, { "text": "Is they students?", "correct": false }, { "text": "Are students they?", "correct": false } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a0-be-a1", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "He ___ a teacher. He is a doctor. (negative of \"is\")", "bn": "না-বোধক রূপ লিখুন।" },
+                  "explanation": { "en": "Use \"is not\" or \"isn't\".", "bn": "\"is not\" বা \"isn't\" হবে।" },
+                  "acceptedAnswers": ["is not", "isn't"]
+                },
+                {
+                  "id": "a0-be-a2", "type": "multipleChoice", "skill": "grammar",
+                  "prompt": { "en": "\"Are you busy?\" Choose the correct short answer.", "bn": "সঠিক ছোট উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "Say \"Yes, I am.\" Do not shorten it.", "bn": "বলতে হয় \"Yes, I am.\"; এখানে সংক্ষিপ্ত রূপ হয় না।" },
+                  "options": [ { "text": "Yes, I am.", "correct": true }, { "text": "Yes, I'm.", "correct": false }, { "text": "Yes, I are.", "correct": false } ]
+                },
+                {
+                  "id": "a0-be-a3", "type": "fillBlank", "skill": "grammar",
+                  "prompt": { "en": "We ___ ready. (negative of \"are\")", "bn": "না-বোধক রূপ লিখুন।" },
+                  "explanation": { "en": "Use \"are not\" or \"aren't\".", "bn": "\"are not\" বা \"aren't\" হবে।" },
+                  "acceptedAnswers": ["are not", "aren't"]
+                },
+                {
+                  "id": "a0-be-a4", "type": "multipleChoice", "skill": "vocabulary",
+                  "prompt": { "en": "A person who treats sick people is a ___.", "bn": "যিনি অসুস্থ মানুষের চিকিৎসা করেন, তাকে কী বলে?" },
+                  "explanation": { "en": "A doctor treats sick people.", "bn": "doctor অসুস্থ মানুষের চিকিৎসা করেন।" },
+                  "options": [ { "text": "doctor", "correct": true }, { "text": "student", "correct": false }, { "text": "teacher", "correct": false } ]
+                },
+                {
+                  "id": "a0-be-a5", "type": "multipleChoice", "skill": "reading",
+                  "prompt": { "en": "Is Jamal a teacher?", "bn": "পাঠ্যাংশটি পড়ে উত্তর দিন।" },
+                  "explanation": { "en": "The passage says he is not a teacher. He is a doctor.", "bn": "পাঠ্যাংশ অনুযায়ী তিনি শিক্ষক নন, ডাক্তার।" },
+                  "options": [ { "text": "No, he isn't.", "correct": true }, { "text": "Yes, he is.", "correct": false }, { "text": "No, he aren't.", "correct": false } ]
+                },
+                {
+                  "id": "a0-be-a6", "type": "fillBlank", "skill": "reading",
+                  "prompt": { "en": "Today Jamal is very ___.", "bn": "পাঠ্যাংশটি পড়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "The passage says, \"Today he is very busy.\"", "bn": "পাঠ্যাংশে আছে, \"Today he is very busy.\"" },
+                  "acceptedAnswers": ["busy"]
+                }
+              ],
+              "reading": { "id": "a0-reading-jamal", "titleEn": "A Busy Day", "bodyEn": "This is Jamal. Is he a teacher? No, he isn't. He is a doctor. Today he is very busy. Is he hungry? Yes, he is. But his lunch is not ready." }
             }
           ]
         }

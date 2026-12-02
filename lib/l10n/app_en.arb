@@ -7,8 +7,6 @@
   "navAiTutor": "AI Tutor",
   "navProfile": "Profile",
   "homeWelcomeTitle": "Welcome to FluentPath",
-  "aiTutorEmptyTitle": "The tutor is not available yet",
-  "aiTutorEmptyMessage": "No tutor or AI service is connected in this version.",
   "settingsTitle": "Settings",
   "settingsAppearance": "Appearance",
   "themeSystem": "Use system setting",
@@ -38,11 +36,26 @@
   "speechUnavailable": "English text-to-speech is not available. Check your phone's text-to-speech settings and install an English voice.",
   "quizProgress": "Quiz progress",
   "questionOf": "Question {current} of {total}",
-  "@questionOf": { "placeholders": { "current": { "type": "int" }, "total": { "type": "int" } } },
+  "@questionOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "yourAnswer": "Your answer",
   "answerCorrect": "Correct!",
   "answerIncorrect": "Not quite. Answer: {answer}",
-  "@answerIncorrect": { "placeholders": { "answer": { "type": "String" } } },
+  "@answerIncorrect": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
   "onboardingIntro": "Short lessons, practice and review that work offline. Let us set up your learning plan.",
   "onboardingGoals": "Why are you learning English?",
   "onboardingTime": "How long will you study each day?",
@@ -54,7 +67,13 @@
   "placementSkip": "I am a complete beginner",
   "placementHint": "Do not guess if you can avoid it. Answers are not shown.",
   "placementResult": "Your starting level: {level}",
-  "@placementResult": { "placeholders": { "level": { "type": "String" } } },
+  "@placementResult": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
   "placementDisclaimer": "This is a short estimate of your grammar and vocabulary. It is not an official CEFR result.",
   "startLearning": "Start learning",
   "goalEveryday": "Everyday conversation",
@@ -64,31 +83,92 @@
   "goalWork": "Workplace communication",
   "goalSpeaking": "Speaking confidence",
   "minutesValue": "{count} min",
-  "@minutesValue": { "placeholders": { "count": { "type": "int" } } },
+  "@minutesValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "greeting": "Hello, {name}",
-  "@greeting": { "placeholders": { "name": { "type": "String" } } },
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "currentLevel": "Level {level}",
-  "@currentLevel": { "placeholders": { "level": { "type": "String" } } },
+  "@currentLevel": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
   "todayGoal": "Today's goal",
   "goalProgress": "{done} of {target} minutes",
-  "@goalProgress": { "placeholders": { "done": { "type": "int" }, "target": { "type": "int" } } },
+  "@goalProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
   "streakDays": "{count}-day streak",
-  "@streakDays": { "placeholders": { "count": { "type": "int" } } },
+  "@streakDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "levelReady": "You have shown strong results in every {level} lesson.",
-  "@levelReady": { "placeholders": { "level": { "type": "String" } } },
-  "levelUp": "Move to {level}",
-  "@levelUp": { "placeholders": { "level": { "type": "String" } } },
+  "@levelReady": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
   "continueLearning": "Continue learning",
   "recommended": "Recommended for you",
   "wordOfTheDay": "Word of the day",
-  "recReview": "Review {count} words that are due",
-  "@recReview": { "placeholders": { "count": { "type": "int" } } },
-  "recMistakes": "Practise your {count} open mistakes",
-  "@recMistakes": { "placeholders": { "count": { "type": "int" } } },
+  "recReview": "{count, plural, =1{Review 1 word that is due} other{Review {count} words that are due}}",
+  "@recReview": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recMistakes": "{count, plural, =1{Practise your 1 open mistake} other{Practise your {count} open mistakes}}",
+  "@recMistakes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "recRetry": "Try again to raise your score: {lesson}",
-  "@recRetry": { "placeholders": { "lesson": { "type": "String" } } },
+  "@recRetry": {
+    "placeholders": {
+      "lesson": {
+        "type": "String"
+      }
+    }
+  },
   "recWeakSkill": "Practise {skill}: your recent answers show it needs work",
-  "@recWeakSkill": { "placeholders": { "skill": { "type": "String" } } },
+  "@recWeakSkill": {
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      }
+    }
+  },
   "recListening": "Practise listening",
   "skillVocabulary": "Vocabulary",
   "skillGrammar": "Grammar",
@@ -107,12 +187,30 @@
   "startPractice": "Start practice",
   "practiceHeading": "Practice",
   "assessmentHeading": "Assessment: score {percent}% to complete the lesson",
-  "@assessmentHeading": { "placeholders": { "percent": { "type": "int" } } },
+  "@assessmentHeading": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "scoreResult": "Score: {percent}%",
-  "@scoreResult": { "placeholders": { "percent": { "type": "int" } } },
+  "@scoreResult": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "lessonPassed": "Lesson completed. Its words are in your review cards.",
   "lessonNotPassed": "You need {percent}% to complete this lesson. Review it and try again.",
-  "@lessonNotPassed": { "placeholders": { "percent": { "type": "int" } } },
+  "@lessonNotPassed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "dailyChallenge": "Daily challenge",
   "flashcardsTitle": "Vocabulary flashcards",
   "practiceQuiz": "Revision quiz",
@@ -125,7 +223,16 @@
   "listeningHint": "Play the sentence, then type what you hear.",
   "typeWhatYouHear": "Type what you hear",
   "wordsMatched": "{matched} of {expected} words matched",
-  "@wordsMatched": { "placeholders": { "matched": { "type": "int" }, "expected": { "type": "int" } } },
+  "@wordsMatched": {
+    "placeholders": {
+      "matched": {
+        "type": "int"
+      },
+      "expected": {
+        "type": "int"
+      }
+    }
+  },
   "wordMissing": "missing",
   "wordExtra": "extra",
   "comparisonLegend": "Underlined words are missing. Crossed-out words are extra.",
@@ -136,7 +243,13 @@
   "startSpeaking": "Start speaking",
   "stopListening": "Stop",
   "youSaid": "Recognized: {text}",
-  "@youSaid": { "placeholders": { "text": { "type": "String" } } },
+  "@youSaid": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
   "nextSentence": "Next sentence",
   "recognitionUnavailable": "Speech recognition is not available. Allow microphone access and check that your phone has a speech recognition service.",
   "recognitionNotice": "Your phone's speech service turns speech into text and may use the internet. This compares words only. It does not score pronunciation. The app does not save audio.",
@@ -155,28 +268,91 @@
   "loadMore": "Load more",
   "favorite": "Favorite",
   "synonyms": "Synonyms: {words}",
-  "@synonyms": { "placeholders": { "words": { "type": "String" } } },
+  "@synonyms": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
   "antonyms": "Antonyms: {words}",
-  "@antonyms": { "placeholders": { "words": { "type": "String" } } },
+  "@antonyms": {
+    "placeholders": {
+      "words": {
+        "type": "String"
+      }
+    }
+  },
   "wordMastered": "Mastered",
   "wordInReview": "In your review cards",
-  "addToReview": "Add to review",
+  "addToReview": "Add to my flashcards",
   "myNote": "My note",
   "saveNote": "Save note",
-  "weekStudy": "Last 7 days: {minutes} minutes",
-  "@weekStudy": { "placeholders": { "minutes": { "type": "int" } } },
+  "weekStudy": "Last 7 days: {minutes, plural, =1{1 minute} other{{minutes} minutes}}",
+  "@weekStudy": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
   "statistics": "Statistics",
   "statLessons": "Lessons completed at this level: {done} of {total}",
-  "@statLessons": { "placeholders": { "done": { "type": "int" }, "total": { "type": "int" } } },
+  "@statLessons": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "statWords": "Words in review: {inReview}, mastered: {mastered}",
-  "@statWords": { "placeholders": { "inReview": { "type": "int" }, "mastered": { "type": "int" } } },
+  "@statWords": {
+    "placeholders": {
+      "inReview": {
+        "type": "int"
+      },
+      "mastered": {
+        "type": "int"
+      }
+    }
+  },
   "statNoReviews": "No vocabulary reviews yet.",
-  "statRetention": "Remembered in {percent}% of {reviews} reviews",
-  "@statRetention": { "placeholders": { "percent": { "type": "int" }, "reviews": { "type": "int" } } },
+  "statRetention": "Remembered in {percent}% of {reviews, plural, =1{1 review} other{{reviews} reviews}}",
+  "@statRetention": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "reviews": {
+        "type": "int"
+      }
+    }
+  },
   "statMistakes": "Open mistakes: {count}",
-  "@statMistakes": { "placeholders": { "count": { "type": "int" } } },
-  "statSkill": "{skill}: {percent}% correct ({total} recent answers)",
-  "@statSkill": { "placeholders": { "skill": { "type": "String" }, "percent": { "type": "int" }, "total": { "type": "int" } } },
+  "@statMistakes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statSkill": "{skill}: {percent}% correct ({total, plural, =1{1 recent answer} other{{total} recent answers}})",
+  "@statSkill": {
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "achievementsTitle": "Achievements",
   "badgeFirstLesson": "First lesson completed",
   "badgeFiveLessons": "Five lessons completed",
@@ -186,10 +362,403 @@
   "badgeMistakes5": "Resolved 5 mistakes",
   "goalsTitle": "Learning goals",
   "editGoals": "Edit goals",
+  "statusDone": "Completed",
+  "statusNotDone": "Not completed",
+  "restoreFromBackup": "Restore a backup",
+  "backupUnknownContent": "This backup uses lessons that this version of the app does not have. Update the app, then try again. Nothing was changed.",
+  "aboutTitle": "About",
+  "aboutTagline": "Offline English lessons with Bangla explanations. Your learning data stays on your phone.",
+  "aboutDeveloper": "Developer",
+  "aboutRole": "Software Engineer",
+  "aboutContact": "Feedback and support",
+  "aboutFeedback": "Are you facing a problem, or do you have an idea to improve the app? Please feel free to email me. Your feedback is always welcome.",
+  "aboutEmail": "Email",
+  "aboutTapToCopy": "Tap the email address to copy it",
+  "aboutVersion": "Version {version} (build {build})",
+  "@aboutVersion": {"placeholders": {"version": {"type": "String"}, "build": {"type": "int"}}},
+  "aboutCopied": "{label} copied",
+  "@aboutCopied": {"placeholders": {"label": {"type": "String"}}},
+  "searchOnline": "Search “{term}” online",
+  "@searchOnline": {"placeholders": {"term": {"type": "String"}}},
+  "searchingOnline": "Searching online for “{term}”…",
+  "@searchingOnline": {"placeholders": {"term": {"type": "String"}}},
+  "onlineResultTitle": "Online result",
+  "lookupOffline": "“{term}” is not in the app. Connect to the internet for a deeper search.",
+  "@lookupOffline": {"placeholders": {"term": {"type": "String"}}},
+  "lookupNotFound": "No meaning was found online for “{term}”. Check the spelling, or search more.",
+  "@lookupNotFound": {"placeholders": {"term": {"type": "String"}}},
+  "lookupUnavailable": "The online dictionary is not answering, or today's free limit is used up.",
+  "lookupTranslationOnly": "Only a translation was found, with no dictionary entry. Check the spelling.",
+  "lookupSources": "English: Free Dictionary API (Wiktionary, CC BY-SA). Translation: MyMemory, a machine translation that can be wrong.",
+  "searchMore": "Search more on:",
+  "geminiCopied": "Question copied. Paste it into Gemini.",
+  "linkFailed": "Could not open the browser.",
+  "foundInOtherLevel": "This word is in another level. Tap the selected level to clear the filter.",
+  "lookupPartial": "Part of the search failed, so this result is incomplete.",
+  "clearChat": "Clear chat",
+  "clearChatTitle": "Clear this chat?",
+  "clearChatMessage": "All messages on this screen will be removed. Your lessons and progress are not affected.",
+  "clearChatAction": "Clear",
+  "videosTitle": "Video lessons",
+  "videosEmptyTitle": "No videos yet",
+  "videosEmptyMessage": "No lessons have been added to the app yet. You can search YouTube for English lessons at your level. These results are chosen by YouTube and are not checked by this app.",
+  "videosNotice": "Videos play from YouTube and need the internet. YouTube may show ads.",
+  "videoHelp": "If the video does not appear, check your internet connection and reload. Some videos can only be watched on YouTube.",
+  "videoReload": "Reload video",
+  "openInYouTube": "Open in YouTube",
+  "openYouTube": "Open YouTube",
   "privacyTitle": "Privacy and data",
-  "privacyText": "Your learning data is stored on this phone. FluentPath has no account or server. Android's device backup may copy app data to your Google account. Your phone's speech services follow their own privacy terms.",
+  "privacyText": "Your learning data is stored on this phone. FluentPath has no account or server. When you search for a word that is not in the app, that word is sent to the Free Dictionary API and MyMemory translation services. If you open YouTube, Google, ChatGPT or Gemini, your search goes to that service. Your learning data is not sent. Android's automatic backup is turned off. A backup file that you save yourself is not encrypted, so keep it somewhere safe. A voice recording is temporary and is deleted when you leave the screen. Your phone's speech services may use the internet and follow their own privacy terms. A video lesson plays in YouTube's player. When you open one, YouTube receives information about your device and viewing, may use cookies and may show ads, under Google's privacy policy.",
+  "discardWritingTitle": "Leave without saving?",
+  "discardWritingMessage": "Your writing has not been saved. It will be lost.",
+  "discardWritingAction": "Leave",
+  "keepWritingAction": "Keep writing",
   "deleteHistory": "Delete learning history",
   "deleteHistoryMessage": "Progress, answers, mistakes, review cards, speaking history, streaks and XP will be permanently deleted. Your profile is kept.",
   "deleteProfile": "Delete profile",
-  "deleteProfileMessage": "Your profile and all learning data will be permanently deleted."
+  "deleteProfileMessage": "Your profile and all learning data will be permanently deleted.",
+  "readingTitle": "Reading",
+  "readingIntro": "Read the passage, tap any word to look it up, then answer the questions.",
+  "tapWordHint": "Tap a word for its meaning. A word that is not in the app is searched online.",
+  "wordNotInDictionary": "This word is not in the app's vocabulary.",
+  "answerQuestions": "Answer questions",
+  "markAsRead": "Mark as finished",
+  "showPassage": "Show the passage",
+  "passageCompleted": "You understood this passage.",
+  "passageTryAgain": "Score {percent}% or more to complete it.",
+  "@passageTryAgain": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "transcript": "Transcript",
+  "stopAudio": "Stop audio",
+  "listeningLabTitle": "Listening Lab",
+  "listeningLabIntro": "Listen first without reading. Audio uses your phone's English voice.",
+  "listenFirst": "Play the audio as many times as you need.",
+  "recordingNumber": "{level} · Recording {number}",
+  "@recordingNumber": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      },
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "questionCount": "{count} questions",
+  "@questionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dictationTitle": "Dictation",
+  "writingTitle": "Writing Studio",
+  "writingGoalTitle": "Weekly writing goal",
+  "writingGoalProgress": "{words} of {goal} words this week. Tap to change.",
+  "@writingGoalProgress": {
+    "placeholders": {
+      "words": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "wordsPerWeek": "{count} words a week",
+  "@wordsPerWeek": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "freeWriting": "Free writing",
+  "writingPromptsTitle": "Writing tasks",
+  "writingHistoryTitle": "My writing",
+  "deleteWritingTitle": "Delete this writing?",
+  "deleteWritingMessage": "This cannot be undone.",
+  "minimumWords": "at least {count} words",
+  "@minimumWords": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "kindSentence": "Sentences",
+  "kindParagraph": "Paragraph",
+  "kindStory": "Story",
+  "kindEmail": "Email",
+  "kindProfessional": "Professional",
+  "yourWriting": "Write in English",
+  "wordsWritten": "{count, plural, =1{1 word} other{{count} words}}",
+  "@wordsWritten": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordsOfMinimum": "{count, plural, =1{1 word} other{{count} words}} (aim for {minimum})",
+  "@wordsOfMinimum": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "minimum": {
+        "type": "int"
+      }
+    }
+  },
+  "checkWriting": "Check my writing",
+  "writingSaved": "Your writing was saved.",
+  "selfCheck": "Check it yourself",
+  "modelAnswer": "Sample answer",
+  "modelAnswerLocked": "Write at least {count} words to see a sample answer.",
+  "@modelAnswerLocked": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noIssuesFound": "No common mistakes found",
+  "issuesFound": "{count, plural, =1{1 possible issue} other{{count} possible issues}}",
+  "@issuesFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkerLimits": "This basic offline check knows only some common mistakes. It can miss errors and can be wrong.",
+  "suggestionLine": "“{original}” → “{suggestion}”",
+  "@suggestionLine": {
+    "placeholders": {
+      "original": {
+        "type": "String"
+      },
+      "suggestion": {
+        "type": "String"
+      }
+    }
+  },
+  "applySuggestions": "Apply all suggestions",
+  "conversationTitle": "Conversation Practice",
+  "careerTitle": "Career English",
+  "scenarioIntro": "These are scripted role-plays. The app does not judge what you mean: compare your reply with the sample answers.",
+  "aboveYourLevel": "above your level",
+  "categoryDaily": "Everyday",
+  "categorySelfIntroduction": "Self-introduction",
+  "categoryHrInterview": "Interview",
+  "categoryOffice": "Office",
+  "categoryMeeting": "Team meeting",
+  "categoryProject": "Project explanation",
+  "categoryPresentation": "Presentation",
+  "categoryClient": "Client communication",
+  "yourReply": "Your reply in English",
+  "speakYourReply": "Speak your reply",
+  "compareReply": "Compare with sample answers",
+  "sampleAnswers": "Sample answers",
+  "tryPhrases": "Useful phrases to try: {phrases}",
+  "@tryPhrases": {
+    "placeholders": {
+      "phrases": {
+        "type": "String"
+      }
+    }
+  },
+  "phrasesUsed": "You used useful phrases: {phrases}",
+  "@phrasesUsed": {
+    "placeholders": {
+      "phrases": {
+        "type": "String"
+      }
+    }
+  },
+  "scenarioDone": "Practise it again until your replies come easily.",
+  "tutorBadge": "Study helper (rules, not AI)",
+  "tutorExplanation": "It checks common mistakes, looks up words, explains lesson grammar and asks practice questions. A word that is not in the lessons is searched online. It cannot chat freely or translate sentences.",
+  "toolCorrect": "Correct",
+  "toolMeaning": "Meaning",
+  "toolExamples": "Examples",
+  "toolQuiz": "Quiz me",
+  "hintCorrect": "Type an English sentence",
+  "hintMeaning": "One word, English or Bangla",
+  "hintGrammar": "A topic, e.g. past simple",
+  "hintExamples": "An English word",
+  "hintQuiz": "Press send for a question",
+  "send": "Send",
+  "recordYourself": "Record yourself",
+  "stopRecording": "Stop recording",
+  "playRecording": "Play my recording",
+  "deleteRecording": "Delete recording",
+  "recordingUnavailable": "Recording is not available. Check the microphone permission.",
+  "levelTestTitle": "Level test",
+  "takeLevelTest": "Take the test to reach {level}",
+  "@takeLevelTest": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "levelTestIntro": "{count} questions from your whole level. Score {percent}% to move up. Answers are not shown during the test.",
+  "@levelTestIntro": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "levelTestLocked": "Complete every lesson in your level with a high average first.",
+  "levelTestPassed": "Well done. You have moved up to {level}.",
+  "@levelTestPassed": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "levelTestFailed": "You need {percent}%. Review your mistakes and try again.",
+  "@levelTestFailed": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "weeklyTitle": "Weekly assessment",
+  "weeklyIntro": "{count} mixed questions from lessons you have completed.",
+  "@weeklyIntro": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "weeklyDone": "Your missed questions are in the mistake notebook.",
+  "weeklyGoalDays": "{days} of {goal} study days this week",
+  "@weeklyGoalDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "startAssessment": "Start",
+  "challengesDone": "{done} of {total} parts done today",
+  "@challengesDone": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeVocabulary": "Vocabulary: review flashcards",
+  "challengeGrammar": "Grammar and quiz: answer questions",
+  "challengeListening": "Listening: dictation",
+  "challengeSpeaking": "Speaking: say sentences aloud",
+  "challengeWriting": "Writing: save a piece of writing",
+  "sectionReview": "Review and test",
+  "sectionInput": "Read and listen",
+  "sectionOutput": "Speak and write",
+  "remindersTitle": "Reminders",
+  "remindersEnable": "Daily study reminders",
+  "reminderTime": "Reminder time",
+  "reminderCategories": "What to remind me about",
+  "reminderLesson": "Daily lesson",
+  "reminderVocabulary": "Vocabulary revision",
+  "reminderGoal": "Learning goal",
+  "reminderStreak": "Keep your streak",
+  "reminderLessonBody": "A short lesson today keeps you moving.",
+  "reminderVocabularyBody": "Review your words before you forget them.",
+  "reminderGoalBody": "Have you reached today's study goal?",
+  "reminderChallengeBody": "Today's challenge is waiting.",
+  "reminderStreakBody": "Study today to keep your streak.",
+  "quietHours": "Quiet hours",
+  "quietHoursEnable": "No reminders during quiet hours",
+  "quietFrom": "From",
+  "quietTo": "Until",
+  "remindersNote": "To save battery, Android may deliver reminders a little late. Each chosen reminder repeats daily, whether or not you have studied.",
+  "notificationsDenied": "Notifications are not allowed. Turn them on in your phone's settings.",
+  "backupTitle": "Backup and restore",
+  "backupExplanation": "Save your profile and learning history to a file, and bring it back later or on another phone.",
+  "backupExport": "Save a backup",
+  "backupImport": "Restore from a backup",
+  "backupPrivacy": "The backup file is not encrypted. It includes your name, answers and writing, so keep it somewhere safe. Voice recordings, reminders and display settings are not included.",
+  "backupSaved": "Backup saved.",
+  "backupFailed": "The backup could not be completed. Your data has not changed.",
+  "backupNotABackup": "This is not a FluentPath backup file. Your data has not changed.",
+  "backupTooNew": "This backup was made by a newer version of the app. Update the app first.",
+  "backupDamaged": "This backup is damaged and was not restored. Your data has not changed.",
+  "restoreConfirmTitle": "Replace your current data?",
+  "restoreConfirmMessage": "Backup of {names} from {date}. Completed lessons: {lessons}. Words in review: {words}. All data now in the app will be replaced. This cannot be undone.",
+  "@restoreConfirmMessage": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "lessons": {
+        "type": "int"
+      },
+      "words": {
+        "type": "int"
+      }
+    }
+  },
+  "restoreAction": "Replace and restore",
+  "restoreDone": "Your backup was restored.",
+  "lessonsCompletedOf": "{done} of {total} lessons completed",
+  "@lessonsCompletedOf": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "newsTitle": "News reading",
+  "newsIntro": "Read real news in English. Tap any word to see its Bangla meaning and how to use it in a sentence.",
+  "newsNotice": "News is loaded from each publisher's own website and needs the internet. The articles belong to their publishers.",
+  "newsBangladesh": "Bangladesh",
+  "newsInternational": "International",
+  "newsOffline": "No internet connection. Connect and try again.",
+  "newsLoadFailed": "{source} did not answer. Try again, or choose another source.",
+  "@newsLoadFailed": {"placeholders": {"source": {"type": "String"}}},
+  "newsRefresh": "Refresh",
+  "newsOpenOriginal": "Open the original article",
+  "newsShortText": "Only the short text from the news feed could be loaded. Open the original for the whole story.",
+  "newsTapHint": "Tap a word to see its Bangla meaning.",
+  "newsFrom": "From {source}",
+  "@newsFrom": {"placeholders": {"source": {"type": "String"}}},
+  "usageTitle": "How to use it in a sentence",
+  "usageSourceNote": "Example sentences: Tatoeba (CC BY 2.0 FR).",
+  "sentenceInArticle": "The sentence in this article",
+  "translateSentence": "Show Bangla translation",
+  "sentenceTranslationNote": "Machine translation, so it can be wrong.",
+  "sentenceTranslationFailed": "The translation is not available now. Try again later.",
+  "moreOnline": "More meanings and examples online",
+  "actionClose": "Close"
 }

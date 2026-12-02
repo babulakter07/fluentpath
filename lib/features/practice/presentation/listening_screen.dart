@@ -1,4 +1,5 @@
 import 'package:fluentpath/core/design_system/design_system.dart';
+import 'package:fluentpath/core/speech/speech_output.dart';
 import 'package:fluentpath/features/content/domain/content_types.dart';
 import 'package:fluentpath/features/content/presentation/content_widgets.dart';
 import 'package:fluentpath/features/practice/presentation/practice_material.dart';
@@ -20,6 +21,7 @@ class ListeningScreen extends ConsumerStatefulWidget {
 
 class _ListeningScreenState extends ConsumerState<ListeningScreen> {
   late final StudyTracker _tracker;
+  late final SpeechOutput _speech;
   final TextEditingController _answer = TextEditingController();
   TranscriptComparison? _result;
   int _index = 0;
@@ -28,11 +30,13 @@ class _ListeningScreenState extends ConsumerState<ListeningScreen> {
   void initState() {
     super.initState();
     _tracker = StudyTracker(ref, 'listening');
+    _speech = ref.read(speechOutputProvider);
   }
 
   @override
   void dispose() {
-    _tracker.finish();
+    _speech.stop();
+    _tracker.close();
     _answer.dispose();
     super.dispose();
   }
@@ -104,11 +108,14 @@ class _ListeningScreenState extends ConsumerState<ListeningScreen> {
           AppButton(
             label: l10n.actionContinue,
             expand: true,
-            onPressed: () => setState(() {
-              _index++;
-              _result = null;
-              _answer.clear();
-            }),
+            onPressed: () {
+              setState(() {
+                _index++;
+                _result = null;
+                _answer.clear();
+              });
+              if (_index >= sentences.length) _tracker.finish();
+            },
           ),
         ] else
           AppButton(

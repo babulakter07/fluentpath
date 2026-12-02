@@ -40,7 +40,7 @@ class _RevisionQuizState extends ConsumerState<RevisionQuizScreen> {
 
   @override
   void dispose() {
-    _tracker.finish();
+    _tracker.close();
     super.dispose();
   }
 
@@ -79,12 +79,6 @@ class _RevisionQuizState extends ConsumerState<RevisionQuizScreen> {
   }
 
   Future<void> _finish(QuizSession session) async {
-    final profile = await ref.read(currentProfileProvider.future);
-    if (widget.source == RevisionSource.dailyChallenge) {
-      await ref
-          .read(activityRepositoryProvider)
-          .completeChallenge(profile.id, 'quiz');
-    }
     await _tracker.finish();
     if (!mounted) return;
     ref.read(learnerDataRevisionProvider.notifier).bump();

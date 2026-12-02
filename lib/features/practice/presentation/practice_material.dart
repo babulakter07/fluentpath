@@ -19,14 +19,9 @@ const int practiceSetSize = 5;
 Future<List<LessonDetail>> _lessonsAt(
   ContentRepository content,
   String levelCode,
-) async {
-  final result = <LessonDetail>[];
-  for (final summary in await content.lessonsForLevel(levelCode)) {
-    final detail = await content.lesson(summary.id);
-    if (detail != null) result.add(detail);
-  }
-  return result;
-}
+) async => content.lessonsByIds([
+  for (final summary in await content.lessonsForLevel(levelCode)) summary.id,
+]);
 
 /// Example sentences for listening and speaking, from the learner's level,
 /// topped up from lower levels. A new random set each time it is read.
@@ -65,10 +60,10 @@ final revisionQuizProvider = FutureProvider.autoDispose<List<ExerciseRef>>((
       .watch(progressRepositoryProvider)
       .lessonProgress(profile.id);
   final refs = <ExerciseRef>[];
-  for (final item in progress) {
-    if (item.status != LessonStatus.completed) continue;
-    final lesson = await content.lesson(item.lessonId);
-    if (lesson == null) continue;
+  for (final lesson in await content.lessonsByIds([
+    for (final item in progress)
+      if (item.status == LessonStatus.completed) item.lessonId,
+  ])) {
     for (final exercise in [...lesson.practice, ...lesson.assessment]) {
       // Reading questions need their passage, which this quiz does not show.
       if (exercise.skill != Skill.reading) {

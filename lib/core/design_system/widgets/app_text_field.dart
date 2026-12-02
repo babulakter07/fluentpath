@@ -1,4 +1,4 @@
-import 'package:flutter/services.dart';
+import 'package:fluentpath/core/design_system/widgets/code_point_limit.dart';
 import 'package:material_ui/material_ui.dart';
 
 class AppTextField extends StatelessWidget {
@@ -33,8 +33,13 @@ class AppTextField extends StatelessWidget {
       onChanged: onChanged,
       keyboardType: keyboardType,
       textInputAction: textInputAction,
-      maxLength: maxLength,
-      maxLengthEnforcement: MaxLengthEnforcement.enforced,
+      inputFormatters: [
+        if (maxLength case final max?) CodePointLimitFormatter(max),
+      ],
+      buildCounter: switch ((maxLength, controller)) {
+        (final max?, final controller?) => codePointCounter(controller, max),
+        _ => null,
+      },
       maxLines: maxLines,
       decoration: InputDecoration(labelText: label, hintText: hint),
     );

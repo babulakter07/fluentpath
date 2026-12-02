@@ -1,32 +1,444 @@
 {
   "formatVersion": 1,
   "packId": "starter-a2",
-  "contentVersion": 1,
+  "contentVersion": 3,
   "levelCode": "A2",
   "grammarTopics": [
     {
       "id": "a2-past-simple",
       "title": { "en": "Past Simple", "bn": "Past Simple (সাধারণ অতীত কাল)" },
       "summary": { "en": "Use the past simple for finished actions in the past.", "bn": "অতীতে শেষ হয়ে যাওয়া কাজ বোঝাতে past simple ব্যবহার করুন।" }
+    },
+    {
+      "id": "a2-past-continuous",
+      "title": { "en": "Past Continuous and Past Simple", "bn": "Past Continuous ও Past Simple" },
+      "summary": { "en": "Describe an action in progress and an event that happened during it.", "bn": "চলমান একটি কাজ এবং তার মাঝে ঘটা ঘটনা বর্ণনা করুন।" }
+    },
+    {
+      "id": "a2-comparison",
+      "title": { "en": "Comparatives and Superlatives", "bn": "Comparative ও Superlative" },
+      "summary": { "en": "Compare things and actions with adjectives and adverbs.", "bn": "Adjective ও adverb দিয়ে জিনিস ও কাজের তুলনা করুন।" }
+    },
+    {
+      "id": "a2-quantifiers",
+      "title": { "en": "Countable and Uncountable Nouns", "bn": "Countable ও Uncountable Noun" },
+      "summary": { "en": "Use quantifiers with nouns and join ideas with conjunctions.", "bn": "Noun-এর সাথে quantifier ব্যবহার করুন এবং conjunction দিয়ে ভাব যুক্ত করুন।" }
+    },
+    {
+      "id": "a2-future-forms",
+      "title": { "en": "Talking About the Future", "bn": "ভবিষ্যতের কথা বলা" },
+      "summary": { "en": "Use going to, will and the present continuous for the future.", "bn": "ভবিষ্যৎ বোঝাতে going to, will ও present continuous ব্যবহার করুন।" }
+    },
+    {
+      "id": "a2-modal-verbs",
+      "title": { "en": "Modal Verbs", "bn": "Modal Verb" },
+      "summary": { "en": "Use can, could, should, must and have to for ability, advice and rules.", "bn": "সক্ষমতা, পরামর্শ ও নিয়ম বোঝাতে can, could, should, must ও have to ব্যবহার করুন।" }
     }
   ],
   "vocabulary": [
     {
-      "id": "a2-yesterday", "word": "yesterday", "partOfSpeech": "adverb", "ipa": "ˈjestərdeɪ",
-      "definitionEn": "On the day before today.", "meaningBn": "গতকাল", "category": "time",
-      "examples": [ { "en": "I was busy yesterday.", "bn": "আমি গতকাল ব্যস্ত ছিলাম।" } ]
+      "id": "a2-yesterday",
+      "word": "yesterday",
+      "partOfSpeech": "adverb",
+      "ipa": "ˈjestərdeɪ",
+      "definitionEn": "On the day before today.",
+      "meaningBn": "গতকাল",
+      "category": "time",
+      "examples": [{"en": "I was busy yesterday.", "bn": "আমি গতকাল ব্যস্ত ছিলাম।"}]
     },
     {
-      "id": "a2-arrive", "word": "arrive", "partOfSpeech": "verb", "ipa": "əˈraɪv",
-      "definitionEn": "To get to a place.", "meaningBn": "পৌঁছানো", "category": "travel",
-      "synonyms": ["reach"], "antonyms": ["leave", "depart"],
-      "examples": [ { "en": "The train arrived at noon.", "bn": "ট্রেনটি দুপুর বারোটায় পৌঁছেছিল।" } ]
+      "id": "a2-arrive",
+      "word": "arrive",
+      "partOfSpeech": "verb",
+      "ipa": "əˈraɪv",
+      "definitionEn": "To get to a place.",
+      "meaningBn": "পৌঁছানো",
+      "category": "travel",
+      "synonyms": ["reach"],
+      "antonyms": ["leave", "depart"],
+      "examples": [{"en": "The train arrived at noon.", "bn": "ট্রেনটি দুপুর বারোটায় পৌঁছেছিল।"}]
     },
     {
-      "id": "a2-tired", "word": "tired", "partOfSpeech": "adjective", "ipa": "ˈtaɪərd",
-      "definitionEn": "Needing rest or sleep.", "meaningBn": "ক্লান্ত", "category": "feelings",
-      "synonyms": ["exhausted"], "antonyms": ["energetic"],
-      "examples": [ { "en": "We were tired after the journey.", "bn": "যাত্রার পর আমরা ক্লান্ত ছিলাম।" } ]
+      "id": "a2-tired",
+      "word": "tired",
+      "partOfSpeech": "adjective",
+      "ipa": "ˈtaɪərd",
+      "definitionEn": "Needing rest or sleep.",
+      "meaningBn": "ক্লান্ত",
+      "category": "feelings",
+      "synonyms": ["exhausted"],
+      "antonyms": ["energetic"],
+      "examples": [{"en": "We were tired after the journey.", "bn": "যাত্রার পর আমরা ক্লান্ত ছিলাম।"}]
+    },
+    {
+      "id": "a2-suddenly",
+      "word": "suddenly",
+      "partOfSpeech": "adverb",
+      "ipa": "ˈsʌdənli",
+      "definitionEn": "Quickly and without any warning.",
+      "meaningBn": "হঠাৎ",
+      "category": "stories",
+      "antonyms": ["gradually"],
+      "examples": [{"en": "Suddenly, the lights went out.", "bn": "হঠাৎ বাতি নিভে গেল।"}]
+    },
+    {
+      "id": "a2-happen",
+      "word": "happen",
+      "partOfSpeech": "verb",
+      "ipa": "ˈhæpən",
+      "definitionEn": "To take place, often without being planned.",
+      "meaningBn": "ঘটা",
+      "category": "stories",
+      "synonyms": ["occur"],
+      "examples": [{"en": "What happened last night?", "bn": "গত রাতে কী ঘটেছিল?"}]
+    },
+    {
+      "id": "a2-while",
+      "word": "while",
+      "partOfSpeech": "conjunction",
+      "ipa": "waɪl",
+      "definitionEn": "During the time that something else is happening.",
+      "meaningBn": "যখন, ...করার সময়",
+      "category": "time",
+      "examples": [{"en": "I listened to music while I was cooking.", "bn": "রান্না করার সময় আমি গান শুনছিলাম।"}]
+    },
+    {
+      "id": "a2-notice",
+      "word": "notice",
+      "partOfSpeech": "verb",
+      "ipa": "ˈnoʊtɪs",
+      "definitionEn": "To see or become aware of something.",
+      "meaningBn": "খেয়াল করা, লক্ষ করা",
+      "category": "stories",
+      "examples": [{"en": "I noticed a small cat under the car.", "bn": "আমি গাড়ির নিচে একটি ছোট বিড়াল লক্ষ করলাম।"}]
+    },
+    {
+      "id": "a2-storm",
+      "word": "storm",
+      "partOfSpeech": "noun",
+      "ipa": "stɔːrm",
+      "definitionEn": "Bad weather with strong wind and often heavy rain.",
+      "meaningBn": "ঝড়",
+      "category": "weather",
+      "examples": [{"en": "The storm started in the evening.", "bn": "সন্ধ্যায় ঝড় শুরু হয়েছিল।"}]
+    },
+    {
+      "id": "a2-neighbor",
+      "word": "neighbor",
+      "partOfSpeech": "noun",
+      "ipa": "ˈneɪbər",
+      "definitionEn": "A person who lives near you.",
+      "meaningBn": "প্রতিবেশী",
+      "category": "people",
+      "examples": [{"en": "Our neighbor helped us carry the boxes.", "bn": "আমাদের প্রতিবেশী আমাদের বাক্সগুলো বহন করতে সাহায্য করেছিলেন।"}]
+    },
+    {
+      "id": "a2-shout",
+      "word": "shout",
+      "partOfSpeech": "verb",
+      "ipa": "ʃaʊt",
+      "definitionEn": "To say something in a very loud voice.",
+      "meaningBn": "চিৎকার করা",
+      "category": "actions",
+      "synonyms": ["yell"],
+      "antonyms": ["whisper"],
+      "examples": [{"en": "He shouted my name across the street.", "bn": "সে রাস্তার ওপার থেকে চিৎকার করে আমার নাম ধরে ডাকল।"}]
+    },
+    {
+      "id": "a2-cheap",
+      "word": "cheap",
+      "partOfSpeech": "adjective",
+      "ipa": "tʃiːp",
+      "definitionEn": "Not costing much money.",
+      "meaningBn": "সস্তা",
+      "category": "shopping",
+      "synonyms": ["inexpensive"],
+      "antonyms": ["expensive"],
+      "examples": [{"en": "This bag is cheap.", "bn": "এই ব্যাগটি সস্তা।"}]
+    },
+    {
+      "id": "a2-expensive",
+      "word": "expensive",
+      "partOfSpeech": "adjective",
+      "ipa": "ɪkˈspensɪv",
+      "definitionEn": "Costing a lot of money.",
+      "meaningBn": "দামি",
+      "category": "shopping",
+      "antonyms": ["cheap", "inexpensive"],
+      "examples": [{"en": "That phone is too expensive for me.", "bn": "ওই ফোনটি আমার জন্য খুব বেশি দামি।"}]
+    },
+    {
+      "id": "a2-comfortable",
+      "word": "comfortable",
+      "partOfSpeech": "adjective",
+      "ipa": "ˈkʌmftərbəl",
+      "definitionEn": "Pleasant to use, wear or sit in, without any pain.",
+      "meaningBn": "আরামদায়ক",
+      "category": "descriptions",
+      "antonyms": ["uncomfortable"],
+      "examples": [{"en": "These shoes are very comfortable.", "bn": "এই জুতাগুলো খুব আরামদায়ক।"}]
+    },
+    {
+      "id": "a2-quality",
+      "word": "quality",
+      "partOfSpeech": "noun",
+      "ipa": "ˈkwɑːləti",
+      "definitionEn": "How good or bad something is.",
+      "meaningBn": "গুণমান, মান",
+      "category": "shopping",
+      "examples": [{"en": "The quality of this cloth is very good.", "bn": "এই কাপড়ের মান খুব ভালো।"}]
+    },
+    {
+      "id": "a2-crowded",
+      "word": "crowded",
+      "partOfSpeech": "adjective",
+      "ipa": "ˈkraʊdɪd",
+      "definitionEn": "Full of people.",
+      "meaningBn": "ভিড়ে ঠাসা",
+      "category": "places",
+      "antonyms": ["empty"],
+      "examples": [{"en": "The market is crowded on Fridays.", "bn": "শুক্রবারে বাজারে খুব ভিড় থাকে।"}]
+    },
+    {
+      "id": "a2-fresh",
+      "word": "fresh",
+      "partOfSpeech": "adjective",
+      "ipa": "freʃ",
+      "definitionEn": "Recently picked or made, and not old.",
+      "meaningBn": "টাটকা, তাজা",
+      "category": "food",
+      "antonyms": ["stale"],
+      "examples": [{"en": "We buy fresh vegetables every morning.", "bn": "আমরা প্রতিদিন সকালে টাটকা সবজি কিনি।"}]
+    },
+    {
+      "id": "a2-choose",
+      "word": "choose",
+      "partOfSpeech": "verb",
+      "ipa": "tʃuːz",
+      "definitionEn": "To decide which thing or person you want.",
+      "meaningBn": "বেছে নেওয়া, পছন্দ করে নেওয়া",
+      "category": "shopping",
+      "synonyms": ["pick", "select"],
+      "examples": [{"en": "You can choose any color.", "bn": "আপনি যেকোনো রং বেছে নিতে পারেন।"}]
+    },
+    {
+      "id": "a2-ingredient",
+      "word": "ingredient",
+      "partOfSpeech": "noun",
+      "ipa": "ɪnˈɡriːdiənt",
+      "definitionEn": "One of the foods used to make a dish.",
+      "meaningBn": "রান্নার উপকরণ",
+      "category": "food",
+      "examples": [{"en": "Rice is the main ingredient in this dish.", "bn": "এই খাবারের প্রধান উপকরণ হলো চাল।"}]
+    },
+    {
+      "id": "a2-bottle",
+      "word": "bottle",
+      "partOfSpeech": "noun",
+      "ipa": "ˈbɑːtəl",
+      "definitionEn": "A container with a narrow top, used for liquids.",
+      "meaningBn": "বোতল",
+      "category": "food",
+      "examples": [{"en": "Please bring a bottle of water.", "bn": "অনুগ্রহ করে এক বোতল পানি আনুন।"}]
+    },
+    {
+      "id": "a2-enough",
+      "word": "enough",
+      "partOfSpeech": "determiner",
+      "ipa": "ɪˈnʌf",
+      "definitionEn": "As much or as many as you need.",
+      "meaningBn": "যথেষ্ট",
+      "category": "quantity",
+      "synonyms": ["sufficient"],
+      "examples": [{"en": "We have enough chairs for everyone.", "bn": "আমাদের কাছে সবার জন্য যথেষ্ট চেয়ার আছে।"}]
+    },
+    {
+      "id": "a2-advice",
+      "word": "advice",
+      "partOfSpeech": "noun",
+      "ipa": "ədˈvaɪs",
+      "definitionEn": "An opinion about what someone should do.",
+      "meaningBn": "পরামর্শ",
+      "category": "communication",
+      "examples": [{"en": "Can you give me some advice?", "bn": "আপনি কি আমাকে কিছু পরামর্শ দিতে পারেন?"}]
+    },
+    {
+      "id": "a2-luggage",
+      "word": "luggage",
+      "partOfSpeech": "noun",
+      "ipa": "ˈlʌɡɪdʒ",
+      "definitionEn": "The bags and suitcases you take when you travel.",
+      "meaningBn": "যাত্রার মালপত্র",
+      "category": "travel",
+      "synonyms": ["baggage"],
+      "examples": [{"en": "We do not have much luggage.", "bn": "আমাদের সাথে বেশি মালপত্র নেই।"}]
+    },
+    {
+      "id": "a2-recipe",
+      "word": "recipe",
+      "partOfSpeech": "noun",
+      "ipa": "ˈresəpi",
+      "definitionEn": "Instructions that tell you how to cook a dish.",
+      "meaningBn": "রান্নার প্রণালি, রেসিপি",
+      "category": "food",
+      "examples": [{"en": "My mother gave me a recipe for chicken soup.", "bn": "মা আমাকে চিকেন স্যুপের একটি রেসিপি দিয়েছেন।"}]
+    },
+    {
+      "id": "a2-groceries",
+      "word": "groceries",
+      "partOfSpeech": "noun",
+      "ipa": "ˈɡroʊsəriz",
+      "definitionEn": "Food and other things that you buy regularly for your home.",
+      "meaningBn": "মুদি সামগ্রী, বাজার-সদাই",
+      "category": "shopping",
+      "examples": [{"en": "I buy groceries every Saturday.", "bn": "আমি প্রতি শনিবার বাজার-সদাই করি।"}]
+    },
+    {
+      "id": "a2-plan",
+      "word": "plan",
+      "partOfSpeech": "noun",
+      "ipa": "plæn",
+      "definitionEn": "Something you have decided or arranged to do.",
+      "meaningBn": "পরিকল্পনা",
+      "category": "plans",
+      "examples": [{"en": "Do you have any plans for Friday?", "bn": "শুক্রবারের জন্য আপনার কোনো পরিকল্পনা আছে?"}]
+    },
+    {
+      "id": "a2-invite",
+      "word": "invite",
+      "partOfSpeech": "verb",
+      "ipa": "ɪnˈvaɪt",
+      "definitionEn": "To ask someone to come to an event.",
+      "meaningBn": "আমন্ত্রণ জানানো, দাওয়াত দেওয়া",
+      "category": "social",
+      "examples": [{"en": "We are going to invite our friends.", "bn": "আমরা আমাদের বন্ধুদের দাওয়াত দেব।"}]
+    },
+    {
+      "id": "a2-vacation",
+      "word": "vacation",
+      "partOfSpeech": "noun",
+      "ipa": "veɪˈkeɪʃən",
+      "definitionEn": "A period of time away from school or work for rest or travel.",
+      "meaningBn": "ছুটি, অবকাশ",
+      "category": "travel",
+      "examples": [{"en": "Where will you go on vacation?", "bn": "ছুটিতে আপনি কোথায় যাবেন?"}]
+    },
+    {
+      "id": "a2-ticket",
+      "word": "ticket",
+      "partOfSpeech": "noun",
+      "ipa": "ˈtɪkɪt",
+      "definitionEn": "A paper or digital record that lets you travel or enter a place.",
+      "meaningBn": "টিকিট",
+      "category": "travel",
+      "examples": [{"en": "I bought two train tickets.", "bn": "আমি দুটি ট্রেনের টিকিট কিনেছি।"}]
+    },
+    {
+      "id": "a2-pack",
+      "word": "pack",
+      "partOfSpeech": "verb",
+      "ipa": "pæk",
+      "definitionEn": "To put things into a bag or box, especially before a trip.",
+      "meaningBn": "ব্যাগ গোছানো",
+      "category": "travel",
+      "antonyms": ["unpack"],
+      "examples": [{"en": "I need to pack my bag tonight.", "bn": "আজ রাতে আমাকে ব্যাগ গোছাতে হবে।"}]
+    },
+    {
+      "id": "a2-probably",
+      "word": "probably",
+      "partOfSpeech": "adverb",
+      "ipa": "ˈprɑːbəbli",
+      "definitionEn": "Used to say that something is likely to be true or to happen.",
+      "meaningBn": "সম্ভবত",
+      "category": "plans",
+      "synonyms": ["likely"],
+      "examples": [{"en": "I will probably stay at home.", "bn": "আমি সম্ভবত বাড়িতেই থাকব।"}]
+    },
+    {
+      "id": "a2-forecast",
+      "word": "forecast",
+      "partOfSpeech": "noun",
+      "ipa": "ˈfɔːrkæst",
+      "definitionEn": "A statement about what will probably happen, especially with the weather.",
+      "meaningBn": "পূর্বাভাস",
+      "category": "weather",
+      "synonyms": ["prediction"],
+      "examples": [{"en": "The weather forecast says it will rain.", "bn": "আবহাওয়ার পূর্বাভাস বলছে, বৃষ্টি হবে।"}]
+    },
+    {
+      "id": "a2-allow",
+      "word": "allow",
+      "partOfSpeech": "verb",
+      "ipa": "əˈlaʊ",
+      "definitionEn": "To let someone do something.",
+      "meaningBn": "অনুমতি দেওয়া",
+      "category": "rules",
+      "synonyms": ["permit"],
+      "antonyms": ["forbid"],
+      "examples": [{"en": "The school does not allow phones in class.", "bn": "স্কুল ক্লাসে ফোন ব্যবহারের অনুমতি দেয় না।"}]
+    },
+    {
+      "id": "a2-rule",
+      "word": "rule",
+      "partOfSpeech": "noun",
+      "ipa": "ruːl",
+      "definitionEn": "A statement of what you can or must not do.",
+      "meaningBn": "নিয়ম",
+      "category": "rules",
+      "examples": [{"en": "Every club has some rules.", "bn": "প্রতিটি ক্লাবের কিছু নিয়ম আছে।"}]
+    },
+    {
+      "id": "a2-safe",
+      "word": "safe",
+      "partOfSpeech": "adjective",
+      "ipa": "seɪf",
+      "definitionEn": "Not in danger, or not likely to cause harm.",
+      "meaningBn": "নিরাপদ",
+      "category": "safety",
+      "antonyms": ["dangerous", "unsafe"],
+      "examples": [{"en": "Is this water safe to drink?", "bn": "এই পানি কি পান করার জন্য নিরাপদ?"}]
+    },
+    {
+      "id": "a2-permission",
+      "word": "permission",
+      "partOfSpeech": "noun",
+      "ipa": "pərˈmɪʃən",
+      "definitionEn": "The right to do something that someone gives you.",
+      "meaningBn": "অনুমতি",
+      "category": "rules",
+      "examples": [{"en": "You need permission to leave early.", "bn": "আগে চলে যেতে হলে আপনার অনুমতি লাগবে।"}]
+    },
+    {
+      "id": "a2-wear",
+      "word": "wear",
+      "partOfSpeech": "verb",
+      "ipa": "wer",
+      "definitionEn": "To have clothes or other things on your body.",
+      "meaningBn": "পরা, পরিধান করা",
+      "category": "daily life",
+      "examples": [{"en": "You should wear a helmet.", "bn": "আপনার হেলমেট পরা উচিত।"}]
+    },
+    {
+      "id": "a2-quiet",
+      "word": "quiet",
+      "partOfSpeech": "adjective",
+      "ipa": "ˈkwaɪət",
+      "definitionEn": "Making very little noise.",
+      "meaningBn": "শান্ত, নীরব",
+      "category": "descriptions",
+      "antonyms": ["noisy", "loud"],
+      "examples": [{"en": "Please be quiet in the library.", "bn": "অনুগ্রহ করে লাইব্রেরিতে চুপ থাকুন।"}]
+    },
+    {
+      "id": "a2-medicine",
+      "word": "medicine",
+      "partOfSpeech": "noun",
+      "ipa": "ˈmedəsən",
+      "definitionEn": "Something you take to treat an illness.",
+      "meaningBn": "ওষুধ",
+      "category": "health",
+      "examples": [{"en": "Take this medicine after dinner.", "bn": "রাতের খাবারের পর এই ওষুধটি খাবেন।"}]
     }
   ],
   "courses": [
@@ -47,7 +459,7 @@
               "grammarTopicId": "a2-past-simple",
               "vocabularyIds": ["a2-yesterday", "a2-arrive", "a2-tired"],
               "sections": [
-                { "kind": "explanation", "en": "Use the past simple for an action that finished at a past time. Regular verbs usually add -ed. Irregular verbs change in their own way, for example go and went. In questions and negatives, use \"did\" and the base verb.", "bn": "অতীতের কোনো সময়ে শেষ হওয়া কাজ বোঝাতে past simple ব্যবহার করুন। Regular verb-এ সাধারণত -ed যোগ হয়। Irregular verb নিজস্বভাবে বদলায়, যেমন go থেকে went। প্রশ্ন ও না-বাচক বাক্যে \"did\"-এর সাথে verb-এর মূল রূপ বসে।" },
+                { "kind": "explanation", "en": "Use the past simple for an action that finished at a past time. Regular verbs usually add -ed. Irregular verbs change in their own way, for example go and went. With most verbs, use \"did\" and the base verb in questions and negatives. The verb \"be\" does not use \"did\": Were you busy? I was not busy.", "bn": "অতীতের কোনো সময়ে শেষ হওয়া কাজ বোঝাতে past simple ব্যবহার করুন। Regular verb-এ সাধারণত -ed যোগ হয়। Irregular verb নিজস্বভাবে বদলায়, যেমন go থেকে went। বেশিরভাগ verb-এর ক্ষেত্রে প্রশ্ন ও না-বাচক বাক্যে \"did\"-এর সাথে verb-এর মূল রূপ বসে। তবে \"be\" verb-এর সাথে \"did\" বসে না: Were you busy? I was not busy." },
                 { "kind": "example", "en": "I visited my grandmother last weekend.", "bn": "গত সপ্তাহান্তে আমি আমার দাদি/নানির সাথে দেখা করতে গিয়েছিলাম।" },
                 { "kind": "example", "en": "We went to the market yesterday.", "bn": "আমরা গতকাল বাজারে গিয়েছিলাম।" },
                 { "kind": "example", "en": "Did you sleep well?", "bn": "আপনার কি ভালো ঘুম হয়েছিল?" },
@@ -55,19 +467,25 @@
               ],
               "practice": [
                 {
-                  "id": "a2-weekend-p1", "type": "fillBlank", "skill": "grammar",
+                  "id": "a2-weekend-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
                   "prompt": { "en": "Yesterday I ___ a film. (watch)", "bn": "বন্ধনীর verb-টির past রূপ লিখুন।" },
                   "explanation": { "en": "\"Watch\" is regular: watched.", "bn": "\"Watch\" একটি regular verb: watched।" },
                   "acceptedAnswers": ["watched"]
                 },
                 {
-                  "id": "a2-weekend-p2", "type": "multipleChoice", "skill": "grammar",
-                  "prompt": { "en": "___ you see your friends on Saturday?", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "id": "a2-weekend-p2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "___ you see your friends last Saturday?", "bn": "সঠিক শব্দটি বেছে নিন।" },
                   "explanation": { "en": "Past simple questions start with \"Did\".", "bn": "Past simple প্রশ্ন \"Did\" দিয়ে শুরু হয়।" },
-                  "options": [ { "text": "Did", "correct": true }, { "text": "Do", "correct": false }, { "text": "Were", "correct": false } ]
+                  "options": [{"text": "Did", "correct": true}, {"text": "Do", "correct": false}, {"text": "Were", "correct": false}]
                 },
                 {
-                  "id": "a2-weekend-p3", "type": "fillBlank", "skill": "grammar",
+                  "id": "a2-weekend-p3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
                   "prompt": { "en": "She ___ home late last night. (come)", "bn": "বন্ধনীর verb-টির past রূপ লিখুন।" },
                   "explanation": { "en": "\"Come\" is irregular: came.", "bn": "\"Come\" একটি irregular verb: came।" },
                   "acceptedAnswers": ["came"]
@@ -75,25 +493,671 @@
               ],
               "assessment": [
                 {
-                  "id": "a2-weekend-a1", "type": "multipleChoice", "skill": "grammar",
+                  "id": "a2-weekend-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
                   "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
                   "explanation": { "en": "After \"didn't\", use the base verb.", "bn": "\"didn't\"-এর পরে verb-এর মূল রূপ বসে।" },
-                  "options": [ { "text": "He didn't call me.", "correct": true }, { "text": "He didn't called me.", "correct": false }, { "text": "He not called me.", "correct": false } ]
+                  "options": [{"text": "He didn't call me.", "correct": true}, {"text": "He didn't called me.", "correct": false}, {"text": "He not called me.", "correct": false}]
                 },
                 {
-                  "id": "a2-weekend-a2", "type": "fillBlank", "skill": "grammar",
+                  "id": "a2-weekend-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
                   "prompt": { "en": "We ___ to the park last Friday. (go)", "bn": "বন্ধনীর verb-টির past রূপ লিখুন।" },
                   "explanation": { "en": "The past of \"go\" is \"went\".", "bn": "\"go\"-এর past রূপ \"went\"।" },
                   "acceptedAnswers": ["went"]
                 },
                 {
-                  "id": "a2-weekend-a3", "type": "multipleChoice", "skill": "vocabulary",
+                  "id": "a2-weekend-a3",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
                   "prompt": { "en": "You need rest. How do you feel?", "bn": "আপনার বিশ্রাম দরকার। আপনার কেমন লাগছে?" },
                   "explanation": { "en": "\"Tired\" means needing rest or sleep.", "bn": "\"Tired\" মানে ক্লান্ত।" },
-                  "options": [ { "text": "tired", "correct": true }, { "text": "excited", "correct": false }, { "text": "hungry", "correct": false } ]
+                  "options": [{"text": "tired", "correct": true}, {"text": "excited", "correct": false}, {"text": "hungry", "correct": false}]
+                },
+                {
+                  "id": "a2-weekend-r1",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Why did Nadia take the train?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The passage says she took a train to visit her uncle.", "bn": "পাঠে বলা হয়েছে, সে তার চাচা/মামার সাথে দেখা করতে ট্রেনে গিয়েছিল।" },
+                  "options": [{"text": "To visit her uncle", "correct": true}, {"text": "To go to work", "correct": false}, {"text": "To buy a ticket for her uncle", "correct": false}]
+                },
+                {
+                  "id": "a2-weekend-r2",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What did they do in the afternoon?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "In the afternoon they walked by the river.", "bn": "বিকেলে তারা নদীর ধারে হেঁটেছিল।" },
+                  "options": [{"text": "They walked by the river.", "correct": true}, {"text": "They slept at home.", "correct": false}, {"text": "They took another train.", "correct": false}]
                 }
               ],
               "reading": { "id": "a2-reading-trip", "titleEn": "A Short Trip", "bodyEn": "Last Friday, Nadia took a train to visit her uncle. The train left in the morning and arrived at noon. In the afternoon they walked by the river. She was tired in the evening, but she was happy." }
+            }
+          ]
+        },
+        {
+          "id": "a2-past-stories",
+          "title": { "en": "Telling Stories", "bn": "গল্প বলা" },
+          "lessons": [
+            {
+              "id": "a2-when-it-happened",
+              "title": { "en": "What Were You Doing?", "bn": "আপনি তখন কী করছিলেন?" },
+              "description": { "en": "Tell a short story about what was happening when something else happened.", "bn": "কোনো কিছু ঘটার সময় অন্য কী চলছিল, তা নিয়ে ছোট গল্প বলুন।" },
+              "objective": { "en": "You can use the past continuous and the past simple together to tell a story.", "bn": "আপনি past continuous ও past simple একসাথে ব্যবহার করে গল্প বলতে পারবেন।" },
+              "estimatedMinutes": 18,
+              "grammarTopicId": "a2-past-continuous",
+              "vocabularyIds": ["a2-suddenly", "a2-happen", "a2-while", "a2-notice", "a2-storm", "a2-neighbor", "a2-shout"],
+              "sections": [
+                { "kind": "explanation", "en": "Use the past continuous (was or were + verb-ing) for an action that was in progress at a certain moment in the past: At nine o'clock I was studying. Use \"was\" with I, he, she and it, and \"were\" with you, we and they.", "bn": "অতীতের কোনো নির্দিষ্ট মুহূর্তে যে কাজ চলছিল, তা বোঝাতে past continuous (was/were + verb-ing) ব্যবহার করুন: At nine o'clock I was studying। I, he, she ও it-এর সাথে \"was\" এবং you, we ও they-এর সাথে \"were\" বসে।" },
+                { "kind": "explanation", "en": "Use the past simple for a shorter action that happened during the longer one: I was walking home when it started to rain. \"While\" usually comes before the past continuous. \"When\" often comes before the past simple. Verbs such as know, like and want are not usually used in the continuous.", "bn": "দীর্ঘ কাজটি চলার সময় যে ছোট কাজটি ঘটল, তার জন্য past simple ব্যবহার করুন: I was walking home when it started to rain। \"While\"-এর পরে সাধারণত past continuous বসে। \"When\"-এর পরে প্রায়ই past simple বসে। know, like ও want-এর মতো verb সাধারণত continuous রূপে ব্যবহৃত হয় না।" },
+                { "kind": "example", "en": "I was cooking when you called.", "bn": "আপনি যখন ফোন করেছিলেন, তখন আমি রান্না করছিলাম।" },
+                { "kind": "example", "en": "While we were sleeping, it rained heavily.", "bn": "আমরা যখন ঘুমাচ্ছিলাম, তখন প্রচুর বৃষ্টি হয়েছিল।" },
+                { "kind": "example", "en": "What were you doing at ten o'clock last night?", "bn": "গত রাত দশটায় আপনি কী করছিলেন?" },
+                { "kind": "example", "en": "She saw an accident while she was waiting for the bus.", "bn": "বাসের জন্য অপেক্ষা করার সময় সে একটি দুর্ঘটনা দেখেছিল।" },
+                { "kind": "commonMistake", "incorrect": "They was playing football.", "en": "They were playing football.", "bn": "\"They\"-এর সাথে \"were\" বসে।" },
+                { "kind": "commonMistake", "incorrect": "I was watch TV when he arrived.", "en": "I was watching TV when he arrived.", "bn": "\"was\"-এর পরে এখানে verb-এর সাথে -ing যোগ করতে হবে: watching।" }
+              ],
+              "practice": [
+                {
+                  "id": "a2-story-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "At eight o'clock last night, we ___ dinner. (have, past continuous)", "bn": "বন্ধনীর verb-টি দিয়ে past continuous লিখুন।" },
+                  "explanation": { "en": "The action was in progress at eight o'clock: were having.", "bn": "আটটার সময় কাজটি চলছিল: were having।" },
+                  "acceptedAnswers": ["were having"]
+                },
+                {
+                  "id": "a2-story-p2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "I was reading when the phone ___.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The short action that interrupts takes the past simple.", "bn": "মাঝখানে ঘটা ছোট কাজটি past simple-এ হয়।" },
+                  "options": [{"text": "rang", "correct": true}, {"text": "was ring", "correct": false}, {"text": "ring", "correct": false}]
+                },
+                {
+                  "id": "a2-story-p3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "What ___ you doing when I saw you? (be)", "bn": "বন্ধনীর verb-টির সঠিক অতীত রূপ লিখুন।" },
+                  "explanation": { "en": "With \"you\", the past of \"be\" is \"were\".", "bn": "\"you\"-এর সাথে \"be\"-এর অতীত রূপ \"were\"।" },
+                  "acceptedAnswers": ["were"]
+                },
+                {
+                  "id": "a2-story-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "She ___ not listening, so she did not hear the question. (be)", "bn": "বন্ধনীর verb-টির সঠিক অতীত রূপ লিখুন।" },
+                  "explanation": { "en": "With \"she\", use \"was\".", "bn": "\"she\"-এর সাথে \"was\" বসে।" },
+                  "acceptedAnswers": ["was"]
+                },
+                {
+                  "id": "a2-story-p5",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "___ I was walking to school, I found a wallet.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "\"While\" introduces the longer action in progress.", "bn": "চলতে থাকা দীর্ঘ কাজের আগে \"While\" বসে।" },
+                  "options": [{"text": "While", "correct": true}, {"text": "During", "correct": false}, {"text": "Suddenly", "correct": false}]
+                },
+                {
+                  "id": "a2-story-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Choose the word that means \"to see or become aware of something\".", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Notice\" means to see or become aware of something.", "bn": "\"Notice\" মানে খেয়াল করা।" },
+                  "options": [{"text": "notice", "correct": true}, {"text": "shout", "correct": false}, {"text": "happen", "correct": false}]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a2-story-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Use were + verb-ing with \"they\".", "bn": "\"they\"-এর সাথে were + verb-ing বসে।" },
+                  "options": [{"text": "They were waiting outside when we arrived.", "correct": true}, {"text": "They was waiting outside when we arrived.", "correct": false}, {"text": "They were wait outside when we arrived.", "correct": false}]
+                },
+                {
+                  "id": "a2-story-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "He ___ his leg while he was playing cricket. (break)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "Breaking the leg is a short, finished event, so use the past simple: broke.", "bn": "পা ভাঙা একটি ছোট, সম্পন্ন ঘটনা, তাই past simple: broke।" },
+                  "acceptedAnswers": ["broke"]
+                },
+                {
+                  "id": "a2-story-a3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "While I ___ for the bus, it started to rain. (wait, past continuous)", "bn": "বন্ধনীর verb-টি দিয়ে past continuous লিখুন।" },
+                  "explanation": { "en": "Waiting was in progress: was waiting.", "bn": "অপেক্ষা করার কাজটি চলছিল: was waiting।" },
+                  "acceptedAnswers": ["was waiting"]
+                },
+                {
+                  "id": "a2-story-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "A loud noise came without any warning. Which word describes this?", "bn": "পরিস্থিতির সাথে মানানসই শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Suddenly\" means quickly and without warning.", "bn": "\"Suddenly\" মানে হঠাৎ।" },
+                  "options": [{"text": "suddenly", "correct": true}, {"text": "slowly", "correct": false}, {"text": "usually", "correct": false}]
+                },
+                {
+                  "id": "a2-story-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What was Rafi doing when the storm began?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "He was doing his homework when the storm began.", "bn": "ঝড় শুরু হওয়ার সময় সে বাড়ির কাজ করছিল।" },
+                  "options": [{"text": "He was doing his homework.", "correct": true}, {"text": "He was having dinner.", "correct": false}, {"text": "He was sleeping.", "correct": false}]
+                },
+                {
+                  "id": "a2-story-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Who was shouting outside?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "Their neighbor, Mr. Karim, was shouting for help.", "bn": "তাদের প্রতিবেশী করিম সাহেব সাহায্যের জন্য চিৎকার করছিলেন।" },
+                  "options": [{"text": "Their neighbor", "correct": true}, {"text": "Rafi's mother", "correct": false}, {"text": "Rafi's teacher", "correct": false}]
+                }
+              ],
+              "reading": { "id": "a2-reading-storm", "titleEn": "The Night of the Storm", "bodyEn": "Last night, Rafi was doing his homework when a big storm began. His mother was cooking in the kitchen, and his little sister was drawing a picture. Suddenly, the lights went out. While Rafi was looking for a candle, he heard someone outside. Their neighbor, Mr. Karim, was shouting for help. The wind was very strong, and a tree branch was lying across his door. Rafi and his mother went out and moved it. Mr. Karim thanked them. When they came back home, the lights were on again, but dinner was cold." }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-everyday-life",
+      "title": { "en": "Everyday Life and Plans", "bn": "দৈনন্দিন জীবন ও পরিকল্পনা" },
+      "modules": [
+        {
+          "id": "a2-shopping-and-food",
+          "title": { "en": "Shopping and Food", "bn": "কেনাকাটা ও খাবার" },
+          "lessons": [
+            {
+              "id": "a2-comparing-things",
+              "title": { "en": "Which One Is Better?", "bn": "কোনটি বেশি ভালো?" },
+              "description": { "en": "Compare people, places, things and actions.", "bn": "মানুষ, জায়গা, জিনিস ও কাজের তুলনা করুন।" },
+              "objective": { "en": "You can use comparative and superlative adjectives and adverbs to make choices.", "bn": "পছন্দ করার সময় আপনি adjective ও adverb-এর comparative ও superlative রূপ ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 20,
+              "grammarTopicId": "a2-comparison",
+              "vocabularyIds": ["a2-cheap", "a2-expensive", "a2-comfortable", "a2-quality", "a2-crowded", "a2-fresh", "a2-choose"],
+              "sections": [
+                { "kind": "explanation", "en": "Use a comparative with \"than\" to compare two things. Short adjectives usually add -er: cheap, cheaper. Longer adjectives usually use \"more\": more expensive. Use \"the\" with a superlative to compare one thing with a whole group: the cheapest, the most expensive. Some forms are irregular: good, better, the best; bad, worse, the worst.", "bn": "দুটি জিনিসের তুলনা করতে comparative রূপের সাথে \"than\" ব্যবহার করুন। ছোট adjective-এ সাধারণত -er যোগ হয়: cheap, cheaper। বড় adjective-এর আগে সাধারণত \"more\" বসে: more expensive। পুরো দলের মধ্যে একটিকে তুলনা করতে superlative-এর আগে \"the\" বসে: the cheapest, the most expensive। কিছু রূপ অনিয়মিত: good, better, the best; bad, worse, the worst।" },
+                { "kind": "explanation", "en": "Spelling can change: big becomes bigger, and easy becomes easier. Adverbs describe actions. Most adverbs ending in -ly use \"more\" and \"most\": more slowly. Short adverbs such as fast and hard add -er and -est: faster. The adverb \"well\" changes to \"better\" and \"best\". To say two things are equal, use as ... as.", "bn": "বানান বদলাতে পারে: big থেকে bigger, আর easy থেকে easier। Adverb কাজ কীভাবে হয় তা বর্ণনা করে। -ly দিয়ে শেষ হওয়া বেশিরভাগ adverb-এর আগে \"more\" ও \"most\" বসে: more slowly। fast ও hard-এর মতো ছোট adverb-এ -er ও -est যোগ হয়: faster। \"well\" adverb-টি বদলে \"better\" ও \"best\" হয়। দুটি জিনিস সমান বোঝাতে as ... as ব্যবহার করুন।" },
+                { "kind": "example", "en": "This bag is cheaper than that one.", "bn": "এই ব্যাগটি ওইটির চেয়ে সস্তা।" },
+                { "kind": "example", "en": "It is the most comfortable chair in the house.", "bn": "এটি বাড়ির সবচেয়ে আরামদায়ক চেয়ার।" },
+                { "kind": "example", "en": "Please speak more slowly.", "bn": "অনুগ্রহ করে আরও ধীরে বলুন।" },
+                { "kind": "example", "en": "Rina sings better than I do.", "bn": "রিনা আমার চেয়ে ভালো গান গায়।" },
+                { "kind": "commonMistake", "incorrect": "My room is more bigger than yours.", "en": "My room is bigger than yours.", "bn": "\"bigger\"-এর আগে আর \"more\" বসে না।" },
+                { "kind": "commonMistake", "incorrect": "He is the most tall boy in the class.", "en": "He is the tallest boy in the class.", "bn": "\"tall\" ছোট adjective, তাই superlative হলো \"tallest\"।" }
+              ],
+              "practice": [
+                {
+                  "id": "a2-compare-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "A bus is ___ than a bicycle. (fast)", "bn": "বন্ধনীর শব্দটির সঠিক তুলনামূলক রূপ লিখুন।" },
+                  "explanation": { "en": "\"Fast\" is short, so add -er: faster.", "bn": "\"Fast\" ছোট শব্দ, তাই -er যোগ হয়: faster।" },
+                  "acceptedAnswers": ["faster"]
+                },
+                {
+                  "id": "a2-compare-p2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "This phone is ___ than my old one.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "A long adjective uses \"more\" before \"than\".", "bn": "বড় adjective-এর আগে \"more\" বসে।" },
+                  "options": [{"text": "more expensive", "correct": true}, {"text": "expensiver", "correct": false}, {"text": "most expensive", "correct": false}]
+                },
+                {
+                  "id": "a2-compare-p3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "It was the ___ day of the year. (hot)", "bn": "বন্ধনীর শব্দটির সঠিক রূপ লিখুন। বানান খেয়াল করুন।" },
+                  "explanation": { "en": "Double the final t: hottest.", "bn": "শেষের t দুবার হয়: hottest।" },
+                  "acceptedAnswers": ["hottest"]
+                },
+                {
+                  "id": "a2-compare-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "Today the weather is ___ than yesterday. (bad)", "bn": "বন্ধনীর শব্দটির সঠিক তুলনামূলক রূপ লিখুন।" },
+                  "explanation": { "en": "The comparative of \"bad\" is \"worse\".", "bn": "\"bad\"-এর comparative রূপ \"worse\"।" },
+                  "acceptedAnswers": ["worse"]
+                },
+                {
+                  "id": "a2-compare-p5",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "You need to work ___ if you want to finish on time.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "\"Quickly\" is an adverb ending in -ly, so use \"more quickly\".", "bn": "-ly যুক্ত adverb-এর তুলনায় \"more quickly\" হয়।" },
+                  "options": [{"text": "more quickly", "correct": true}, {"text": "quicklier", "correct": false}, {"text": "more quick than", "correct": false}]
+                },
+                {
+                  "id": "a2-compare-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "The opposite of \"cheap\" is ___.", "bn": "বিপরীত শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Expensive\" means costing a lot of money.", "bn": "\"Expensive\" মানে দামি।" },
+                  "options": [{"text": "expensive", "correct": true}, {"text": "fresh", "correct": false}, {"text": "comfortable", "correct": false}]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a2-compare-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Use \"the\" + superlative to compare within a group.", "bn": "দলের মধ্যে তুলনায় \"the\" + superlative বসে।" },
+                  "options": [{"text": "This is the best shop in our area.", "correct": true}, {"text": "This is the most good shop in our area.", "correct": false}, {"text": "This is the better shop of all in our area.", "correct": false}]
+                },
+                {
+                  "id": "a2-compare-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "My sister is not as tall ___ my mother.", "bn": "শূন্যস্থানে একটি শব্দ লিখুন।" },
+                  "explanation": { "en": "The pattern is \"as ... as\".", "bn": "গঠনটি হলো \"as ... as\"।" },
+                  "acceptedAnswers": ["as"]
+                },
+                {
+                  "id": "a2-compare-a3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "The second question was ___ than the first one. (easy)", "bn": "বন্ধনীর শব্দটির সঠিক তুলনামূলক রূপ লিখুন।" },
+                  "explanation": { "en": "Change y to i and add -er: easier.", "bn": "y বদলে i হয় এবং -er যোগ হয়: easier।" },
+                  "acceptedAnswers": ["easier"]
+                },
+                {
+                  "id": "a2-compare-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "The bus is full of people. It is very ___.", "bn": "পরিস্থিতির সাথে মানানসই শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Crowded\" means full of people.", "bn": "\"Crowded\" মানে ভিড়ে ঠাসা।" },
+                  "options": [{"text": "crowded", "correct": true}, {"text": "fresh", "correct": false}, {"text": "cheap", "correct": false}]
+                },
+                {
+                  "id": "a2-compare-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Which place has the freshest vegetables?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The passage says the old market has the freshest vegetables.", "bn": "পাঠ অনুযায়ী পুরোনো বাজারে সবচেয়ে টাটকা সবজি পাওয়া যায়।" },
+                  "options": [{"text": "The old market", "correct": true}, {"text": "The new supermarket", "correct": false}, {"text": "The shop near the station", "correct": false}]
+                },
+                {
+                  "id": "a2-compare-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Why does Sumi usually choose the old market?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "She chooses it because food and price are more important to her than comfort.", "bn": "তার কাছে আরামের চেয়ে খাবার ও দাম বেশি গুরুত্বপূর্ণ।" },
+                  "options": [{"text": "Food and price matter more to her than comfort.", "correct": true}, {"text": "It is cleaner than the supermarket.", "correct": false}, {"text": "It is less crowded than the supermarket.", "correct": false}]
+                }
+              ],
+              "reading": { "id": "a2-reading-markets", "titleEn": "Two Places to Shop", "bodyEn": "Sumi can shop at two places near her home. The old market is bigger than the new supermarket, and it has the freshest vegetables in the area. It is also cheaper. However, it is very crowded in the morning, and the floor is often wet. The supermarket is cleaner and more comfortable. People can walk more slowly and choose their food easily. But some things there are more expensive than in the market, and the vegetables are not as fresh. Sumi usually chooses the old market because good food and low prices are more important to her than comfort." }
+            },
+            {
+              "id": "a2-how-much",
+              "title": { "en": "How Much Do We Need?", "bn": "আমাদের কতটুকু দরকার?" },
+              "description": { "en": "Talk about food and everyday things, and say how much or how many.", "bn": "খাবার ও দৈনন্দিন জিনিসের পরিমাণ বা সংখ্যা বলুন।" },
+              "objective": { "en": "You can use countable and uncountable nouns with quantifiers and join ideas with and, but, so and because.", "bn": "আপনি countable ও uncountable noun-এর সাথে quantifier ব্যবহার করতে এবং and, but, so ও because দিয়ে বাক্য যুক্ত করতে পারবেন।" },
+              "estimatedMinutes": 20,
+              "grammarTopicId": "a2-quantifiers",
+              "vocabularyIds": ["a2-ingredient", "a2-bottle", "a2-enough", "a2-advice", "a2-luggage", "a2-recipe", "a2-groceries"],
+              "sections": [
+                { "kind": "explanation", "en": "Countable nouns can be counted and have a plural: an egg, two eggs. Uncountable nouns, such as water, rice, advice and luggage, do not usually have a plural and do not take \"a\" or \"an\". To count them, use a unit: a bottle of water, a piece of advice.", "bn": "Countable noun গোনা যায় এবং এর বহুবচন আছে: an egg, two eggs। water, rice, advice ও luggage-এর মতো uncountable noun-এর সাধারণত বহুবচন হয় না এবং এদের আগে \"a\" বা \"an\" বসে না। এগুলো গুনতে একক ব্যবহার করুন: a bottle of water, a piece of advice।" },
+                { "kind": "explanation", "en": "Use \"many\" and \"a few\" with plural countable nouns. Use \"much\" and \"a little\" with uncountable nouns. \"Some\", \"any\" and \"a lot of\" work with both. \"Some\" is common in positive sentences and in offers and requests; \"any\" is common in negatives and questions. Join ideas with \"and\" (addition), \"but\" (contrast), \"so\" (result) and \"because\" (reason).", "bn": "বহুবচন countable noun-এর সাথে \"many\" ও \"a few\" ব্যবহার করুন। Uncountable noun-এর সাথে \"much\" ও \"a little\" ব্যবহার করুন। \"Some\", \"any\" ও \"a lot of\" দুই ধরনের সাথেই বসে। হ্যাঁ-বাচক বাক্য, প্রস্তাব ও অনুরোধে \"some\" বেশি ব্যবহৃত হয়; না-বাচক বাক্য ও প্রশ্নে \"any\" বেশি ব্যবহৃত হয়। \"and\" (যোগ), \"but\" (বৈপরীত্য), \"so\" (ফলাফল) ও \"because\" (কারণ) দিয়ে ভাব যুক্ত করুন।" },
+                { "kind": "example", "en": "How many eggs do we need?", "bn": "আমাদের কয়টি ডিম দরকার?" },
+                { "kind": "example", "en": "How much rice is there?", "bn": "কতটুকু চাল আছে?" },
+                { "kind": "example", "en": "We have a few onions, but we don't have any oil.", "bn": "আমাদের কয়েকটি পেঁয়াজ আছে, কিন্তু কোনো তেল নেই।" },
+                { "kind": "example", "en": "I was hungry, so I made some soup.", "bn": "আমার খিদে পেয়েছিল, তাই আমি একটু স্যুপ বানিয়েছিলাম।" },
+                { "kind": "commonMistake", "incorrect": "She gave me many good advices.", "en": "She gave me a lot of good advice.", "bn": "\"advice\" uncountable, তাই এর শেষে s বসে না এবং এর আগে \"many\" বসে না।" },
+                { "kind": "commonMistake", "incorrect": "How much bottles do you want?", "en": "How many bottles do you want?", "bn": "\"bottles\" গোনা যায়, তাই \"how many\" হবে।" }
+              ],
+              "practice": [
+                {
+                  "id": "a2-quantity-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "How ___ water do you drink every day?", "bn": "শূন্যস্থানে পরিমাণ জানতে চাওয়ার একটি শব্দ লিখুন।" },
+                  "explanation": { "en": "\"Water\" is uncountable, so ask \"How much\".", "bn": "\"Water\" uncountable, তাই \"How much\" হবে।" },
+                  "acceptedAnswers": ["much"]
+                },
+                {
+                  "id": "a2-quantity-p2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "There are only ___ apples left.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "\"A few\" is used with plural countable nouns.", "bn": "বহুবচন countable noun-এর সাথে \"a few\" বসে।" },
+                  "options": [{"text": "a few", "correct": true}, {"text": "a little", "correct": false}, {"text": "much", "correct": false}]
+                },
+                {
+                  "id": "a2-quantity-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Add ___ salt to the soup.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "\"Salt\" is uncountable, so use \"a little\".", "bn": "\"salt\" uncountable, তাই \"a little\" হবে।" },
+                  "options": [{"text": "a little", "correct": true}, {"text": "a few", "correct": false}, {"text": "a", "correct": false}]
+                },
+                {
+                  "id": "a2-quantity-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "We don't have ___ milk, so I will buy some. (some / any)", "bn": "বন্ধনী থেকে সঠিক শব্দটি লিখুন।" },
+                  "explanation": { "en": "Use \"any\" in a negative sentence.", "bn": "না-বাচক বাক্যে \"any\" বসে।" },
+                  "acceptedAnswers": ["any"]
+                },
+                {
+                  "id": "a2-quantity-p5",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "I wanted to buy some fish, ___ the shop was closed.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The two ideas contrast, so use \"but\".", "bn": "দুটি ভাবের মধ্যে বৈপরীত্য আছে, তাই \"but\"।" },
+                  "options": [{"text": "but", "correct": true}, {"text": "because", "correct": false}, {"text": "so", "correct": false}]
+                },
+                {
+                  "id": "a2-quantity-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Which word means the instructions for cooking a dish?", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "A \"recipe\" tells you how to cook a dish.", "bn": "\"Recipe\" রান্নার প্রণালি বলে দেয়।" },
+                  "options": [{"text": "recipe", "correct": true}, {"text": "ingredient", "correct": false}, {"text": "bottle", "correct": false}]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a2-quantity-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "\"Luggage\" is uncountable.", "bn": "\"Luggage\" একটি uncountable noun।" },
+                  "options": [{"text": "We have a lot of luggage.", "correct": true}, {"text": "We have many luggages.", "correct": false}, {"text": "We have a luggage.", "correct": false}]
+                },
+                {
+                  "id": "a2-quantity-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "There are not ___ students in the room today. (much / many)", "bn": "বন্ধনী থেকে সঠিক শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"Students\" is a plural countable noun, so use \"many\".", "bn": "\"Students\" বহুবচন countable noun, তাই \"many\"।" },
+                  "acceptedAnswers": ["many"]
+                },
+                {
+                  "id": "a2-quantity-a3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "I stayed at home ___ I was sick. (because / so)", "bn": "বন্ধনী থেকে সঠিক শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"Because\" introduces the reason.", "bn": "কারণ বলার আগে \"because\" বসে।" },
+                  "acceptedAnswers": ["because"]
+                },
+                {
+                  "id": "a2-quantity-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "We have six chairs and six guests. We have ___ chairs.", "bn": "পরিস্থিতির সাথে মানানসই শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Enough\" means as many as you need.", "bn": "\"Enough\" মানে যথেষ্ট।" },
+                  "options": [{"text": "enough", "correct": true}, {"text": "much", "correct": false}, {"text": "any", "correct": false}]
+                },
+                {
+                  "id": "a2-quantity-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What do Tania and her brother need to buy?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "They need to buy chicken and some oil.", "bn": "তাদের মুরগির মাংস আর কিছু তেল কিনতে হবে।" },
+                  "options": [{"text": "Chicken and oil", "correct": true}, {"text": "Rice and onions", "correct": false}, {"text": "Tomatoes and salt", "correct": false}]
+                },
+                {
+                  "id": "a2-quantity-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "How many eggs does the recipe need?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The recipe needs four eggs.", "bn": "রেসিপিতে চারটি ডিম লাগে।" },
+                  "options": [{"text": "Four", "correct": true}, {"text": "Two", "correct": false}, {"text": "Six", "correct": false}]
+                }
+              ],
+              "reading": { "id": "a2-reading-lunch", "titleEn": "Lunch for the Family", "bodyEn": "Tania and her brother want to cook lunch for their family. First, they read the recipe and check the ingredients. There is a lot of rice in the kitchen, and there are a few onions. They have six eggs, but the recipe only needs four. There is a little salt, and it is enough. However, there isn't any chicken, and there isn't much oil. So their father gives them some money, and they walk to a shop. They buy one chicken and a bottle of oil. They also get some tomatoes because their mother likes salad." }
+            }
+          ]
+        },
+        {
+          "id": "a2-plans-and-rules",
+          "title": { "en": "Plans and Rules", "bn": "পরিকল্পনা ও নিয়ম" },
+          "lessons": [
+            {
+              "id": "a2-future-plans",
+              "title": { "en": "Plans for the Holidays", "bn": "ছুটির পরিকল্পনা" },
+              "description": { "en": "Talk about plans, arrangements, predictions and quick decisions.", "bn": "পরিকল্পনা, আগে থেকে ঠিক করা কাজ, অনুমান ও তাৎক্ষণিক সিদ্ধান্ত নিয়ে কথা বলুন।" },
+              "objective": { "en": "You can choose between going to, will and the present continuous to talk about the future.", "bn": "ভবিষ্যতের কথা বলতে আপনি going to, will ও present continuous থেকে উপযুক্তটি বেছে নিতে পারবেন।" },
+              "estimatedMinutes": 20,
+              "grammarTopicId": "a2-future-forms",
+              "vocabularyIds": ["a2-plan", "a2-invite", "a2-vacation", "a2-ticket", "a2-pack", "a2-probably", "a2-forecast"],
+              "sections": [
+                { "kind": "explanation", "en": "Use \"be going to\" + base verb for a plan or intention you decided before now: I am going to learn to swim. Also use it for a prediction based on what you can see now: Look at those clouds. It is going to rain. Use the present continuous for an arrangement with a fixed time or place: We are meeting Ali at five.", "bn": "আগে থেকে ঠিক করা পরিকল্পনা বা ইচ্ছা বোঝাতে \"be going to\" + verb-এর মূল রূপ ব্যবহার করুন: I am going to learn to swim। এখন যা দেখা যাচ্ছে তার ভিত্তিতে অনুমান করতেও এটি ব্যবহার করুন: Look at those clouds. It is going to rain। নির্দিষ্ট সময় বা জায়গায় আগে থেকে ব্যবস্থা করা কাজের জন্য present continuous ব্যবহার করুন: We are meeting Ali at five।" },
+                { "kind": "explanation", "en": "Use \"will\" + base verb for a decision made at the moment of speaking, for offers and promises, and for predictions that are your opinion, often with \"I think\" or \"probably\". The negative is \"will not\" or \"won't\". In many situations, more than one future form is possible, but the meaning can be a little different.", "bn": "কথা বলার মুহূর্তে নেওয়া সিদ্ধান্ত, সাহায্যের প্রস্তাব, প্রতিশ্রুতি এবং নিজের মতামতভিত্তিক অনুমানের জন্য \"will\" + verb-এর মূল রূপ ব্যবহার করুন; এসবের সাথে প্রায়ই \"I think\" বা \"probably\" থাকে। না-বাচক রূপ \"will not\" বা \"won't\"। অনেক ক্ষেত্রে ভবিষ্যতের একাধিক রূপ ব্যবহার করা যায়, তবে অর্থ কিছুটা আলাদা হতে পারে।" },
+                { "kind": "example", "en": "I am going to visit my village next month.", "bn": "আমি আগামী মাসে আমার গ্রামে যাব বলে ঠিক করেছি।" },
+                { "kind": "example", "en": "We are flying to Chattogram on Sunday morning.", "bn": "আমরা রবিবার সকালে বিমানে চট্টগ্রাম যাচ্ছি।" },
+                { "kind": "example", "en": "The phone is ringing. I'll answer it.", "bn": "ফোন বাজছে। আমি ধরছি।" },
+                { "kind": "example", "en": "I think you will enjoy the film.", "bn": "আমার মনে হয়, সিনেমাটি আপনার ভালো লাগবে।" },
+                { "kind": "commonMistake", "incorrect": "I will to call you tonight.", "en": "I will call you tonight.", "bn": "\"will\"-এর পরে \"to\" ছাড়া verb-এর মূল রূপ বসে।" },
+                { "kind": "commonMistake", "incorrect": "She going to study medicine.", "en": "She is going to study medicine.", "bn": "\"going to\"-এর আগে am, is বা are বসাতে হয়।" }
+              ],
+              "practice": [
+                {
+                  "id": "a2-future-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "We ___ going to watch a match tonight. (be, present form)", "bn": "বন্ধনীর verb-টির বর্তমান রূপ লিখুন।" },
+                  "explanation": { "en": "With \"we\", use \"are\".", "bn": "\"we\"-এর সাথে \"are\" বসে।" },
+                  "acceptedAnswers": ["are"]
+                },
+                {
+                  "id": "a2-future-p2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "A: This box is very heavy. B: Don't worry. I ___ you.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "This is an offer decided at the moment of speaking, so use \"will\".", "bn": "কথা বলার মুহূর্তে সাহায্যের প্রস্তাব, তাই \"will\"।" },
+                  "options": [{"text": "will help", "correct": true}, {"text": "helped", "correct": false}, {"text": "am help", "correct": false}]
+                },
+                {
+                  "id": "a2-future-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Look! The glass is at the edge of the table. It ___.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "We can see now what is about to happen, so use \"going to\".", "bn": "এখনকার অবস্থা দেখে অনুমান, তাই \"going to\"।" },
+                  "options": [{"text": "is going to fall", "correct": true}, {"text": "falls yesterday", "correct": false}, {"text": "going fall", "correct": false}]
+                },
+                {
+                  "id": "a2-future-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "I promise I will not ___ late again. (be)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "After \"will not\", use the base verb.", "bn": "\"will not\"-এর পরে verb-এর মূল রূপ বসে।" },
+                  "acceptedAnswers": ["be"]
+                },
+                {
+                  "id": "a2-future-p5",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "I ___ meeting my teacher at three o'clock tomorrow. (be, present form)", "bn": "বন্ধনীর verb-টির বর্তমান রূপ লিখুন।" },
+                  "explanation": { "en": "The present continuous shows an arrangement: I am meeting.", "bn": "ঠিক করা ব্যবস্থা বোঝাতে present continuous: I am meeting।" },
+                  "acceptedAnswers": ["am", "'m"]
+                },
+                {
+                  "id": "a2-future-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Before a trip, you ___ your clothes into a bag.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Pack\" means to put things into a bag.", "bn": "\"Pack\" মানে ব্যাগে জিনিস গুছিয়ে রাখা।" },
+                  "options": [{"text": "pack", "correct": true}, {"text": "invite", "correct": false}, {"text": "forecast", "correct": false}]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a2-future-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Use am/is/are + going to + base verb.", "bn": "গঠন: am/is/are + going to + verb-এর মূল রূপ।" },
+                  "options": [{"text": "They are going to buy a car.", "correct": true}, {"text": "They going to buy a car.", "correct": false}, {"text": "They are going to bought a car.", "correct": false}]
+                },
+                {
+                  "id": "a2-future-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "I think our team ___ win. (will / is)", "bn": "বন্ধনী থেকে সঠিক শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"Will\" + base verb shows a prediction.", "bn": "অনুমান বোঝাতে \"will\" + verb-এর মূল রূপ।" },
+                  "acceptedAnswers": ["will"]
+                },
+                {
+                  "id": "a2-future-a3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "A: Why did you buy this paint? B: I ___ my room.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The plan was made before now, so use \"going to\".", "bn": "পরিকল্পনাটি আগেই করা, তাই \"going to\"।" },
+                  "options": [{"text": "am going to paint", "correct": true}, {"text": "will to paint", "correct": false}, {"text": "painting", "correct": false}]
+                },
+                {
+                  "id": "a2-future-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "The weather ___ says there will be a storm tomorrow.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "A weather forecast says what the weather will probably be.", "bn": "Weather forecast মানে আবহাওয়ার পূর্বাভাস।" },
+                  "options": [{"text": "forecast", "correct": true}, {"text": "ticket", "correct": false}, {"text": "vacation", "correct": false}]
+                },
+                {
+                  "id": "a2-future-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "How are Imran and his family going to travel?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "They are traveling by train, and the tickets are already bought.", "bn": "তারা ট্রেনে যাচ্ছে, টিকিটও কেনা হয়ে গেছে।" },
+                  "options": [{"text": "By train", "correct": true}, {"text": "By bus", "correct": false}, {"text": "By plane", "correct": false}]
+                },
+                {
+                  "id": "a2-future-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What will Imran do if it rains?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "He says he will probably stay inside and read.", "bn": "সে বলেছে, সম্ভবত ঘরে থেকে পড়বে।" },
+                  "options": [{"text": "He will probably stay inside and read.", "correct": true}, {"text": "He will swim in the sea.", "correct": false}, {"text": "He will go home early.", "correct": false}]
+                }
+              ],
+              "reading": { "id": "a2-reading-vacation", "titleEn": "A Trip to the Sea", "bodyEn": "Next week, Imran's family is going on vacation to Cox's Bazar. Their father already has the tickets. They are leaving on Monday night by train. They are staying at a small hotel near the beach. Imran is going to swim and take many photos. His sister wants to collect shells. Tonight they are going to pack their bags. The weather forecast is not very good. It says it may rain on Wednesday. \"If it rains, I'll probably stay inside and read,\" says Imran. \"But I think we will have a great time.\"" }
+            },
+            {
+              "id": "a2-rules-and-advice",
+              "title": { "en": "Rules and Advice", "bn": "নিয়ম ও পরামর্শ" },
+              "description": { "en": "Talk about ability, permission, advice and rules.", "bn": "সক্ষমতা, অনুমতি, পরামর্শ ও নিয়ম নিয়ে কথা বলুন।" },
+              "objective": { "en": "You can use can, could, should, must and have to correctly.", "bn": "আপনি can, could, should, must ও have to সঠিকভাবে ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 20,
+              "grammarTopicId": "a2-modal-verbs",
+              "vocabularyIds": ["a2-allow", "a2-rule", "a2-safe", "a2-permission", "a2-wear", "a2-quiet", "a2-medicine"],
+              "sections": [
+                { "kind": "explanation", "en": "\"Can\" shows ability or permission: I can swim. You can sit here. \"Could\" is the past of \"can\" for general ability: I could read when I was five. \"Could you ...?\" is also a polite request. Use \"should\" to give advice. After can, could, should and must, use the base verb without \"to\". These words do not add -s with he, she or it.", "bn": "সক্ষমতা বা অনুমতি বোঝাতে \"can\" বসে: I can swim. You can sit here। সাধারণ সক্ষমতার ক্ষেত্রে \"could\" হলো \"can\"-এর অতীত রূপ: I could read when I was five। \"Could you ...?\" দিয়ে ভদ্র অনুরোধও করা হয়। পরামর্শ দিতে \"should\" ব্যবহার করুন। can, could, should ও must-এর পরে \"to\" ছাড়া verb-এর মূল রূপ বসে। he, she বা it-এর সাথে এই শব্দগুলোতে -s যোগ হয় না।" },
+                { "kind": "explanation", "en": "\"Must\" and \"have to\" show that something is necessary. \"Must\" is common in written rules and strong personal feelings; \"have to\" is common for rules from outside. Their negatives are very different. \"Must not\" (mustn't) means it is not allowed. \"Don't have to\" means it is not necessary, but you can do it if you want. The past of \"must\" for necessity is \"had to\".", "bn": "কোনো কিছু আবশ্যক বোঝাতে \"must\" ও \"have to\" ব্যবহৃত হয়। লিখিত নিয়মে এবং বক্তার নিজের জোরালো অনুভূতি বোঝাতে \"must\" বেশি ব্যবহৃত হয়; বাইরে থেকে আসা নিয়মের ক্ষেত্রে \"have to\" বেশি প্রচলিত। তবে এদের না-বাচক অর্থ একেবারে আলাদা। \"Must not\" (mustn't) মানে কাজটি করা নিষেধ। \"Don't have to\" মানে কাজটি করা জরুরি নয়, তবে চাইলে করতে পারেন। আবশ্যকতা বোঝাতে \"must\"-এর অতীত রূপ \"had to\"।" },
+                { "kind": "example", "en": "My brother can speak three languages.", "bn": "আমার ভাই তিনটি ভাষায় কথা বলতে পারে।" },
+                { "kind": "example", "en": "You should see a doctor.", "bn": "আপনার ডাক্তার দেখানো উচিত।" },
+                { "kind": "example", "en": "You must not smoke here.", "bn": "এখানে ধূমপান করা নিষেধ।" },
+                { "kind": "example", "en": "We don't have to go to school on Friday.", "bn": "শুক্রবারে আমাদের স্কুলে যেতে হয় না।" },
+                { "kind": "commonMistake", "incorrect": "She can to drive a car.", "en": "She can drive a car.", "bn": "\"can\"-এর পরে \"to\" বসে না।" },
+                { "kind": "commonMistake", "incorrect": "He have to wear a uniform.", "en": "He has to wear a uniform.", "bn": "\"he\"-এর সাথে \"has to\" বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "a2-modals-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "When I was six, I ___ ride a bicycle. (past of \"can\")", "bn": "বন্ধনীর ইঙ্গিত অনুযায়ী শব্দটি লিখুন।" },
+                  "explanation": { "en": "The past of \"can\" for ability is \"could\".", "bn": "সক্ষমতা বোঝাতে \"can\"-এর অতীত রূপ \"could\"।" },
+                  "acceptedAnswers": ["could"]
+                },
+                {
+                  "id": "a2-modals-p2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "You look very tired. You ___ go to bed early.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "This is advice, so \"should\" fits.", "bn": "এটি পরামর্শ, তাই \"should\" মানানসই।" },
+                  "options": [{"text": "should", "correct": true}, {"text": "mustn't", "correct": false}, {"text": "couldn't", "correct": false}]
+                },
+                {
+                  "id": "a2-modals-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "The museum is free, so you ___ buy a ticket.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "It is not necessary to buy a ticket: don't have to.", "bn": "টিকিট কেনা জরুরি নয়: don't have to।" },
+                  "options": [{"text": "don't have to", "correct": true}, {"text": "mustn't", "correct": false}, {"text": "can't to", "correct": false}]
+                },
+                {
+                  "id": "a2-modals-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "Rima ___ to take her medicine twice a day. (have, present form)", "bn": "বন্ধনীর verb-টির বর্তমান রূপ লিখুন।" },
+                  "explanation": { "en": "With \"Rima\" (she), use \"has to\".", "bn": "\"Rima\" (she)-এর সাথে \"has to\"।" },
+                  "acceptedAnswers": ["has"]
+                },
+                {
+                  "id": "a2-modals-p5",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "This road is dangerous. Children ___ play here.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "\"Must not\" means it is not allowed.", "bn": "\"Must not\" মানে নিষেধ।" },
+                  "options": [{"text": "must not", "correct": true}, {"text": "don't have to", "correct": false}, {"text": "should to", "correct": false}]
+                },
+                {
+                  "id": "a2-modals-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Which word means \"making very little noise\"?", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Quiet\" means making very little noise.", "bn": "\"Quiet\" মানে শান্ত বা নীরব।" },
+                  "options": [{"text": "quiet", "correct": true}, {"text": "safe", "correct": false}, {"text": "crowded", "correct": false}]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "a2-modals-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "After a modal verb, use the base verb.", "bn": "Modal verb-এর পরে verb-এর মূল রূপ বসে।" },
+                  "options": [{"text": "He should drink more water.", "correct": true}, {"text": "He should to drink more water.", "correct": false}, {"text": "He shoulds drink more water.", "correct": false}]
+                },
+                {
+                  "id": "a2-modals-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "Yesterday the bus did not come, so I ___ to walk home. (have)", "bn": "বন্ধনীর verb-টির অতীত রূপ লিখুন।" },
+                  "explanation": { "en": "The past of \"have to\" is \"had to\".", "bn": "\"have to\"-এর অতীত রূপ \"had to\"।" },
+                  "acceptedAnswers": ["had"]
+                },
+                {
+                  "id": "a2-modals-a3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "___ you help me with this bag, please?", "bn": "ভদ্রভাবে অনুরোধ করার জন্য সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Could you ...?\" is a polite request.", "bn": "\"Could you ...?\" একটি ভদ্র অনুরোধ।" },
+                  "options": [{"text": "Could", "correct": true}, {"text": "Must", "correct": false}, {"text": "Should to", "correct": false}]
+                },
+                {
+                  "id": "a2-modals-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "You need your teacher's ___ to leave the class early.", "bn": "সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Permission\" means the right to do something that someone gives you.", "bn": "\"Permission\" মানে অনুমতি।" },
+                  "options": [{"text": "permission", "correct": true}, {"text": "medicine", "correct": false}, {"text": "rule", "correct": false}]
+                },
+                {
+                  "id": "a2-modals-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What must library visitors do with their bags?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "They must leave their bags at the front desk.", "bn": "তাদের ব্যাগ সামনের ডেস্কে রেখে যেতে হবে।" },
+                  "options": [{"text": "Leave them at the front desk", "correct": true}, {"text": "Put them under the table", "correct": false}, {"text": "Take them to the reading room", "correct": false}]
+                },
+                {
+                  "id": "a2-modals-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Which of these is not necessary at the library?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "Visitors don't have to pay to read there.", "bn": "লাইব্রেরিতে বসে পড়তে টাকা দিতে হয় না।" },
+                  "options": [{"text": "Paying to read there", "correct": true}, {"text": "Being quiet", "correct": false}, {"text": "Showing a card to borrow books", "correct": false}]
+                }
+              ],
+              "reading": { "id": "a2-reading-library", "titleEn": "Our Library Rules", "bodyEn": "Welcome to City Library. Please read our rules. You must be quiet in the reading room. You can use the computers, but you have to write your name in a book first. You must not eat near the books. You can drink water from a bottle with a lid. All visitors have to leave their bags at the front desk. You don't have to pay to read here. If you want to take books home, you must show your library card. Children under ten can visit, but they should come with an adult. If you need help, you can ask our staff at any time." }
             }
           ]
         }

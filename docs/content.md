@@ -2,17 +2,40 @@
 
 ## Review status
 
-**The starter content has not been reviewed by a human editor.** It was written
-during development. Before release, a qualified reviewer fluent in English and
-Bangla must check the English, the Bangla, the IPA and the CEFR level of every
-item. Automated validation checks structure only, never language accuracy.
+**No human has reviewed the learning content.** AI wrote it, and in version
+1.1.0 separate AI reviewers checked the lessons, placement test, writing tasks,
+role-plays and the app's Bangla text, and fixed the errors they found. That is
+not a substitute for a person. Before a public release, a qualified reviewer
+fluent in English and Bangla should check all of it. Known questions for them:
+
+- The B2 part of the placement test looks easy and may place learners too high.
+  Only one of its 20 questions tests vocabulary.
+- IPA (written in a General American style) and CEFR levels are unverified.
+- Bangla terminology, for example স্তর for "level".
+- Some A0 and A1 reading questions nearly repeat a sentence of the passage.
 
 ## What is included
 
-One lesson for each level (A0 to C1), each with an explanation, examples, a
-common mistake, vocabulary, three practice exercises, three assessment
-exercises and a reading passage. This is enough to build and test the lesson
-engine. It is not a course.
+Six lessons for each level (A0 to C1): 36 lessons, 229 words and 408 exercises.
+Each lesson has explanations, examples, common mistakes, vocabulary, practice,
+an assessment and a reading passage with at least two `reading` questions. The
+Reading Academy and Listening Lab reuse those passages and questions, so
+`reading` questions must be answerable from the passage, and no other question
+may depend on it.
+
+This is a compact course. It is not enough on its own to take a learner through
+a whole CEFR level.
+
+Other bundled content, not imported into the database:
+
+| File | Content |
+|---|---|
+| `assets/writing/prompts.json` | Writing tasks with checklists and sample answers |
+| `assets/scenarios/scenarios.json` | Scripted conversation and Career English role-plays |
+
+Completion of a passage or role-play is stored by its ID, so do not change or
+reuse those IDs either. Tests check that the offline writing checker flags
+nothing in the bundled correct English.
 
 ## Format
 
@@ -44,4 +67,4 @@ is invalid, nothing changes.
 ## Not yet implemented
 
 Importing packs from outside the app bundle, checksums for downloaded packs,
-audio files, and conversation scenarios.
+and recorded audio files.

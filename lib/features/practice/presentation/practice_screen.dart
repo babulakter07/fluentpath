@@ -10,10 +10,18 @@ class PracticeItem {
   final VoidCallback onTap;
 }
 
-class PracticeScreen extends StatelessWidget {
-  const PracticeScreen({required this.items, super.key});
+class PracticeSection {
+  const PracticeSection(this.title, this.items);
 
+  final String Function(AppLocalizations l10n) title;
   final List<PracticeItem> items;
+}
+
+/// Everything to practise, grouped by skill.
+class PracticeScreen extends StatelessWidget {
+  const PracticeScreen({required this.sections, super.key});
+
+  final List<PracticeSection> sections;
 
   @override
   Widget build(BuildContext context) {
@@ -22,27 +30,60 @@ class PracticeScreen extends StatelessWidget {
       appBar: AppBar(title: Text(l10n.navPractice)),
       body: AppPage(
         children: [
-          for (final item in items)
-            Padding(
-              padding: const EdgeInsets.only(bottom: AppSpacing.sm),
-              child: AppCard(
-                onTap: item.onTap,
-                child: Row(
+          for (final section in sections) ...[
+            AppSectionTitle(section.title(l10n)),
+            LayoutBuilder(
+              builder: (context, constraints) {
+                // One column with very large text, so labels are not squeezed.
+                final large = MediaQuery.textScalerOf(context).scale(10) > 14;
+                final columns = large ? 1 : 2;
+                final width =
+                    (constraints.maxWidth - AppSpacing.sm * (columns - 1)) /
+                    columns;
+                return Wrap(
+                  spacing: AppSpacing.sm,
+                  runSpacing: AppSpacing.sm,
                   children: [
-                    Icon(item.icon),
-                    const SizedBox(width: AppSpacing.md),
-                    Expanded(
-                      child: Text(
-                        item.title(l10n),
-                        style: Theme.of(context).textTheme.titleMedium,
-                      ),
-                    ),
-                    const Icon(Icons.chevron_right),
+                    for (final item in section.items)
+                      SizedBox(width: width, child: _Tile(item)),
                   ],
-                ),
-              ),
+                );
+              },
             ),
+          ],
         ],
+      ),
+    );
+  }
+}
+
+class _Tile extends StatelessWidget {
+  const _Tile(this.item);
+
+  final PracticeItem item;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return AppCard(
+      onTap: item.onTap,
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 88),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            CircleAvatar(
+              backgroundColor: theme.colorScheme.primaryContainer,
+              foregroundColor: theme.colorScheme.onPrimaryContainer,
+              child: Icon(item.icon),
+            ),
+            const SizedBox(height: AppSpacing.sm),
+            Text(
+              item.title(AppLocalizations.of(context)),
+              style: theme.textTheme.titleSmall,
+            ),
+          ],
+        ),
       ),
     );
   }

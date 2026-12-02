@@ -67,19 +67,22 @@ class DriftContentRepository implements ContentRepository {
   );
 
   @override
-  Future<LessonDetail?> lesson(String lessonId) {
+  Future<LessonDetail?> lesson(String lessonId) async =>
+      (await lessonsByIds([lessonId])).firstOrNull;
+
+  @override
+  Future<List<LessonDetail>> lessonsByIds(List<String> ids) async {
+    if (ids.isEmpty) return const [];
     // One transaction so a concurrent content import cannot mix versions.
     return _db.transaction(() async {
-      final row =
-          await (_db.select(_db.lessons)..where(
-                (lesson) => lesson.id.equals(lessonId) & lesson.isRetired.not(),
-              ))
-              .getSingleOrNull();
-      if (row == null) return null;
+      final rows = await (_db.select(
+        _db.lessons,
+      )..where((lesson) => lesson.id.isIn(ids) & lesson.isRetired.not())).get();
+      if (rows.isEmpty) return const <LessonDetail>[];
 
       final sections =
           await (_db.select(_db.lessonContents)
-                ..where((section) => section.lessonId.equals(lessonId))
+                ..where((section) => section.lessonId.isIn(ids))
                 ..orderBy([(section) => OrderingTerm.asc(section.position)]))
               .get();
 
@@ -91,79 +94,114 @@ class DriftContentRepository implements ContentRepository {
               ),
             ])
             ..where(
-              _db.lessonVocabulary.lessonId.equals(lessonId) &
+              _db.lessonVocabulary.lessonId.isIn(ids) &
                   _db.vocabulary.isRetired.not(),
             )
             ..orderBy([OrderingTerm.asc(_db.lessonVocabulary.position)]);
-      final words = [
-        for (final result in await wordQuery.get())
-          result.readTable(_db.vocabulary),
-      ];
+      final links = await wordQuery.get();
+      // A word can belong to several lessons but is mapped once.
+      final wordRows = <String, VocabularyRow>{
+        for (final result in links)
+          result.readTable(_db.vocabulary).id: result.readTable(_db.vocabulary),
+      };
+      final entries = {
+        for (final entry in await _entries(wordRows.values.toList()))
+          entry.id: entry,
+      };
 
       final exercises =
           await (_db.select(_db.exercises)
                 ..where(
                   (exercise) =>
-                      exercise.lessonId.equals(lessonId) &
-                      exercise.isRetired.not(),
+                      exercise.lessonId.isIn(ids) & exercise.isRetired.not(),
                 )
                 ..orderBy([(exercise) => OrderingTerm.asc(exercise.sortOrder)]))
               .get();
-      final options =
-          await (_db.select(_db.exerciseOptions)
-                ..where(
-                  (option) => option.exerciseId.isIn(
-                    exercises.map((exercise) => exercise.id),
-                  ),
-                )
-                ..orderBy([(option) => OrderingTerm.asc(option.position)]))
-              .get();
+      final options = await _options([for (final e in exercises) e.id]);
 
       final readings =
           await (_db.select(_db.readingPassages)..where(
                 (passage) =>
-                    passage.lessonId.equals(lessonId) & passage.isRetired.not(),
+                    passage.lessonId.isIn(ids) & passage.isRetired.not(),
               ))
               .get();
 
-      List<Exercise> stage(ExerciseStage wanted) => [
-        for (final exercise in exercises)
-          if (exercise.stage == wanted.name) _exercise(exercise, options),
+      final byId = {for (final row in rows) row.id: row};
+      return [
+        for (final id in ids)
+          if (byId[id] case final row?)
+            LessonDetail(
+              id: row.id,
+              title: LocalizedText(en: row.titleEn, bn: row.titleBn),
+              description: LocalizedText(
+                en: row.descriptionEn,
+                bn: row.descriptionBn,
+              ),
+              objective: LocalizedText(
+                en: row.objectiveEn,
+                bn: row.objectiveBn,
+              ),
+              estimatedMinutes: row.estimatedMinutes,
+              sections: [
+                for (final section in sections)
+                  if (section.lessonId == id)
+                    LessonSection(
+                      kind: SectionKind.values.byName(section.kind),
+                      text: LocalizedText(
+                        en: section.textEn,
+                        bn: section.textBn,
+                      ),
+                      incorrect: section.incorrectEn,
+                    ),
+              ],
+              vocabulary: [
+                for (final link in links)
+                  if (link.readTable(_db.lessonVocabulary).lessonId == id)
+                    entries[link.readTable(_db.vocabulary).id]!,
+              ],
+              practice: [
+                for (final exercise in exercises)
+                  if (exercise.lessonId == id &&
+                      exercise.stage == ExerciseStage.practice.name)
+                    _exercise(exercise, options[exercise.id]),
+              ],
+              assessment: [
+                for (final exercise in exercises)
+                  if (exercise.lessonId == id &&
+                      exercise.stage == ExerciseStage.assessment.name)
+                    _exercise(exercise, options[exercise.id]),
+              ],
+              readings: [
+                for (final passage in readings)
+                  if (passage.lessonId == id)
+                    ReadingPassage(
+                      id: passage.id,
+                      titleEn: passage.titleEn,
+                      bodyEn: passage.bodyEn,
+                    ),
+              ],
+            ),
       ];
-
-      return LessonDetail(
-        id: row.id,
-        title: LocalizedText(en: row.titleEn, bn: row.titleBn),
-        description: LocalizedText(
-          en: row.descriptionEn,
-          bn: row.descriptionBn,
-        ),
-        objective: LocalizedText(en: row.objectiveEn, bn: row.objectiveBn),
-        estimatedMinutes: row.estimatedMinutes,
-        sections: [
-          for (final section in sections)
-            LessonSection(
-              kind: SectionKind.values.byName(section.kind),
-              text: LocalizedText(en: section.textEn, bn: section.textBn),
-              incorrect: section.incorrectEn,
-            ),
-        ],
-        vocabulary: await _entries(words),
-        practice: stage(ExerciseStage.practice),
-        assessment: stage(ExerciseStage.assessment),
-        readings: [
-          for (final passage in readings)
-            ReadingPassage(
-              id: passage.id,
-              titleEn: passage.titleEn,
-              bodyEn: passage.bodyEn,
-            ),
-        ],
-      );
     });
   }
 
-  Exercise _exercise(ExerciseRow row, List<ExerciseOptionRow> options) =>
+  /// Options of the given exercises, in order, grouped by exercise.
+  Future<Map<String, List<ExerciseOptionRow>>> _options(
+    List<String> exerciseIds,
+  ) async {
+    final rows =
+        await (_db.select(_db.exerciseOptions)
+              ..where((row) => row.exerciseId.isIn(exerciseIds))
+              ..orderBy([(row) => OrderingTerm.asc(row.position)]))
+            .get();
+    final result = <String, List<ExerciseOptionRow>>{};
+    for (final row in rows) {
+      (result[row.exerciseId] ??= []).add(row);
+    }
+    return result;
+  }
+
+  Exercise _exercise(ExerciseRow row, List<ExerciseOptionRow>? options) =>
       Exercise(
         id: row.id,
         type: ExerciseType.values.byName(row.type),
@@ -174,9 +212,8 @@ class DriftContentRepository implements ContentRepository {
           bn: row.explanationBn,
         ),
         options: [
-          for (final option in options)
-            if (option.exerciseId == row.id)
-              AnswerOption(answer: option.answer, isCorrect: option.isCorrect),
+          for (final option in options ?? const <ExerciseOptionRow>[])
+            AnswerOption(answer: option.answer, isCorrect: option.isCorrect),
         ],
       );
 
@@ -186,16 +223,12 @@ class DriftContentRepository implements ContentRepository {
     final rows = await (_db.select(
       _db.exercises,
     )..where((row) => row.id.isIn(ids) & row.isRetired.not())).get();
-    final options =
-        await (_db.select(_db.exerciseOptions)
-              ..where((row) => row.exerciseId.isIn(ids))
-              ..orderBy([(row) => OrderingTerm.asc(row.position)]))
-            .get();
+    final options = await _options(ids);
     return {
       for (final row in rows)
         row.id: ExerciseRef(
           lessonId: row.lessonId,
-          exercise: _exercise(row, options),
+          exercise: _exercise(row, options[row.id]),
         ),
     };
   }

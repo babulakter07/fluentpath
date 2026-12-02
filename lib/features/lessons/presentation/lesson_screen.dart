@@ -1,4 +1,5 @@
 import 'package:fluentpath/core/design_system/design_system.dart';
+import 'package:fluentpath/core/speech/speech_output.dart';
 import 'package:fluentpath/core/state/learner_data_revision.dart';
 import 'package:fluentpath/features/content/data/content_providers.dart';
 import 'package:fluentpath/features/content/domain/content_repository.dart';
@@ -39,30 +40,47 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   bool _passed = false;
   late final StudyTracker _tracker;
   int? _profileId;
+  bool _starting = false;
+  late final SpeechOutput _speech;
 
   @override
   void initState() {
     super.initState();
     _tracker = StudyTracker(ref, 'lesson');
+    _speech = ref.read(speechOutputProvider);
   }
 
   @override
   void dispose() {
-    _tracker.finish();
+    _speech.stop();
+    _tracker.close();
     super.dispose();
   }
 
   Future<void> _startPractice(LessonDetail lesson) async {
-    final profile = await ref.read(currentProfileProvider.future);
-    _profileId = profile.id;
-    await ref
-        .read(progressRepositoryProvider)
-        .startLesson(profile.id, lesson.id);
-    await ref
-        .read(studyVocabularyRepositoryProvider)
-        .addToReview(profile.id, lesson.vocabulary.map((word) => word.id));
-    ref.read(learnerDataRevisionProvider.notifier).bump();
-    if (mounted) setState(() => _phase = _Phase.practice);
+    if (_starting) return;
+    _starting = true;
+    final messenger = ScaffoldMessenger.of(context);
+    final failed = AppLocalizations.of(context).progressSaveError;
+    try {
+      final profile = await ref.read(currentProfileProvider.future);
+      _profileId = profile.id;
+      await ref
+          .read(progressRepositoryProvider)
+          .startLesson(profile.id, lesson.id);
+      await ref
+          .read(studyVocabularyRepositoryProvider)
+          .addToReview(profile.id, lesson.vocabulary.map((word) => word.id));
+      if (!mounted) return;
+      ref.read(learnerDataRevisionProvider.notifier).bump();
+      setState(() => _phase = _Phase.practice);
+    } catch (error, stackTrace) {
+      FlutterError.reportError(
+        FlutterErrorDetails(exception: error, stack: stackTrace),
+      );
+      messenger.showSnackBar(SnackBar(content: Text(failed)));
+    }
+    _starting = false;
   }
 
   Future<void> _record(AnsweredQuestion answer) async {

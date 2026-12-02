@@ -1,31 +1,500 @@
 {
   "formatVersion": 1,
   "packId": "starter-b2",
-  "contentVersion": 1,
+  "contentVersion": 3,
   "levelCode": "B2",
   "grammarTopics": [
     {
       "id": "b2-third-conditional",
       "title": { "en": "Third Conditional", "bn": "Third Conditional" },
       "summary": { "en": "Imagine a different past and its different result.", "bn": "অতীতে অন্যরকম কিছু ঘটলে ফলাফল কী হতো তা কল্পনা করুন।" }
+    },
+    {
+      "id": "b2-mixed-conditionals",
+      "title": { "en": "Mixed Conditionals", "bn": "Mixed Conditionals (মিশ্র শর্তবাক্য)" },
+      "summary": { "en": "Connect an unreal past with the present, or an unreal general state with a past result.", "bn": "অবাস্তব অতীতকে বর্তমানের সঙ্গে, কিংবা অবাস্তব কোনো স্থায়ী অবস্থাকে অতীতের ফলাফলের সঙ্গে যুক্ত করুন।" }
+    },
+    {
+      "id": "b2-passive-causative",
+      "title": { "en": "Advanced Passive and Causative", "bn": "উন্নত Passive ও Causative" },
+      "summary": { "en": "Focus on actions and results, and say that you arrange for someone to do something.", "bn": "কাজ ও ফলাফলের ওপর জোর দিন এবং অন্যকে দিয়ে কাজ করানোর কথা বলুন।" }
+    },
+    {
+      "id": "b2-deduction-modals",
+      "title": { "en": "Modals of Deduction and Past Modals", "bn": "অনুমানসূচক Modal ও Past Modal" },
+      "summary": { "en": "Show how certain you are about present and past situations.", "bn": "বর্তমান ও অতীতের পরিস্থিতি নিয়ে আপনি কতটা নিশ্চিত তা প্রকাশ করুন।" }
+    },
+    {
+      "id": "b2-gerunds-infinitives",
+      "title": { "en": "Gerunds, Infinitives and Work Phrasal Verbs", "bn": "Gerund, Infinitive ও কাজের Phrasal Verb" },
+      "summary": { "en": "Choose the correct verb pattern and use common phrasal verbs at work.", "bn": "সঠিক verb pattern বেছে নিন এবং কর্মক্ষেত্রের প্রচলিত phrasal verb ব্যবহার করুন।" }
+    },
+    {
+      "id": "b2-narrative-tenses",
+      "title": { "en": "Narrative Tenses and Linking Words", "bn": "Narrative Tense ও সংযোজক শব্দ" },
+      "summary": { "en": "Tell a clear story using past tenses and link ideas smoothly.", "bn": "অতীত কাল ব্যবহার করে স্পষ্টভাবে ঘটনা বলুন এবং ভাবগুলো সাবলীলভাবে যুক্ত করুন।" }
     }
   ],
   "vocabulary": [
     {
-      "id": "b2-deadline", "word": "deadline", "partOfSpeech": "noun", "ipa": "ˈdedlaɪn",
-      "definitionEn": "The latest time by which something must be finished.", "meaningBn": "কাজ শেষ করার শেষ সময়সীমা", "category": "work",
+      "id": "b2-deadline",
+      "word": "deadline",
+      "partOfSpeech": "noun",
+      "ipa": "ˈdedlaɪn",
+      "definitionEn": "The latest time by which something must be finished.",
+      "meaningBn": "কাজ শেষ করার শেষ সময়সীমা",
+      "category": "work",
       "examples": [ { "en": "The team met the deadline.", "bn": "দলটি সময়সীমার মধ্যে কাজ শেষ করেছিল।" } ]
     },
     {
-      "id": "b2-priority", "word": "priority", "partOfSpeech": "noun", "ipa": "praɪˈɔːrəti",
-      "definitionEn": "Something that is more important than other things and should be done first.", "meaningBn": "অগ্রাধিকার", "category": "work",
+      "id": "b2-priority",
+      "word": "priority",
+      "partOfSpeech": "noun",
+      "ipa": "praɪˈɔːrəti",
+      "definitionEn": "Something that is more important than other things and should be done first.",
+      "meaningBn": "অগ্রাধিকার",
+      "category": "work",
       "examples": [ { "en": "Security is our top priority.", "bn": "নিরাপত্তা আমাদের সর্বোচ্চ অগ্রাধিকার।" } ]
     },
     {
-      "id": "b2-prevent", "word": "prevent", "partOfSpeech": "verb", "ipa": "prɪˈvent",
-      "definitionEn": "To stop something from happening.", "meaningBn": "প্রতিরোধ করা; ঘটতে না দেওয়া", "category": "problem solving",
+      "id": "b2-prevent",
+      "word": "prevent",
+      "partOfSpeech": "verb",
+      "ipa": "prɪˈvent",
+      "definitionEn": "To stop something from happening.",
+      "meaningBn": "প্রতিরোধ করা; ঘটতে না দেওয়া",
+      "category": "problem solving",
       "antonyms": ["allow", "cause"],
       "examples": [ { "en": "Regular testing can prevent serious errors.", "bn": "নিয়মিত পরীক্ষা গুরুতর ত্রুটি প্রতিরোধ করতে পারে।" } ]
+    },
+    {
+      "id": "b2-consequence",
+      "word": "consequence",
+      "partOfSpeech": "noun",
+      "ipa": "ˈkɑːnsəkwens",
+      "definitionEn": "A result of an action or situation, often an unwelcome one.",
+      "meaningBn": "পরিণাম; ফলাফল",
+      "category": "decisions",
+      "synonyms": ["result", "outcome"],
+      "examples": [ { "en": "Every decision has consequences.", "bn": "প্রতিটি সিদ্ধান্তেরই পরিণাম আছে।" } ]
+    },
+    {
+      "id": "b2-regret",
+      "word": "regret",
+      "partOfSpeech": "verb",
+      "ipa": "rɪˈɡret",
+      "definitionEn": "To feel sorry about something you did or did not do.",
+      "meaningBn": "অনুশোচনা করা; আফসোস করা",
+      "category": "feelings",
+      "examples": [ { "en": "I don't regret changing my career.", "bn": "পেশা বদলানো নিয়ে আমার কোনো আফসোস নেই।" } ]
+    },
+    {
+      "id": "b2-hindsight",
+      "word": "hindsight",
+      "partOfSpeech": "noun",
+      "ipa": "ˈhaɪndsaɪt",
+      "definitionEn": "The ability to understand a situation only after it has happened.",
+      "meaningBn": "ঘটনা ঘটে যাওয়ার পরে আসা উপলব্ধি",
+      "category": "reflection",
+      "antonyms": ["foresight"],
+      "examples": [ { "en": "With hindsight, I should have asked for help.", "bn": "এখন পেছন ফিরে দেখলে বুঝি, আমার সাহায্য চাওয়া উচিত ছিল।" } ]
+    },
+    {
+      "id": "b2-pursue",
+      "word": "pursue",
+      "partOfSpeech": "verb",
+      "ipa": "pərˈsuː",
+      "definitionEn": "To try to achieve something, or to continue with it, over a period of time.",
+      "meaningBn": "(লক্ষ্য বা পেশা) অনুসরণ করা; অর্জনের চেষ্টা করা",
+      "category": "career",
+      "examples": [ { "en": "She decided to pursue a career in data science.", "bn": "তিনি ডেটা সায়েন্সে পেশা গড়ার সিদ্ধান্ত নিলেন।" } ]
+    },
+    {
+      "id": "b2-relocate",
+      "word": "relocate",
+      "partOfSpeech": "verb",
+      "ipa": "ˌriːˈloʊkeɪt",
+      "definitionEn": "To move to a new place to live or work.",
+      "meaningBn": "অন্য জায়গায় স্থানান্তরিত হওয়া",
+      "category": "career",
+      "examples": [ { "en": "He relocated to Chattogram for his new job.", "bn": "নতুন চাকরির জন্য তিনি চট্টগ্রামে চলে যান।" } ]
+    },
+    {
+      "id": "b2-setback",
+      "word": "setback",
+      "partOfSpeech": "noun",
+      "ipa": "ˈsetbæk",
+      "definitionEn": "A problem that delays progress or makes a situation worse.",
+      "meaningBn": "বাধা; অগ্রগতিতে ধাক্কা",
+      "category": "problem solving",
+      "synonyms": ["obstacle"],
+      "antonyms": ["breakthrough"],
+      "examples": [ { "en": "Losing the client was a serious setback.", "bn": "ক্লায়েন্টটি হারানো ছিল একটি বড় ধাক্কা।" } ]
+    },
+    {
+      "id": "b2-qualification",
+      "word": "qualification",
+      "partOfSpeech": "noun",
+      "ipa": "ˌkwɑːlɪfɪˈkeɪʃən",
+      "definitionEn": "An official record showing that you have completed a course or have a particular skill.",
+      "meaningBn": "যোগ্যতা (ডিগ্রি বা সনদ)",
+      "category": "career",
+      "examples": [ { "en": "This role requires a professional qualification.", "bn": "এই পদের জন্য পেশাগত যোগ্যতা প্রয়োজন।" } ]
+    },
+    {
+      "id": "b2-turning-point",
+      "word": "turning point",
+      "partOfSpeech": "noun",
+      "ipa": "ˈtɜːrnɪŋ pɔɪnt",
+      "definitionEn": "A time when an important change begins.",
+      "meaningBn": "মোড় ঘোরানো মুহূর্ত",
+      "category": "reflection",
+      "examples": [ { "en": "The internship was a turning point in my life.", "bn": "ইন্টার্নশিপটি ছিল আমার জীবনের মোড় ঘোরানো ঘটনা।" } ]
+    },
+    {
+      "id": "b2-inspect",
+      "word": "inspect",
+      "partOfSpeech": "verb",
+      "ipa": "ɪnˈspekt",
+      "definitionEn": "To look at something carefully to check its condition or quality.",
+      "meaningBn": "খুঁটিয়ে পরীক্ষা করা; পরিদর্শন করা",
+      "category": "workplace",
+      "synonyms": ["examine"],
+      "examples": [ { "en": "An engineer will inspect the equipment.", "bn": "একজন প্রকৌশলী যন্ত্রপাতিগুলো পরীক্ষা করবেন।" } ]
+    },
+    {
+      "id": "b2-maintenance",
+      "word": "maintenance",
+      "partOfSpeech": "noun",
+      "ipa": "ˈmeɪntənəns",
+      "definitionEn": "The work needed to keep something in good condition.",
+      "meaningBn": "রক্ষণাবেক্ষণ",
+      "category": "workplace",
+      "synonyms": ["upkeep"],
+      "examples": [ { "en": "The elevator is closed for maintenance.", "bn": "রক্ষণাবেক্ষণের জন্য লিফটটি বন্ধ আছে।" } ]
+    },
+    {
+      "id": "b2-contractor",
+      "word": "contractor",
+      "partOfSpeech": "noun",
+      "ipa": "ˈkɑːntræktər",
+      "definitionEn": "A person or company that is paid to do a particular job for another person or organization.",
+      "meaningBn": "ঠিকাদার; চুক্তিভিত্তিক সেবাদাতা",
+      "category": "business",
+      "examples": [ { "en": "We hired a contractor to repair the roof.", "bn": "ছাদ মেরামতের জন্য আমরা একজন ঠিকাদার নিয়োগ করেছি।" } ]
+    },
+    {
+      "id": "b2-audit",
+      "word": "audit",
+      "partOfSpeech": "noun",
+      "ipa": "ˈɔːdɪt",
+      "definitionEn": "An official examination of an organization's accounts, systems or processes.",
+      "meaningBn": "নিরীক্ষা",
+      "category": "business",
+      "examples": [ { "en": "The company passed its security audit.", "bn": "কোম্পানিটি নিরাপত্তা নিরীক্ষায় উত্তীর্ণ হয়েছে।" } ]
+    },
+    {
+      "id": "b2-outsource",
+      "word": "outsource",
+      "partOfSpeech": "verb",
+      "ipa": "ˈaʊtsɔːrs",
+      "definitionEn": "To pay an outside company to do work that could be done inside your organization.",
+      "meaningBn": "বাইরের প্রতিষ্ঠানকে দিয়ে কাজ করানো",
+      "category": "business",
+      "examples": [ { "en": "They outsource their payroll to another firm.", "bn": "তারা বেতন ব্যবস্থাপনার কাজ অন্য একটি প্রতিষ্ঠানকে দিয়ে করায়।" } ]
+    },
+    {
+      "id": "b2-authorize",
+      "word": "authorize",
+      "partOfSpeech": "verb",
+      "ipa": "ˈɔːθəraɪz",
+      "definitionEn": "To give official permission for something.",
+      "meaningBn": "অনুমোদন দেওয়া",
+      "category": "business",
+      "synonyms": ["approve"],
+      "antonyms": ["forbid"],
+      "examples": [ { "en": "Only a manager can authorize this payment.", "bn": "শুধু একজন ম্যানেজার এই অর্থপ্রদান অনুমোদন করতে পারেন।" } ]
+    },
+    {
+      "id": "b2-renovate",
+      "word": "renovate",
+      "partOfSpeech": "verb",
+      "ipa": "ˈrenəveɪt",
+      "definitionEn": "To repair and improve a building or room.",
+      "meaningBn": "সংস্কার করা",
+      "category": "workplace",
+      "synonyms": ["refurbish"],
+      "examples": [ { "en": "The company is renovating the meeting rooms.", "bn": "কোম্পানিটি মিটিং রুমগুলো সংস্কার করছে।" } ]
+    },
+    {
+      "id": "b2-procedure",
+      "word": "procedure",
+      "partOfSpeech": "noun",
+      "ipa": "prəˈsiːdʒər",
+      "definitionEn": "An official or usual way of doing something.",
+      "meaningBn": "কার্যপ্রণালি; নির্ধারিত পদ্ধতি",
+      "category": "workplace",
+      "examples": [ { "en": "Please follow the safety procedure.", "bn": "অনুগ্রহ করে নিরাপত্তা পদ্ধতি অনুসরণ করুন।" } ]
+    },
+    {
+      "id": "b2-evidence",
+      "word": "evidence",
+      "partOfSpeech": "noun",
+      "ipa": "ˈevɪdəns",
+      "definitionEn": "Facts or signs that show whether something is true.",
+      "meaningBn": "প্রমাণ",
+      "category": "problem solving",
+      "synonyms": ["proof"],
+      "examples": [ { "en": "There is no evidence of an attack.", "bn": "কোনো আক্রমণের প্রমাণ নেই।" } ]
+    },
+    {
+      "id": "b2-rule-out",
+      "word": "rule out",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "ˌruːl ˈaʊt",
+      "definitionEn": "To decide that something is not possible or is not the cause.",
+      "meaningBn": "সম্ভাবনা বাতিল করা",
+      "category": "problem solving",
+      "synonyms": ["eliminate", "exclude"],
+      "examples": [ { "en": "We can't rule out a hardware fault.", "bn": "হার্ডওয়্যারের ত্রুটির সম্ভাবনা আমরা বাতিল করতে পারছি না।" } ]
+    },
+    {
+      "id": "b2-investigate",
+      "word": "investigate",
+      "partOfSpeech": "verb",
+      "ipa": "ɪnˈvestɪɡeɪt",
+      "definitionEn": "To examine something carefully in order to discover the facts.",
+      "meaningBn": "তদন্ত করা; অনুসন্ধান করা",
+      "category": "problem solving",
+      "examples": [ { "en": "The team is investigating the cause.", "bn": "দলটি কারণ অনুসন্ধান করছে।" } ]
+    },
+    {
+      "id": "b2-outage",
+      "word": "outage",
+      "partOfSpeech": "noun",
+      "ipa": "ˈaʊtɪdʒ",
+      "definitionEn": "A period when a service or power supply is not working.",
+      "meaningBn": "পরিষেবা বা বিদ্যুৎ বন্ধ থাকার সময়",
+      "category": "technology",
+      "examples": [ { "en": "The outage lasted for two hours.", "bn": "দুই ঘণ্টা পরিষেবা বন্ধ ছিল।" } ]
+    },
+    {
+      "id": "b2-overlook",
+      "word": "overlook",
+      "partOfSpeech": "verb",
+      "ipa": "ˌoʊvərˈlʊk",
+      "definitionEn": "To fail to notice or consider something.",
+      "meaningBn": "নজর এড়িয়ে যাওয়া; খেয়াল না করা",
+      "category": "problem solving",
+      "synonyms": ["miss"],
+      "antonyms": ["notice"],
+      "examples": [ { "en": "Someone may have overlooked the warning.", "bn": "কেউ হয়তো সতর্কবার্তাটি খেয়াল করেননি।" } ]
+    },
+    {
+      "id": "b2-malfunction",
+      "word": "malfunction",
+      "partOfSpeech": "noun",
+      "ipa": "ˌmælˈfʌŋkʃən",
+      "definitionEn": "A failure of a machine or system to work correctly.",
+      "meaningBn": "যান্ত্রিক ত্রুটি",
+      "category": "technology",
+      "synonyms": ["fault"],
+      "examples": [ { "en": "A sensor malfunction triggered the alarm.", "bn": "সেন্সরের ত্রুটির কারণে অ্যালার্মটি বেজে ওঠে।" } ]
+    },
+    {
+      "id": "b2-plausible",
+      "word": "plausible",
+      "partOfSpeech": "adjective",
+      "ipa": "ˈplɔːzəbəl",
+      "definitionEn": "Seeming reasonable and likely to be true.",
+      "meaningBn": "বিশ্বাসযোগ্য; সত্য হওয়া সম্ভব বলে মনে হয় এমন",
+      "category": "reasoning",
+      "synonyms": ["believable"],
+      "antonyms": ["implausible"],
+      "examples": [ { "en": "That is a plausible explanation.", "bn": "এটি একটি বিশ্বাসযোগ্য ব্যাখ্যা।" } ]
+    },
+    {
+      "id": "b2-apparently",
+      "word": "apparently",
+      "partOfSpeech": "adverb",
+      "ipa": "əˈperəntli",
+      "definitionEn": "According to what you have heard or what seems to be true.",
+      "meaningBn": "শোনা যাচ্ছে; দেখে যা মনে হচ্ছে",
+      "category": "reasoning",
+      "synonyms": ["seemingly"],
+      "examples": [ { "en": "Apparently, the meeting has been moved.", "bn": "শোনা যাচ্ছে, মিটিংটি সরানো হয়েছে।" } ]
+    },
+    {
+      "id": "b2-follow-up",
+      "word": "follow up",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "ˌfɑːloʊ ˈʌp",
+      "definitionEn": "To take further action after an earlier meeting or message, often to check progress.",
+      "meaningBn": "পরে আবার খোঁজ নেওয়া বা পরবর্তী পদক্ষেপ নেওয়া",
+      "category": "work",
+      "examples": [ { "en": "I'll follow up with the client tomorrow.", "bn": "আমি আগামীকাল ক্লায়েন্টের সঙ্গে আবার যোগাযোগ করে খোঁজ নেব।" } ]
+    },
+    {
+      "id": "b2-put-off",
+      "word": "put off",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "ˌpʊt ˈɔːf",
+      "definitionEn": "To delay something until a later time.",
+      "meaningBn": "পিছিয়ে দেওয়া; স্থগিত করা",
+      "category": "work",
+      "synonyms": ["postpone", "delay"],
+      "examples": [ { "en": "They put off the meeting until Sunday.", "bn": "তারা মিটিংটি রবিবার পর্যন্ত পিছিয়ে দিল।" } ]
+    },
+    {
+      "id": "b2-carry-out",
+      "word": "carry out",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "ˌkæri ˈaʊt",
+      "definitionEn": "To do or complete a task, test or plan.",
+      "meaningBn": "সম্পাদন করা; পরিচালনা করা",
+      "category": "work",
+      "synonyms": ["conduct", "perform"],
+      "examples": [ { "en": "We carried out a customer survey.", "bn": "আমরা একটি গ্রাহক জরিপ পরিচালনা করেছি।" } ]
+    },
+    {
+      "id": "b2-take-on",
+      "word": "take on",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "ˌteɪk ˈɑːn",
+      "definitionEn": "To accept work or responsibility.",
+      "meaningBn": "(কাজ বা দায়িত্ব) নেওয়া",
+      "category": "work",
+      "synonyms": ["accept", "undertake"],
+      "examples": [ { "en": "I can't take on any more tasks this week.", "bn": "এই সপ্তাহে আমি আর কোনো কাজ নিতে পারছি না।" } ]
+    },
+    {
+      "id": "b2-look-into",
+      "word": "look into",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "ˌlʊk ˈɪntuː",
+      "definitionEn": "To examine a problem or question in order to find out more.",
+      "meaningBn": "খতিয়ে দেখা",
+      "category": "work",
+      "synonyms": ["investigate"],
+      "examples": [ { "en": "We'll look into your complaint.", "bn": "আমরা আপনার অভিযোগটি খতিয়ে দেখব।" } ]
+    },
+    {
+      "id": "b2-hand-over",
+      "word": "hand over",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "ˌhænd ˈoʊvər",
+      "definitionEn": "To give responsibility for something to another person.",
+      "meaningBn": "(দায়িত্ব) বুঝিয়ে দেওয়া; হস্তান্তর করা",
+      "category": "work",
+      "examples": [ { "en": "She handed over the project before her leave.", "bn": "ছুটিতে যাওয়ার আগে তিনি প্রকল্পটির দায়িত্ব বুঝিয়ে দেন।" } ]
+    },
+    {
+      "id": "b2-come-up-with",
+      "word": "come up with",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "ˌkʌm ˈʌp wɪð",
+      "definitionEn": "To think of an idea or solution.",
+      "meaningBn": "(ধারণা বা সমাধান) ভেবে বের করা",
+      "category": "work",
+      "synonyms": ["think of", "devise"],
+      "examples": [ { "en": "He came up with a useful solution.", "bn": "তিনি একটি কার্যকর সমাধান ভেবে বের করলেন।" } ]
+    },
+    {
+      "id": "b2-workload",
+      "word": "workload",
+      "partOfSpeech": "noun",
+      "ipa": "ˈwɜːrkloʊd",
+      "definitionEn": "The amount of work that a person or team has to do.",
+      "meaningBn": "কাজের চাপ; কাজের পরিমাণ",
+      "category": "work",
+      "examples": [ { "en": "My workload has increased this month.", "bn": "এই মাসে আমার কাজের চাপ বেড়েছে।" } ]
+    },
+    {
+      "id": "b2-eventually",
+      "word": "eventually",
+      "partOfSpeech": "adverb",
+      "ipa": "ɪˈventʃuəli",
+      "definitionEn": "After a long time or after many events.",
+      "meaningBn": "শেষ পর্যন্ত; অবশেষে",
+      "category": "linking",
+      "synonyms": ["finally"],
+      "examples": [ { "en": "We eventually found the missing file.", "bn": "শেষ পর্যন্ত আমরা হারানো ফাইলটি খুঁজে পেলাম।" } ]
+    },
+    {
+      "id": "b2-meanwhile",
+      "word": "meanwhile",
+      "partOfSpeech": "adverb",
+      "ipa": "ˈmiːnwaɪl",
+      "definitionEn": "During the same period of time.",
+      "meaningBn": "ইতিমধ্যে; একই সময়ে",
+      "category": "linking",
+      "synonyms": ["in the meantime"],
+      "examples": [ { "en": "I called the client. Meanwhile, Ria prepared the report.", "bn": "আমি ক্লায়েন্টকে ফোন করলাম। এই ফাঁকে রিয়া প্রতিবেদন তৈরি করলেন।" } ]
+    },
+    {
+      "id": "b2-consequently",
+      "word": "consequently",
+      "partOfSpeech": "adverb",
+      "ipa": "ˈkɑːnsəkwentli",
+      "definitionEn": "As a result.",
+      "meaningBn": "ফলস্বরূপ",
+      "category": "linking",
+      "synonyms": ["therefore", "as a result"],
+      "examples": [ { "en": "The road was closed. Consequently, we arrived late.", "bn": "রাস্তা বন্ধ ছিল। ফলে আমরা দেরিতে পৌঁছাই।" } ]
+    },
+    {
+      "id": "b2-nevertheless",
+      "word": "nevertheless",
+      "partOfSpeech": "adverb",
+      "ipa": "ˌnevərðəˈles",
+      "definitionEn": "In spite of what has just been said.",
+      "meaningBn": "তা সত্ত্বেও",
+      "category": "linking",
+      "synonyms": ["nonetheless"],
+      "examples": [ { "en": "The task was difficult. Nevertheless, we finished it.", "bn": "কাজটি কঠিন ছিল। তা সত্ত্বেও আমরা সেটি শেষ করেছি।" } ]
+    },
+    {
+      "id": "b2-restore",
+      "word": "restore",
+      "partOfSpeech": "verb",
+      "ipa": "rɪˈstɔːr",
+      "definitionEn": "To bring something back to its earlier condition or position.",
+      "meaningBn": "পুনরুদ্ধার করা",
+      "category": "technology",
+      "synonyms": ["recover"],
+      "examples": [ { "en": "They restored the files from a backup.", "bn": "তাঁরা ব্যাকআপ থেকে ফাইলগুলো পুনরুদ্ধার করেন।" } ]
+    },
+    {
+      "id": "b2-relieved",
+      "word": "relieved",
+      "partOfSpeech": "adjective",
+      "ipa": "rɪˈliːvd",
+      "definitionEn": "Happy because something bad has ended or has not happened.",
+      "meaningBn": "স্বস্তি পেয়েছেন এমন; নিশ্চিন্ত",
+      "category": "feelings",
+      "examples": [ { "en": "I was relieved to hear that everyone was safe.", "bn": "সবাই নিরাপদ আছে শুনে আমি স্বস্তি পেলাম।" } ]
+    },
+    {
+      "id": "b2-unexpectedly",
+      "word": "unexpectedly",
+      "partOfSpeech": "adverb",
+      "ipa": "ˌʌnɪkˈspektɪdli",
+      "definitionEn": "In a way that was not expected.",
+      "meaningBn": "অপ্রত্যাশিতভাবে",
+      "category": "storytelling",
+      "examples": [ { "en": "The screen unexpectedly turned black.", "bn": "স্ক্রিনটি অপ্রত্যাশিতভাবে কালো হয়ে গেল।" } ]
+    },
+    {
+      "id": "b2-beforehand",
+      "word": "beforehand",
+      "partOfSpeech": "adverb",
+      "ipa": "bɪˈfɔːrhænd",
+      "definitionEn": "Earlier than a particular event.",
+      "meaningBn": "আগে থেকে",
+      "category": "storytelling",
+      "synonyms": ["in advance"],
+      "antonyms": ["afterward"],
+      "examples": [ { "en": "We had tested the microphone beforehand.", "bn": "আমরা আগেই মাইক্রোফোনটি পরীক্ষা করে নিয়েছিলাম।" } ]
     }
   ],
   "courses": [
@@ -53,19 +522,25 @@
               ],
               "practice": [
                 {
-                  "id": "b2-review-p1", "type": "multipleChoice", "skill": "grammar",
+                  "id": "b2-review-p1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
                   "prompt": { "en": "If we ___ the server logs, we would have seen the warning.", "bn": "সঠিক রূপটি বেছে নিন।" },
                   "explanation": { "en": "The \"if\" clause takes the past perfect.", "bn": "\"if\" অংশে past perfect বসে।" },
                   "options": [ { "text": "had checked", "correct": true }, { "text": "would check", "correct": false }, { "text": "have checked", "correct": false } ]
                 },
                 {
-                  "id": "b2-review-p2", "type": "fillBlank", "skill": "grammar",
+                  "id": "b2-review-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
                   "prompt": { "en": "If I had left earlier, I would have ___ the train. (catch)", "bn": "বন্ধনীর verb-টির past participle লিখুন।" },
                   "explanation": { "en": "The past participle of \"catch\" is \"caught\".", "bn": "\"catch\"-এর past participle \"caught\"।" },
                   "acceptedAnswers": ["caught"]
                 },
                 {
-                  "id": "b2-review-p3", "type": "multipleChoice", "skill": "vocabulary",
+                  "id": "b2-review-p3",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
                   "prompt": { "en": "Which word means \"to stop something from happening\"?", "bn": "কোন শব্দটির অর্থ \"কোনো কিছু ঘটতে না দেওয়া\"?" },
                   "explanation": { "en": "To prevent something is to stop it from happening.", "bn": "Prevent মানে কোনো কিছু ঘটতে না দেওয়া।" },
                   "options": [ { "text": "prevent", "correct": true }, { "text": "predict", "correct": false }, { "text": "prepare", "correct": false } ]
@@ -73,25 +548,677 @@
               ],
               "assessment": [
                 {
-                  "id": "b2-review-a1", "type": "multipleChoice", "skill": "grammar",
+                  "id": "b2-review-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
                   "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
                   "explanation": { "en": "Past perfect in the \"if\" clause, \"would have\" in the result.", "bn": "\"if\" অংশে past perfect, ফলাফল অংশে \"would have\"।" },
                   "options": [ { "text": "If she had asked, I would have helped.", "correct": true }, { "text": "If she would have asked, I had helped.", "correct": false }, { "text": "If she asked, I would have help.", "correct": false } ]
                 },
                 {
-                  "id": "b2-review-a2", "type": "fillBlank", "skill": "grammar",
+                  "id": "b2-review-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
                   "prompt": { "en": "If they had told us, we could have ___ the delay. (prevent)", "bn": "বন্ধনীর verb-টির past participle লিখুন।" },
                   "explanation": { "en": "Use the past participle after \"could have\".", "bn": "\"could have\"-এর পরে past participle বসে।" },
                   "acceptedAnswers": ["prevented"]
                 },
                 {
-                  "id": "b2-review-a3", "type": "multipleChoice", "skill": "reading",
+                  "id": "b2-review-a3",
+                  "type": "multipleChoice",
+                  "skill": "reading",
                   "prompt": { "en": "Read the passage \"A Release Review\". Why did the team miss the deadline?", "bn": "\"A Release Review\" অনুচ্ছেদটি পড়ুন। দলটি কেন সময়সীমা পার করেছিল?" },
                   "explanation": { "en": "The passage says testing began late, so a serious error was found close to the release.", "bn": "অনুচ্ছেদে বলা হয়েছে, পরীক্ষা দেরিতে শুরু হওয়ায় রিলিজের কাছাকাছি সময়ে একটি গুরুতর ত্রুটি ধরা পড়ে।" },
                   "options": [ { "text": "Testing started too late.", "correct": true }, { "text": "The client cancelled the project.", "correct": false }, { "text": "The team was too small to write the code.", "correct": false } ]
+                },
+                {
+                  "id": "b2-review-a4",
+                  "type": "fillBlank",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"A Release Review\". The team discovered the payment error only ___ days before the release.", "bn": "\"A Release Review\" অনুচ্ছেদটি পড়ে সংখ্যাটি লিখুন।" },
+                  "explanation": { "en": "The passage says the error was discovered only two days before the release.", "bn": "অনুচ্ছেদে বলা হয়েছে, রিলিজের মাত্র দুই দিন আগে ত্রুটিটি ধরা পড়ে।" },
+                  "acceptedAnswers": ["two", "2"]
+                },
+                {
+                  "id": "b2-review-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"A Release Review\". Which part of the work finished on schedule?", "bn": "\"A Release Review\" অনুচ্ছেদটি পড়ুন। কাজের কোন অংশটি সময়মতো শেষ হয়েছিল?" },
+                  "explanation": { "en": "The passage says development finished on schedule.", "bn": "অনুচ্ছেদে বলা হয়েছে, development সময়মতো শেষ হয়েছিল।" },
+                  "options": [ { "text": "testing", "correct": false }, { "text": "fixing the payment error", "correct": false }, { "text": "development", "correct": true } ]
                 }
               ],
               "reading": { "id": "b2-reading-release", "titleEn": "A Release Review", "bodyEn": "Our team missed last month's release deadline by four days. Development finished on schedule, but testing did not begin until the final week. As a result, we discovered a serious payment error only two days before the release. If testing had started earlier, we could have fixed the error without delaying our customers. For the next release, early testing will be a priority." }
+            }
+          ]
+        },
+        {
+          "id": "b2-career-decisions",
+          "title": { "en": "Career Decisions", "bn": "পেশাগত সিদ্ধান্ত" },
+          "lessons": [
+            {
+              "id": "b2-mixed-conditionals-lesson",
+              "title": { "en": "How the Past Shapes the Present", "bn": "অতীত কীভাবে বর্তমানকে গড়ে" },
+              "description": { "en": "Talk about career choices and their effects across different times.", "bn": "পেশাগত সিদ্ধান্ত এবং ভিন্ন ভিন্ন সময়ে তার প্রভাব নিয়ে কথা বলুন।" },
+              "objective": { "en": "You can choose between third and mixed conditionals to show when the condition and the result happen.", "bn": "শর্ত ও ফলাফল কোন সময়ের, তা বোঝাতে আপনি third ও mixed conditional-এর মধ্যে সঠিকটি বেছে নিতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "b2-mixed-conditionals",
+              "vocabularyIds": ["b2-consequence", "b2-regret", "b2-hindsight", "b2-pursue", "b2-relocate", "b2-setback", "b2-qualification", "b2-turning-point"],
+              "sections": [
+                { "kind": "explanation", "en": "A third conditional keeps both the condition and the result in the past. A mixed conditional joins two different times. One common type has a past condition and a present result: \"if\" + past perfect, then \"would\" + base verb (or \"would be\" + -ing). Words such as \"now\" and \"today\" often show that the result is in the present.", "bn": "Third conditional-এ শর্ত ও ফলাফল দুটিই অতীতের। Mixed conditional দুটি ভিন্ন সময়কে যুক্ত করে। একটি প্রচলিত ধরনে শর্ত অতীতের আর ফলাফল বর্তমানের: \"if\" + past perfect, তারপর \"would\" + verb-এর মূল রূপ (বা \"would be\" + -ing)। \"now\" ও \"today\"-এর মতো শব্দ প্রায়ই বোঝায় যে ফলাফলটি বর্তমানের।" },
+                { "kind": "explanation", "en": "Another common type has a present or general condition and a past result: \"if\" + past simple, then \"would have\" + past participle. Use it when a lasting fact, such as a person's character or ability, affected something that happened earlier. With the verb \"be\", \"were\" can be used with every subject and is preferred in formal English.", "bn": "আরেকটি প্রচলিত ধরনে শর্তটি বর্তমানের বা সব সময়ের জন্য প্রযোজ্য, আর ফলাফল অতীতের: \"if\" + past simple, তারপর \"would have\" + past participle। কারও স্বভাব বা দক্ষতার মতো কোনো স্থায়ী বিষয় আগের কোনো ঘটনায় প্রভাব ফেলেছে বোঝাতে এটি ব্যবহার করুন। \"be\" verb-এর ক্ষেত্রে সব subject-এর সঙ্গে \"were\" বসতে পারে এবং আনুষ্ঠানিক ইংরেজিতে এটিই বেশি পছন্দনীয়।" },
+                { "kind": "example", "en": "If I had accepted that offer, I would be living in Singapore now.", "bn": "আমি প্রস্তাবটি গ্রহণ করলে এখন সিঙ্গাপুরে থাকতাম।" },
+                { "kind": "example", "en": "If she hadn't completed the course, she wouldn't have this job today.", "bn": "তিনি কোর্সটি শেষ না করলে আজ এই চাকরিটি তাঁর থাকত না।" },
+                { "kind": "example", "en": "If he were more organized, he wouldn't have missed the interview.", "bn": "তিনি আরও গোছানো স্বভাবের হলে সাক্ষাৎকারটি হাতছাড়া করতেন না।" },
+                { "kind": "example", "en": "If I spoke Japanese, I would have applied for the position in Tokyo.", "bn": "আমি জাপানি ভাষা বলতে পারলে টোকিওর পদটির জন্য আবেদন করতাম।" },
+                { "kind": "commonMistake", "incorrect": "If I had studied programming, I would have been a developer now.", "en": "If I had studied programming, I would be a developer now.", "bn": "ফলাফলটি বর্তমানের (now), তাই \"would have been\" নয়, \"would be\" বসবে।" },
+                { "kind": "commonMistake", "incorrect": "If I would be more confident, I would have asked for a raise.", "en": "If I were more confident, I would have asked for a raise.", "bn": "প্রমিত ইংরেজিতে এ ধরনের \"if\" অংশে \"would\" বসে না; বর্তমানের অবাস্তব শর্তের জন্য past simple (were) ব্যবহার করুন।" }
+              ],
+              "practice": [
+                {
+                  "id": "b2-mixed-p1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "If I had saved more money last year, I ___ so worried about the rent now.", "bn": "বাক্যের সময় লক্ষ করে সঠিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "The condition is past and the result is present, so use \"wouldn't be\".", "bn": "শর্ত অতীতের আর ফলাফল বর্তমানের, তাই \"wouldn't be\" বসে।" },
+                  "options": [ { "text": "wouldn't be", "correct": true }, { "text": "won't be", "correct": false }, { "text": "hadn't been", "correct": false } ]
+                },
+                {
+                  "id": "b2-mixed-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "If she had taken that job, she ___ in London now. (would + live)", "bn": "বন্ধনীর শব্দগুলো ব্যবহার করে বর্তমানের ফলাফলটি লিখুন।" },
+                  "explanation": { "en": "For a present result, use \"would be living\" or \"would live\".", "bn": "বর্তমানের ফলাফল বোঝাতে \"would be living\" বা \"would live\" বসে।" },
+                  "acceptedAnswers": ["would be living", "would live"]
+                },
+                {
+                  "id": "b2-mixed-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Which sentence links a past action to a present result?", "bn": "কোন বাক্যটি অতীতের কাজকে বর্তমানের ফলাফলের সঙ্গে যুক্ত করে?" },
+                  "explanation": { "en": "\"Had joined\" is past, and \"would be ... today\" is present.", "bn": "\"had joined\" অতীতের আর \"would be ... today\" বর্তমানের।" },
+                  "options": [ { "text": "If we had joined earlier, we would have met the founder.", "correct": false }, { "text": "If we join early, we will be senior members.", "correct": false }, { "text": "If we had joined earlier, we would be senior members today.", "correct": true } ]
+                },
+                {
+                  "id": "b2-mixed-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "If I ___ afraid of flying, I would have accepted the overseas assignment last year. (not / be — I am still afraid)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন; ভয়টি এখনও আছে।" },
+                  "explanation": { "en": "A present, lasting condition takes the past simple: \"weren't\" (or, informally, \"wasn't\").", "bn": "বর্তমানেও বহাল এমন শর্তে past simple বসে: \"weren't\" (বা কথ্য ভাষায় \"wasn't\")।" },
+                  "acceptedAnswers": ["weren't", "were not", "wasn't", "was not"]
+                },
+                {
+                  "id": "b2-mixed-p5",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Which word means the ability to understand something only after it has happened?", "bn": "ঘটনা ঘটার পরে যে উপলব্ধি হয়, তা কোন শব্দে বোঝায়?" },
+                  "explanation": { "en": "\"Hindsight\" is understanding that comes after the event.", "bn": "\"Hindsight\" হলো ঘটনার পরে আসা উপলব্ধি।" },
+                  "options": [ { "text": "foresight", "correct": false }, { "text": "hindsight", "correct": true }, { "text": "eyesight", "correct": false } ]
+                },
+                {
+                  "id": "b2-mixed-p6",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "His family had to ___ to another city when he changed jobs. (move to a new place: r_______)", "bn": "r দিয়ে শুরু হওয়া শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"Relocate\" means to move to a new place to live or work.", "bn": "\"Relocate\" মানে থাকা বা কাজের জন্য নতুন জায়গায় যাওয়া।" },
+                  "acceptedAnswers": ["relocate"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b2-mixed-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Nadia is a careful person, so she spotted the error yesterday. Which sentence correctly imagines the opposite?", "bn": "বিপরীত পরিস্থিতিটি কল্পনা করে এমন সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Her carefulness is a lasting quality; spotting the error is in the past.", "bn": "তাঁর সতর্কতা একটি স্থায়ী বৈশিষ্ট্য, আর ভুল ধরা অতীতের ঘটনা।" },
+                  "options": [ { "text": "If Nadia hadn't been careful, she wouldn't spot the error yesterday.", "correct": false }, { "text": "If Nadia weren't so careful, she wouldn't have spotted the error.", "correct": true }, { "text": "If Nadia isn't so careful, she didn't spot the error.", "correct": false } ]
+                },
+                {
+                  "id": "b2-mixed-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "If they had updated the software last month, we ___ these problems today. (would + not + have)", "bn": "বর্তমানের ফলাফল বোঝাতে বন্ধনীর শব্দগুলো দিয়ে লিখুন।" },
+                  "explanation": { "en": "\"Today\" shows a present result: \"wouldn't have\" or \"wouldn't be having\".", "bn": "\"today\" বর্তমানের ফলাফল বোঝায়: \"wouldn't have\" বা \"wouldn't be having\"।" },
+                  "acceptedAnswers": ["wouldn't have", "would not have", "wouldn't be having", "would not be having"]
+                },
+                {
+                  "id": "b2-mixed-a3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Which sentence is a third conditional (past condition and past result)?", "bn": "শর্ত ও ফলাফল দুটিই অতীতের, এমন বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Both \"had left\" and \"would have caught\" refer to the past.", "bn": "\"had left\" ও \"would have caught\" দুটিই অতীত বোঝায়।" },
+                  "options": [ { "text": "If we had left at six, we would have caught the flight.", "correct": true }, { "text": "If we had left at six, we would be in Dubai now.", "correct": false }, { "text": "If we left at six, we would catch the flight.", "correct": false } ]
+                },
+                {
+                  "id": "b2-mixed-a4",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Failing the first exam was only a temporary ___; she passed it the next year. (a problem that delays progress: s______)", "bn": "s দিয়ে শুরু হওয়া শব্দটি লিখুন।" },
+                  "explanation": { "en": "A \"setback\" is a problem that delays progress.", "bn": "\"Setback\" হলো অগ্রগতি পিছিয়ে দেয় এমন বাধা।" },
+                  "acceptedAnswers": ["setback"]
+                },
+                {
+                  "id": "b2-mixed-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"The Offer I Turned Down\". Why did the writer refuse the job in Malaysia?", "bn": "\"The Offer I Turned Down\" অনুচ্ছেদটি পড়ুন। লেখক মালয়েশিয়ার চাকরিটি কেন নেননি?" },
+                  "explanation": { "en": "The writer's mother was seriously ill and needed someone at home.", "bn": "লেখকের মা গুরুতর অসুস্থ ছিলেন এবং বাড়িতে তাঁর কাউকে দরকার ছিল।" },
+                  "options": [ { "text": "The salary on offer was too low.", "correct": false }, { "text": "The writer did not have the right qualification.", "correct": false }, { "text": "The writer's mother was ill and needed someone at home.", "correct": true } ]
+                },
+                {
+                  "id": "b2-mixed-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage again. How does the writer think life would probably be different now after accepting the offer?", "bn": "অনুচ্ছেদটি আবার পড়ুন। লেখকের মতে, প্রস্তাবটি গ্রহণ করলে এখন জীবন সম্ভবত কেমন হতো?" },
+                  "explanation": { "en": "The writer says they would probably be earning more but would not be running their own business.", "bn": "লেখক বলেছেন, তিনি সম্ভবত বেশি আয় করতেন, কিন্তু নিজের ব্যবসা চালাতেন না।" },
+                  "options": [ { "text": "The writer would earn more but would not have their own business.", "correct": true }, { "text": "The writer would be running a larger training company.", "correct": false }, { "text": "The writer would earn less and still live at home.", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "b2-reading-offer", "titleEn": "The Offer I Turned Down", "bodyEn": "Five years ago, a software company offered me a senior position in Malaysia. The salary was generous, and my qualification matched the role perfectly. At the time, however, my mother was seriously ill and needed someone at home, so I decided not to relocate. For several months, I wondered whether I had made a mistake. Some of my former classmates moved abroad and were promoted quickly, which did not make things any easier.\n\nThen came an unexpected turning point. A neighbor asked me to teach her son basic programming at the weekend. Soon, other families wanted lessons too. Within two years, those informal classes had grown into a small training company, which now employs six people. There have been setbacks, including a difficult period when we could hardly pay the office rent, but I have never seriously considered closing it.\n\nWith hindsight, I can see both sides of the choice. If I had accepted the offer, I would probably be earning more today. On the other hand, I would not be running my own business, and I would not have had that precious time with my mother. If I were someone who cared only about money, I might have chosen differently. As things are, I do not regret my decision." }
+            }
+          ]
+        },
+        {
+          "id": "b2-workplace-processes",
+          "title": { "en": "Workplace Processes", "bn": "কর্মক্ষেত্রের প্রক্রিয়া" },
+          "lessons": [
+            {
+              "id": "b2-passive-causative-lesson",
+              "title": { "en": "Getting Things Done at Work", "bn": "কর্মক্ষেত্রে কাজ করিয়ে নেওয়া" },
+              "description": { "en": "Describe processes and services that you arrange.", "bn": "বিভিন্ন প্রক্রিয়া এবং অন্যকে দিয়ে করানো কাজ বর্ণনা করুন।" },
+              "objective": { "en": "You can use advanced passive forms and the causative with \"have\" and \"get\" accurately.", "bn": "আপনি উন্নত passive রূপ এবং \"have\" ও \"get\" দিয়ে causative সঠিকভাবে ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "b2-passive-causative",
+              "vocabularyIds": ["b2-inspect", "b2-maintenance", "b2-contractor", "b2-audit", "b2-outsource", "b2-authorize", "b2-renovate", "b2-procedure"],
+              "sections": [
+                { "kind": "explanation", "en": "The passive uses a form of \"be\" + past participle. It also works with continuous and perfect tenses (is being tested, has been approved), modals (must be checked, should have been sent) and -ing forms (being asked). With reporting verbs, two common patterns are \"It is believed that the system is secure\" and \"The system is believed to be secure\".", "bn": "Passive-এ \"be\"-এর কোনো রূপ + past participle বসে। এটি continuous ও perfect tense (is being tested, has been approved), modal (must be checked, should have been sent) এবং -ing রূপের (being asked) সঙ্গেও চলে। Reporting verb-এর ক্ষেত্রে দুটি প্রচলিত গঠন হলো \"It is believed that the system is secure\" এবং \"The system is believed to be secure\"।" },
+                { "kind": "explanation", "en": "Use the causative \"have\" or \"get\" + object + past participle when you arrange for someone else to do something: \"We had the system tested.\" \"Get\" is more informal. The same pattern with \"have\" can describe an unwanted experience: \"He had his laptop stolen.\" To name the person who does the work, you can say \"have someone do\" or \"get someone to do\".", "bn": "অন্যকে দিয়ে কোনো কাজ করানো বোঝাতে causative গঠন \"have\" বা \"get\" + object + past participle ব্যবহার করুন: \"We had the system tested.\" \"Get\" তুলনামূলকভাবে অনানুষ্ঠানিক। \"have\" দিয়ে একই গঠন অনাকাঙ্ক্ষিত অভিজ্ঞতাও বোঝাতে পারে: \"He had his laptop stolen.\" কাজটি কে করছেন তা বলতে \"have someone do\" বা \"get someone to do\" ব্যবহার করতে পারেন।" },
+                { "kind": "example", "en": "The new software is being tested this week.", "bn": "এই সপ্তাহে নতুন সফটওয়্যারটি পরীক্ষা করা হচ্ছে।" },
+                { "kind": "example", "en": "The invoice should have been sent last Friday.", "bn": "চালানটি গত শুক্রবার পাঠানো উচিত ছিল।" },
+                { "kind": "example", "en": "We have our servers inspected every six months.", "bn": "আমরা প্রতি ছয় মাস অন্তর আমাদের সার্ভারগুলো পরীক্ষা করাই।" },
+                { "kind": "example", "en": "I need to get my access card renewed.", "bn": "আমার অ্যাক্সেস কার্ডটি নবায়ন করাতে হবে।" },
+                { "kind": "commonMistake", "incorrect": "I had repaired my laptop at the service center yesterday by a technician.", "en": "I had my laptop repaired at the service center yesterday.", "bn": "অন্যকে দিয়ে কাজ করালে object (my laptop) আগে এবং past participle (repaired) পরে বসে। \"I had repaired my laptop\" বললে বোঝায় কাজটি আপনি নিজে করেছিলেন।" },
+                { "kind": "commonMistake", "incorrect": "The report must be check before noon.", "en": "The report must be checked before noon.", "bn": "Passive-এ \"be\"-এর পরে past participle (checked) বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "b2-passive-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "The new system ___ at the moment, so we can't use it yet. (install — passive)", "bn": "এই মুহূর্তে চলমান কাজটি passive-এ লিখুন।" },
+                  "explanation": { "en": "The present continuous passive is \"is being installed\".", "bn": "Present continuous passive হলো \"is being installed\"।" },
+                  "acceptedAnswers": ["is being installed"]
+                },
+                {
+                  "id": "b2-passive-p2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "We ___ every year by an outside specialist.", "bn": "অন্যকে দিয়ে কাজ করানোর সঠিক গঠনটি বেছে নিন।" },
+                  "explanation": { "en": "Causative: \"have\" + object + past participle.", "bn": "Causative গঠন: \"have\" + object + past participle।" },
+                  "options": [ { "text": "have checked our accounts", "correct": false }, { "text": "have our accounts checked", "correct": true }, { "text": "have our accounts check", "correct": false } ]
+                },
+                {
+                  "id": "b2-passive-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "The pattern is \"get someone to do something\".", "bn": "গঠনটি হলো \"get someone to do something\"।" },
+                  "options": [ { "text": "I got a technician look at the printer.", "correct": false }, { "text": "I got a technician looked at the printer.", "correct": false }, { "text": "I got a technician to look at the printer.", "correct": true } ]
+                },
+                {
+                  "id": "b2-passive-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "The hacker is believed ___ the password from an old email last week. (obtain)", "bn": "আগে ঘটে যাওয়া কাজ বোঝাতে উপযুক্ত infinitive রূপটি লিখুন।" },
+                  "explanation": { "en": "For an earlier action, use the perfect infinitive: \"to have obtained\".", "bn": "আগের কাজ বোঝাতে perfect infinitive বসে: \"to have obtained\"।" },
+                  "acceptedAnswers": ["to have obtained"]
+                },
+                {
+                  "id": "b2-passive-p5",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "What does it mean to outsource a task?", "bn": "কোনো কাজ \"outsource\" করা বলতে কী বোঝায়?" },
+                  "explanation": { "en": "Outsourcing means paying an outside company to do the work.", "bn": "Outsource মানে অর্থের বিনিময়ে বাইরের প্রতিষ্ঠানকে দিয়ে কাজ করানো।" },
+                  "options": [ { "text": "to cancel it permanently", "correct": false }, { "text": "to pay an outside company to do it", "correct": true }, { "text": "to examine it officially", "correct": false } ]
+                },
+                {
+                  "id": "b2-passive-p6",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Regular ___ keeps the air conditioners in good condition. (the noun from \"maintain\")", "bn": "বন্ধনীতে দেওয়া verb-টির noun রূপ লিখুন।" },
+                  "explanation": { "en": "The noun from \"maintain\" is \"maintenance\".", "bn": "\"maintain\"-এর noun রূপ \"maintenance\"।" },
+                  "acceptedAnswers": ["maintenance"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b2-passive-a1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "All visitors must ___ at reception before they enter. (register — use the passive with \"be\")", "bn": "Modal-এর পরে passive রূপের বাকি অংশ লিখুন।" },
+                  "explanation": { "en": "The modal passive is \"must be registered\".", "bn": "Modal passive হলো \"must be registered\"।" },
+                  "acceptedAnswers": ["be registered"]
+                },
+                {
+                  "id": "b2-passive-a2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Rafi paid a technician to replace his phone screen. Which sentence says this correctly?", "bn": "ঘটনাটি সঠিকভাবে বর্ণনা করে এমন বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "\"Had his phone screen replaced\" shows that someone else did the work.", "bn": "\"had his phone screen replaced\" বোঝায় কাজটি অন্য কেউ করেছেন।" },
+                  "options": [ { "text": "Rafi had replaced his phone screen.", "correct": false }, { "text": "Rafi was replaced his phone screen.", "correct": false }, { "text": "Rafi had his phone screen replaced.", "correct": true } ]
+                },
+                {
+                  "id": "b2-passive-a3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "We're going to have the whole office ___ next month by a local company. (paint)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "Causative: \"have\" + object + past participle.", "bn": "Causative: \"have\" + object + past participle।" },
+                  "acceptedAnswers": ["painted"]
+                },
+                {
+                  "id": "b2-passive-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Which word means \"to give official permission for something\"?", "bn": "কোনো কিছুর জন্য আনুষ্ঠানিক অনুমতি দেওয়া বোঝায় কোন শব্দটি?" },
+                  "explanation": { "en": "\"Authorize\" means to give official permission.", "bn": "\"Authorize\" মানে আনুষ্ঠানিক অনুমতি দেওয়া।" },
+                  "options": [ { "text": "inspect", "correct": false }, { "text": "authorize", "correct": true }, { "text": "renovate", "correct": false } ]
+                },
+                {
+                  "id": "b2-passive-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"Preparing for the Audit\". Who repaired the faulty emergency lights?", "bn": "\"Preparing for the Audit\" অনুচ্ছেদটি পড়ুন। ত্রুটিপূর্ণ জরুরি বাতিগুলো কে মেরামত করেছিল?" },
+                  "explanation": { "en": "The company had the lights repaired by an electrical contractor.", "bn": "কোম্পানি একজন বৈদ্যুতিক ঠিকাদারকে দিয়ে বাতিগুলো মেরামত করিয়েছিল।" },
+                  "options": [ { "text": "the office manager", "correct": false }, { "text": "the company's maintenance team", "correct": false }, { "text": "an electrical contractor", "correct": true } ]
+                },
+                {
+                  "id": "b2-passive-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage again. Which task has not been completed yet?", "bn": "অনুচ্ছেদটি আবার পড়ুন। কোন কাজটি এখনও শেষ হয়নি?" },
+                  "explanation": { "en": "The passage says the written fire procedure has not yet been updated.", "bn": "অনুচ্ছেদে বলা হয়েছে, লিখিত অগ্নিনিরাপত্তা কার্যপ্রণালিটি এখনও হালনাগাদ করা হয়নি।" },
+                  "options": [ { "text": "updating the fire procedure", "correct": true }, { "text": "renovating the server room", "correct": false }, { "text": "repairing the emergency lights", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "b2-reading-audit", "titleEn": "Preparing for the Audit", "bodyEn": "To: All department heads\n\nOur annual safety audit will take place on the 18th. Much of the preparation has already been completed, and I would like to thank everyone who has helped. The server room was renovated last month, and new smoke detectors have been installed on every floor. We have also had the fire extinguishers inspected by the supplier, who confirmed that they are all in working order.\n\nDuring an internal check two weeks ago, several emergency lights were found to be faulty. Because our own maintenance team was fully occupied, we had them repaired by an electrical contractor. The work was finished yesterday and has been checked by the office manager.\n\nOne important task remains. Our written fire procedure has not yet been updated to show the new exit beside the training room. The revised version must be approved by Friday so that it can be sent to all employees early next week. Please do not circulate the old document in the meantime.\n\nFinally, staff may be asked questions by the auditors. They are not expected to memorize every rule, but they should know where the nearest exit is and where to meet outside the building. If any equipment in your area appears to be damaged, please report it immediately rather than trying to get it fixed yourself.\n\nThank you for your cooperation." }
+            }
+          ]
+        },
+        {
+          "id": "b2-troubleshooting",
+          "title": { "en": "Investigating Problems", "bn": "সমস্যা অনুসন্ধান" },
+          "lessons": [
+            {
+              "id": "b2-deduction-lesson",
+              "title": { "en": "Working Out What Happened", "bn": "কী ঘটেছিল তা অনুমান করা" },
+              "description": { "en": "Reason from evidence while investigating a problem.", "bn": "কোনো সমস্যা অনুসন্ধানের সময় প্রমাণের ভিত্তিতে যুক্তি দিন।" },
+              "objective": { "en": "You can use present and past modals to express certainty, possibility and criticism.", "bn": "আপনি নিশ্চয়তা, সম্ভাবনা ও সমালোচনা প্রকাশ করতে বর্তমান ও অতীতের modal ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "b2-deduction-modals",
+              "vocabularyIds": ["b2-evidence", "b2-rule-out", "b2-investigate", "b2-outage", "b2-overlook", "b2-malfunction", "b2-plausible", "b2-apparently"],
+              "sections": [
+                { "kind": "explanation", "en": "Use \"must\" when evidence makes you almost sure something is true, \"can't\" when you are almost sure it is not true, and \"might\", \"may\" or \"could\" when it is possible. For a present state, use a modal + base verb (He must be busy). For an action in progress, use a modal + \"be\" + -ing. For the past, use a modal + \"have\" + past participle (She must have left).", "bn": "প্রমাণ দেখে কিছু সত্য বলে প্রায় নিশ্চিত হলে \"must\", সত্য নয় বলে প্রায় নিশ্চিত হলে \"can't\", আর কেবল সম্ভাবনা বোঝাতে \"might\", \"may\" বা \"could\" ব্যবহার করুন। বর্তমান অবস্থার জন্য modal + verb-এর মূল রূপ (He must be busy)। চলমান কাজের জন্য modal + \"be\" + -ing। অতীতের জন্য modal + \"have\" + past participle (She must have left)।" },
+                { "kind": "explanation", "en": "Some past modal forms are not deductions. \"Should have done\" means that the right or expected thing did not happen, and \"shouldn't have done\" criticizes something that did happen. \"Needn't have done\" means that someone did something that turned out to be unnecessary. \"Could have done\" can also describe an opportunity that was not used.", "bn": "কিছু past modal অনুমান বোঝায় না। \"Should have done\" মানে যা করা উচিত ছিল বা প্রত্যাশিত ছিল তা হয়নি, আর \"shouldn't have done\" ঘটে যাওয়া কোনো কাজের সমালোচনা করে। \"Needn't have done\" মানে কাজটি করা হয়েছিল, কিন্তু পরে দেখা গেল তার দরকার ছিল না। \"Could have done\" কাজে না লাগানো কোনো সুযোগও বোঝাতে পারে।" },
+                { "kind": "example", "en": "The lights are off, so they must have gone home.", "bn": "বাতিগুলো বন্ধ, তাই তারা নিশ্চয়ই বাড়ি চলে গেছে।" },
+                { "kind": "example", "en": "He can't have sent the email, because his account was locked all day.", "bn": "তাঁর পক্ষে ইমেইলটি পাঠানো সম্ভব ছিল না, কারণ তাঁর অ্যাকাউন্ট সারা দিন লক ছিল।" },
+                { "kind": "example", "en": "The delay might have been caused by a network problem.", "bn": "দেরিটা হয়তো নেটওয়ার্ক সমস্যার কারণে হয়েছিল।" },
+                { "kind": "example", "en": "You should have saved a copy before making changes.", "bn": "পরিবর্তন করার আগে আপনার একটি কপি সংরক্ষণ করা উচিত ছিল।" },
+                { "kind": "commonMistake", "incorrect": "She mustn't be at home, because her car isn't there.", "en": "She can't be at home, because her car isn't there.", "bn": "\"এটা সত্য হতেই পারে না\" ধরনের অনুমানে সাধারণত \"can't\" ব্যবহৃত হয়; \"mustn't\" মূলত নিষেধ বোঝায়।" },
+                { "kind": "commonMistake", "incorrect": "He must forgot the password.", "en": "He must have forgotten the password.", "bn": "অতীতের অনুমানে modal + \"have\" + past participle বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "b2-deduction-p1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "The streets are completely flooded this morning. It ___ heavily during the night.", "bn": "প্রমাণ দেখে প্রায় নিশ্চিত অনুমানটি বেছে নিন।" },
+                  "explanation": { "en": "Strong evidence about the past calls for \"must have\".", "bn": "অতীত সম্পর্কে জোরালো প্রমাণ থাকলে \"must have\" বসে।" },
+                  "options": [ { "text": "must have rained", "correct": true }, { "text": "can't have rained", "correct": false }, { "text": "must rain", "correct": false } ]
+                },
+                {
+                  "id": "b2-deduction-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "I'm not sure why Karim is absent today. He ___ ill. (might + be)", "bn": "বর্তমান সম্ভাবনা বোঝাতে বন্ধনীর শব্দ দিয়ে লিখুন।" },
+                  "explanation": { "en": "For a present possibility, use \"might be\".", "bn": "বর্তমানের সম্ভাবনা বোঝাতে \"might be\" বসে।" },
+                  "acceptedAnswers": ["might be"]
+                },
+                {
+                  "id": "b2-deduction-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Mina was in a meeting with me from two to four and didn't touch any device. She ___ the server at three.", "bn": "যুক্তি অনুসারে সঠিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "The evidence shows that it was impossible: \"can't have restarted\".", "bn": "প্রমাণ অনুযায়ী এটি অসম্ভব, তাই \"can't have restarted\"।" },
+                  "options": [ { "text": "must have restarted", "correct": false }, { "text": "should have restarted", "correct": false }, { "text": "can't have restarted", "correct": true } ]
+                },
+                {
+                  "id": "b2-deduction-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "I printed fifty copies, but only five people came, so all those copies were unnecessary. I ___ so many. (needn't + print)", "bn": "অপ্রয়োজনে করে ফেলা কাজ বোঝাতে বন্ধনীর শব্দ দিয়ে লিখুন।" },
+                  "explanation": { "en": "\"Needn't have printed\" shows that the action happened but was unnecessary.", "bn": "\"needn't have printed\" বোঝায় কাজটি করা হয়েছে, কিন্তু দরকার ছিল না।" },
+                  "acceptedAnswers": ["needn't have printed", "need not have printed"]
+                },
+                {
+                  "id": "b2-deduction-p5",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "\"We have ruled out a power failure.\" This means that a power failure ___.", "bn": "বাক্যটির অর্থ অনুযায়ী সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "To rule something out is to decide that it is not possible or not the cause.", "bn": "Rule out করা মানে কোনো সম্ভাবনাকে বাদ দেওয়া।" },
+                  "options": [ { "text": "is definitely the cause", "correct": false }, { "text": "is not the cause", "correct": true }, { "text": "still needs to be investigated", "correct": false } ]
+                },
+                {
+                  "id": "b2-deduction-p6",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "So far, we have found no ___ that any data was stolen. (facts or signs that show something is true: e_______)", "bn": "e দিয়ে শুরু হওয়া শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"Evidence\" means facts or signs showing whether something is true.", "bn": "\"Evidence\" মানে কোনো কিছু সত্য কি না তা দেখায় এমন প্রমাণ।" },
+                  "acceptedAnswers": ["evidence"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b2-deduction-a1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "The floor is still wet and the cleaner's bucket is beside it. She ___ it a few minutes ago. (must + clean)", "bn": "অতীত সম্পর্কে জোরালো অনুমানটি বন্ধনীর শব্দ দিয়ে লিখুন।" },
+                  "explanation": { "en": "Past deduction: \"must have cleaned\".", "bn": "অতীতের অনুমান: \"must have cleaned\"।" },
+                  "acceptedAnswers": ["must have cleaned", "must have been cleaning"]
+                },
+                {
+                  "id": "b2-deduction-a2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "The client expected the file yesterday, but nobody sent it. Which is the best comment?", "bn": "পরিস্থিতির জন্য সবচেয়ে উপযুক্ত মন্তব্যটি বেছে নিন।" },
+                  "explanation": { "en": "\"Should have sent\" says that the expected action did not happen.", "bn": "\"should have sent\" বোঝায় প্রত্যাশিত কাজটি হয়নি।" },
+                  "options": [ { "text": "We must have sent the file yesterday.", "correct": false }, { "text": "We needn't have sent the file yesterday.", "correct": false }, { "text": "We should have sent the file yesterday.", "correct": true } ]
+                },
+                {
+                  "id": "b2-deduction-a3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Look at their serious faces through the meeting room window. They ___ bad news right now.", "bn": "চলমান ঘটনা সম্পর্কে অনুমানটি বেছে নিন।" },
+                  "explanation": { "en": "For an action in progress, use \"must be\" + -ing.", "bn": "চলমান কাজের অনুমানে \"must be\" + -ing বসে।" },
+                  "options": [ { "text": "must be discussing", "correct": true }, { "text": "must have discussing", "correct": false }, { "text": "must discussing", "correct": false } ]
+                },
+                {
+                  "id": "b2-deduction-a4",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "His explanation sounds ___, but we still need to check the facts. (reasonable and likely to be true: p________)", "bn": "p দিয়ে শুরু হওয়া শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"Plausible\" means seeming reasonable and likely to be true.", "bn": "\"Plausible\" মানে বিশ্বাসযোগ্য বলে মনে হয় এমন।" },
+                  "acceptedAnswers": ["plausible"]
+                },
+                {
+                  "id": "b2-deduction-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"The Morning Outage\". Why did the team rule out a cyberattack?", "bn": "\"The Morning Outage\" অনুচ্ছেদটি পড়ুন। দলটি কেন সাইবার আক্রমণের সম্ভাবনা বাদ দিল?" },
+                  "explanation": { "en": "The security logs showed no unusual access attempts and no unfamiliar accounts.", "bn": "নিরাপত্তা লগে কোনো অস্বাভাবিক প্রবেশচেষ্টা বা অচেনা অ্যাকাউন্ট দেখা যায়নি।" },
+                  "options": [ { "text": "There had been no increase in visitors.", "correct": false }, { "text": "The hosting company had blocked the attackers.", "correct": false }, { "text": "The security logs showed nothing unusual.", "correct": true } ]
+                },
+                {
+                  "id": "b2-deduction-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage again. According to the writer, what should the team have done earlier?", "bn": "অনুচ্ছেদটি আবার পড়ুন। লেখকের মতে, দলের কোন কাজটি আগেই করা উচিত ছিল?" },
+                  "explanation": { "en": "The writer says they should have set up an automatic alert for low storage.", "bn": "লেখকের মতে, স্টোরেজ কমে গেলে জানানোর স্বয়ংক্রিয় সতর্কবার্তা আগেই চালু করা উচিত ছিল।" },
+                  "options": [ { "text": "set up an automatic low-storage alert", "correct": true }, { "text": "delete all the old bookings", "correct": false }, { "text": "move to a different hosting company", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "b2-reading-outage", "titleEn": "The Morning Outage", "bodyEn": "Our booking website stopped accepting orders at about six o'clock on Monday morning. The first people to investigate were two engineers on the early shift. Because the outage began soon after a sudden increase in visitors, one of them suggested that the site might have been attacked. It was a plausible idea, but the security logs showed no unusual access attempts and no unfamiliar accounts. After checking them twice, the team ruled out a cyberattack.\n\nNext, they considered the hosting company. A problem there could have affected our service, yet the company's other customers were working normally. The engineers then noticed that the database could read old bookings but could not save new ones. \"The disk must be full,\" said Farhana, the senior engineer. She was right. A testing tool had been creating large files all weekend, and apparently nobody had switched it off after Friday's trial.\n\nThe team deleted the unnecessary files, and the website recovered within twenty minutes. No customer information was lost. However, the outage should not have lasted nearly two hours. We should have set up an automatic alert to warn us when storage was running low. We also overlooked a simple step in our release checklist: confirming that temporary tools have been turned off. Both improvements will be completed this week, and Farhana will test the new alert herself." }
+            }
+          ]
+        },
+        {
+          "id": "b2-managing-work",
+          "title": { "en": "Managing Work", "bn": "কাজ ব্যবস্থাপনা" },
+          "lessons": [
+            {
+              "id": "b2-gerunds-infinitives-lesson",
+              "title": { "en": "Managing Tasks and Responsibilities", "bn": "কাজ ও দায়িত্ব সামলানো" },
+              "description": { "en": "Discuss tasks, plans and handovers naturally.", "bn": "কাজ, পরিকল্পনা ও দায়িত্ব হস্তান্তর নিয়ে স্বাভাবিকভাবে কথা বলুন।" },
+              "objective": { "en": "You can choose gerunds and infinitives correctly and use work-related phrasal verbs.", "bn": "আপনি gerund ও infinitive সঠিকভাবে বেছে নিতে এবং কাজসংক্রান্ত phrasal verb ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "b2-gerunds-infinitives",
+              "vocabularyIds": ["b2-follow-up", "b2-put-off", "b2-carry-out", "b2-take-on", "b2-look-into", "b2-hand-over", "b2-come-up-with", "b2-workload"],
+              "sections": [
+                { "kind": "explanation", "en": "Some verbs take a gerund (-ing), including \"avoid\", \"consider\", \"suggest\", \"finish\" and \"postpone\". Others take \"to\" + base verb, including \"agree\", \"decide\", \"offer\", \"manage\" and \"refuse\". A preposition is followed by a gerund (interested in joining). Phrasal verbs such as \"put off\" and \"carry on\" are also followed by -ing, not by \"to\" + verb.", "bn": "কিছু verb-এর পরে gerund (-ing) বসে, যেমন \"avoid\", \"consider\", \"suggest\", \"finish\" ও \"postpone\"। আবার কিছু verb-এর পরে \"to\" + মূল রূপ বসে, যেমন \"agree\", \"decide\", \"offer\", \"manage\" ও \"refuse\"। Preposition-এর পরে gerund বসে (interested in joining)। \"put off\" ও \"carry on\"-এর মতো phrasal verb-এর পরেও \"to\" + verb নয়, -ing বসে।" },
+                { "kind": "explanation", "en": "Some verbs change meaning with the form that follows. \"Remember doing\" means having a memory of a past action; \"remember to do\" means not forgetting a task. \"Stop doing\" means ending an activity; \"stop to do\" means pausing in order to do something else. \"Try doing\" means testing a method; \"try to do\" means making an effort. With separable phrasal verbs, an object pronoun goes in the middle (put it off). \"Look into\" cannot be separated.", "bn": "কিছু verb-এর অর্থ পরের রূপ অনুযায়ী বদলায়। \"Remember doing\" মানে আগে করা কোনো কাজের কথা মনে থাকা, আর \"remember to do\" মানে কোনো কাজ করতে না ভোলা। \"Stop doing\" মানে কাজটি বন্ধ করা, আর \"stop to do\" মানে অন্য কিছু করার জন্য থামা। \"Try doing\" মানে কোনো উপায় পরখ করে দেখা, আর \"try to do\" মানে চেষ্টা করা। Separable phrasal verb-এ object pronoun মাঝখানে বসে (put it off)। কিন্তু \"look into\" আলাদা করা যায় না।" },
+                { "kind": "example", "en": "We should avoid making changes late on Thursday.", "bn": "বৃহস্পতিবার দেরিতে কোনো পরিবর্তন করা আমাদের এড়িয়ে চলা উচিত।" },
+                { "kind": "example", "en": "Nusrat offered to take on the client presentation.", "bn": "নুসরাত ক্লায়েন্ট-উপস্থাপনার দায়িত্ব নিতে চাইলেন।" },
+                { "kind": "example", "en": "I remember sending the email, but I forgot to attach the invoice.", "bn": "ইমেইলটি পাঠানোর কথা আমার মনে আছে, তবে চালানটি সংযুক্ত করতে ভুলে গিয়েছিলাম।" },
+                { "kind": "example", "en": "This task is urgent, so we can't put it off.", "bn": "কাজটি জরুরি, তাই আমরা এটি পিছিয়ে দিতে পারি না।" },
+                { "kind": "commonMistake", "incorrect": "My manager suggested to change the schedule.", "en": "My manager suggested changing the schedule.", "bn": "\"suggest\"-এর পরে সরাসরি \"to\" + verb বসে না; -ing রূপ ব্যবহার করুন।" },
+                { "kind": "commonMistake", "incorrect": "I look forward to hear from you.", "en": "I look forward to hearing from you.", "bn": "এখানে \"to\" একটি preposition, তাই এর পরে -ing রূপ (hearing) বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "b2-verb-pattern-p1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "The team decided ___ the release until Monday.", "bn": "\"decided\"-এর পরে সঠিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "\"Decide\" is followed by \"to\" + base verb.", "bn": "\"Decide\"-এর পরে \"to\" + মূল রূপ বসে।" },
+                  "options": [ { "text": "to delay", "correct": true }, { "text": "delaying", "correct": false }, { "text": "delay", "correct": false } ]
+                },
+                {
+                  "id": "b2-verb-pattern-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "Have you finished ___ the monthly report? (write)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "\"Finish\" is followed by a gerund.", "bn": "\"Finish\"-এর পরে gerund বসে।" },
+                  "acceptedAnswers": ["writing"]
+                },
+                {
+                  "id": "b2-verb-pattern-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Please remember ___ your computer before you leave tonight.", "bn": "বাক্যের অর্থ অনুযায়ী সঠিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "\"Remember to do\" means not forgetting a task.", "bn": "\"Remember to do\" মানে কাজটি করতে না ভোলা।" },
+                  "options": [ { "text": "locking", "correct": false }, { "text": "to locking", "correct": false }, { "text": "to lock", "correct": true } ]
+                },
+                {
+                  "id": "b2-verb-pattern-p4",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"We can't postpone the training.\" Which sentence means the same?", "bn": "একই অর্থের সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "\"Put off\" is separable, so the pronoun \"it\" goes in the middle.", "bn": "\"Put off\" separable, তাই pronoun \"it\" মাঝখানে বসে।" },
+                  "options": [ { "text": "We can't put it off.", "correct": true }, { "text": "We can't put off it.", "correct": false }, { "text": "We can't put it up.", "correct": false } ]
+                },
+                {
+                  "id": "b2-verb-pattern-p5",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "I'm not sure why the payment failed, but I'll look ___ it today. (complete the phrasal verb meaning \"examine\")", "bn": "phrasal verb-টি সম্পূর্ণ করুন।" },
+                  "explanation": { "en": "\"Look into\" means to examine a problem.", "bn": "\"Look into\" মানে সমস্যা খতিয়ে দেখা।" },
+                  "acceptedAnswers": ["into"]
+                },
+                {
+                  "id": "b2-verb-pattern-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "\"The team came up with a new idea.\" What did the team do?", "bn": "বাক্যটির অর্থ বেছে নিন।" },
+                  "explanation": { "en": "\"Come up with\" means to think of an idea or solution.", "bn": "\"Come up with\" মানে ধারণা বা সমাধান ভেবে বের করা।" },
+                  "options": [ { "text": "They rejected it.", "correct": false }, { "text": "They postponed it.", "correct": false }, { "text": "They thought of it.", "correct": true } ]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b2-verb-pattern-a1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "Thank you for ___ me settle into my new role. (help)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "A preposition is followed by a gerund.", "bn": "Preposition-এর পরে gerund বসে।" },
+                  "acceptedAnswers": ["helping", "having helped"]
+                },
+                {
+                  "id": "b2-verb-pattern-a2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "I used to check my email every few minutes, but it ruined my concentration, so I stopped ___ that.", "bn": "বাক্যের অর্থ অনুযায়ী সঠিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "\"Stop doing\" means ending the activity.", "bn": "\"Stop doing\" মানে কাজটি বন্ধ করা।" },
+                  "options": [ { "text": "to do", "correct": false }, { "text": "do", "correct": false }, { "text": "doing", "correct": true } ]
+                },
+                {
+                  "id": "b2-verb-pattern-a3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "We managed ___ the problem before the client noticed it. (solve)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "\"Manage\" is followed by \"to\" + base verb.", "bn": "\"Manage\"-এর পরে \"to\" + মূল রূপ বসে।" },
+                  "acceptedAnswers": ["to solve"]
+                },
+                {
+                  "id": "b2-verb-pattern-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Before going on leave, Sami must ___ his duties to a colleague.", "bn": "সঠিক phrasal verb-টি বেছে নিন।" },
+                  "explanation": { "en": "\"Hand over\" means to give responsibility to someone else.", "bn": "\"Hand over\" মানে অন্যের কাছে দায়িত্ব হস্তান্তর করা।" },
+                  "options": [ { "text": "look into", "correct": false }, { "text": "hand over", "correct": true }, { "text": "come up with", "correct": false } ]
+                },
+                {
+                  "id": "b2-verb-pattern-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"A Better Handover\". Why did Imran ask to meet his manager?", "bn": "\"A Better Handover\" অনুচ্ছেদটি পড়ুন। ইমরান কেন তাঁর ম্যানেজারের সঙ্গে দেখা করতে চাইলেন?" },
+                  "explanation": { "en": "After forgetting an important follow-up, he explained that he could no longer manage his workload.", "bn": "একটি গুরুত্বপূর্ণ বিষয়ে খোঁজ নিতে ভুলে যাওয়ার পর তিনি জানান, কাজের চাপ আর সামলাতে পারছেন না।" },
+                  "options": [ { "text": "He wanted to ask for a higher salary.", "correct": false }, { "text": "He had decided to move to another department.", "correct": false }, { "text": "His workload had become too heavy to manage.", "correct": true } ]
+                },
+                {
+                  "id": "b2-verb-pattern-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage again. What is the previous owner of a task now required to do?", "bn": "অনুচ্ছেদটি আবার পড়ুন। কোনো কাজের আগের দায়িত্বপ্রাপ্ত ব্যক্তিকে এখন কী করতে হয়?" },
+                  "explanation": { "en": "The previous owner completes a shared handover note.", "bn": "আগের দায়িত্বপ্রাপ্ত ব্যক্তি একটি শেয়ার করা হস্তান্তর-নোট পূরণ করেন।" },
+                  "options": [ { "text": "complete a shared handover note", "correct": true }, { "text": "continue contacting the customers for a month", "correct": false }, { "text": "ask the manager to carry out the task", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "b2-reading-handover", "titleEn": "A Better Handover", "bodyEn": "When Shila moved to another department, Imran agreed to take on most of her accounts. At first, he expected the change to be simple. Shila had sent him a list of customers, and he already knew several of them. By the second week, however, he was staying late every evening. Some customers expected him to continue discussions that he knew nothing about. Others were waiting for answers that had been promised before the change.\n\nImran did not want to appear incapable, so he avoided mentioning the problem. He kept putting off less urgent tasks and tried to remember every request without writing it down. Eventually, after forgetting to follow up with an important customer, he asked to meet his manager. He explained that he could no longer manage his workload and suggested sharing two of the accounts for a month.\n\nHis manager agreed to share them out. She also invited the whole team to come up with a clearer process. Now, whenever a task changes hands, the previous owner completes a shared handover note. It records recent conversations, outstanding promises and the next deadline. The two employees then spend thirty minutes going through it together. The new process takes a little time, but it helps people to avoid making expensive mistakes. Imran says he has also learned to ask for help before a small difficulty becomes a serious one." }
+            }
+          ]
+        },
+        {
+          "id": "b2-professional-stories",
+          "title": { "en": "Professional Stories", "bn": "পেশাগত গল্প" },
+          "lessons": [
+            {
+              "id": "b2-narrative-lesson",
+              "title": { "en": "Telling the Story of a Difficult Day", "bn": "একটি কঠিন দিনের গল্প বলা" },
+              "description": { "en": "Narrate events in a clear and engaging order.", "bn": "ঘটনাগুলো স্পষ্ট ও আকর্ষণীয় ক্রমে বর্ণনা করুন।" },
+              "objective": { "en": "You can combine past tenses and linking words to show order, duration, result and contrast.", "bn": "আপনি ঘটনার ক্রম, স্থায়িত্ব, ফলাফল ও বৈপরীত্য বোঝাতে অতীত কাল ও সংযোজক শব্দ একসঙ্গে ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "b2-narrative-tenses",
+              "vocabularyIds": ["b2-eventually", "b2-meanwhile", "b2-consequently", "b2-nevertheless", "b2-restore", "b2-relieved", "b2-unexpectedly", "b2-beforehand"],
+              "sections": [
+                { "kind": "explanation", "en": "Use the past simple for the main events of a story and the past continuous for the background or an action in progress. Use the past perfect (had + past participle) for something completed before another past moment. Use the past perfect continuous (had been + -ing) to stress how long an activity had continued before that moment, or to explain a visible result. State verbs such as \"know\" are not normally used in continuous forms.", "bn": "গল্পের মূল ঘটনাগুলোর জন্য past simple এবং পটভূমি বা চলমান কাজের জন্য past continuous ব্যবহার করুন। অতীতের কোনো মুহূর্তের আগে সম্পন্ন কাজের জন্য past perfect (had + past participle) বসে। সেই মুহূর্তের আগে কোনো কাজ কতক্ষণ ধরে চলছিল তা জোর দিয়ে বলতে, বা কোনো দৃশ্যমান ফলের কারণ বোঝাতে past perfect continuous (had been + -ing) ব্যবহার করুন। \"know\"-এর মতো state verb সাধারণত continuous রূপে বসে না।" },
+                { "kind": "explanation", "en": "Linking words show how ideas are connected. \"Although\" introduces a contrasting clause, while \"despite\" is followed by a noun or an -ing form. \"However\" and \"nevertheless\" usually link a sentence to the one before it. Use \"as a result\" or \"consequently\" for effects, and \"meanwhile\" for events happening at the same time.", "bn": "সংযোজক শব্দ ভাবগুলোর সম্পর্ক দেখায়। \"Although\" বৈপরীত্যপূর্ণ একটি clause শুরু করে, আর \"despite\"-এর পরে noun বা -ing রূপ বসে। \"However\" ও \"nevertheless\" সাধারণত একটি বাক্যকে আগের বাক্যের সঙ্গে যুক্ত করে। ফলাফল বোঝাতে \"as a result\" বা \"consequently\" এবং একই সময়ের ঘটনা বোঝাতে \"meanwhile\" ব্যবহার করুন।" },
+                { "kind": "example", "en": "When I reached the office, the presentation had already started.", "bn": "আমি অফিসে পৌঁছানোর আগেই উপস্থাপনা শুরু হয়ে গিয়েছিল।" },
+                { "kind": "example", "en": "We had been working for three hours when the power went out.", "bn": "বিদ্যুৎ চলে যাওয়ার সময় পর্যন্ত আমরা তিন ঘণ্টা ধরে কাজ করছিলাম।" },
+                { "kind": "example", "en": "I was checking my notes when the client called unexpectedly.", "bn": "আমি যখন আমার নোট দেখছিলাম, তখন ক্লায়েন্ট হঠাৎ ফোন করলেন।" },
+                { "kind": "example", "en": "Despite losing the connection, she remained calm.", "bn": "সংযোগ বিচ্ছিন্ন হওয়া সত্ত্বেও তিনি শান্ত ছিলেন।" },
+                { "kind": "commonMistake", "incorrect": "Despite he was tired, he finished the work.", "en": "Although he was tired, he finished the work.", "bn": "পূর্ণ clause-এর আগে \"although\" বসে; \"despite\"-এর পরে noun বা -ing রূপ লাগে।" },
+                { "kind": "commonMistake", "incorrect": "By the time we arrived, the meeting has already finished.", "en": "By the time we arrived, the meeting had already finished.", "bn": "অতীতের একটি মুহূর্তের আগে শেষ হওয়া ঘটনার জন্য past perfect (had finished) বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "b2-narrative-p1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "When we got to the station, the train ___, so we had to take a bus.", "bn": "ঘটনার ক্রম অনুযায়ী সঠিক রূপটি বেছে নিন।" },
+                  "explanation": { "en": "The train left before we arrived, so use the past perfect.", "bn": "আমরা পৌঁছানোর আগেই ট্রেন ছেড়ে যায়, তাই past perfect।" },
+                  "options": [ { "text": "had already left", "correct": true }, { "text": "has already left", "correct": false }, { "text": "was already leave", "correct": false } ]
+                },
+                {
+                  "id": "b2-narrative-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "Her eyes were sore because she ___ at the screen all morning. (stare — past perfect continuous)", "bn": "বন্ধনীতে বলা tense-এ verb-টি লিখুন।" },
+                  "explanation": { "en": "The past perfect continuous is \"had been staring\".", "bn": "Past perfect continuous হলো \"had been staring\"।" },
+                  "acceptedAnswers": ["had been staring"]
+                },
+                {
+                  "id": "b2-narrative-p3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "While I ___ the slides, my laptop suddenly shut down. (review — past continuous)", "bn": "চলমান কাজটি বন্ধনীতে বলা tense-এ লিখুন।" },
+                  "explanation": { "en": "The activity in progress takes the past continuous.", "bn": "চলমান কাজের জন্য past continuous বসে।" },
+                  "acceptedAnswers": ["was reviewing"]
+                },
+                {
+                  "id": "b2-narrative-p4",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "___ the heavy traffic, we arrived on time.", "bn": "বাক্যের অর্থ ও গঠন অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Despite\" shows contrast and is followed by a noun phrase.", "bn": "\"Despite\" বৈপরীত্য বোঝায় এবং এর পরে noun phrase বসে।" },
+                  "options": [ { "text": "Despite", "correct": true }, { "text": "Although", "correct": false }, { "text": "However", "correct": false } ]
+                },
+                {
+                  "id": "b2-narrative-p5",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "I spent an hour writing the report. ___, my colleague was calling the suppliers.", "bn": "বাক্য দুটির সম্পর্ক অনুযায়ী সংযোজকটি বেছে নিন।" },
+                  "explanation": { "en": "\"Meanwhile\" links events happening during the same period.", "bn": "\"Meanwhile\" একই সময়ের ঘটনা যুক্ত করে।" },
+                  "options": [ { "text": "Consequently", "correct": false }, { "text": "Meanwhile", "correct": true }, { "text": "Beforehand", "correct": false } ]
+                },
+                {
+                  "id": "b2-narrative-p6",
+                  "type": "fillBlank",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "The technician managed to ___ the deleted files from yesterday's backup. (bring back: r______)", "bn": "r দিয়ে শুরু হওয়া শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"Restore\" means to bring something back; \"recover\" and \"retrieve\" also fit.", "bn": "\"Restore\" মানে ফিরিয়ে আনা; \"recover\" ও \"retrieve\"-ও এখানে সঠিক।" },
+                  "acceptedAnswers": ["restore", "recover", "retrieve"]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b2-narrative-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"When Tania arrived, the meeting had started.\" What does this mean?", "bn": "বাক্যটির সঠিক অর্থ বেছে নিন।" },
+                  "explanation": { "en": "The past perfect shows that the meeting started before she arrived.", "bn": "Past perfect বোঝায় তিনি পৌঁছানোর আগেই মিটিং শুরু হয়েছিল।" },
+                  "options": [ { "text": "The meeting started after Tania arrived.", "correct": false }, { "text": "The meeting started before Tania arrived.", "correct": true }, { "text": "The meeting started because Tania arrived.", "correct": false } ]
+                },
+                {
+                  "id": "b2-narrative-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "By the time the manager returned, we ___ all the tickets, so there was nothing left for her to do. (answer)", "bn": "অতীতের একটি মুহূর্তের আগে সম্পন্ন কাজটি লিখুন।" },
+                  "explanation": { "en": "A completed earlier action takes the past perfect: \"had answered\".", "bn": "আগে সম্পন্ন কাজের জন্য past perfect বসে: \"had answered\"।" },
+                  "acceptedAnswers": ["had answered", "had already answered"]
+                },
+                {
+                  "id": "b2-narrative-a3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "I ___ him for ten years when he joined our company last January. (know)", "bn": "বন্ধনীর verb-টির উপযুক্ত অতীত রূপ লিখুন।" },
+                  "explanation": { "en": "\"Know\" is a state verb, so use the past perfect simple: \"had known\".", "bn": "\"Know\" state verb, তাই past perfect simple বসে: \"had known\"।" },
+                  "acceptedAnswers": ["had known"]
+                },
+                {
+                  "id": "b2-narrative-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "The supplier delivered the parts two weeks late. ___, we could not finish on schedule.", "bn": "বাক্য দুটির সম্পর্ক অনুযায়ী সংযোজকটি বেছে নিন।" },
+                  "explanation": { "en": "\"Consequently\" introduces a result.", "bn": "\"Consequently\" ফলাফল প্রকাশ করে।" },
+                  "options": [ { "text": "Nevertheless", "correct": false }, { "text": "Consequently", "correct": true }, { "text": "Meanwhile", "correct": false } ]
+                },
+                {
+                  "id": "b2-narrative-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage \"Ten Minutes Before the Demo\". Why was the demonstration file missing?", "bn": "\"Ten Minutes Before the Demo\" অনুচ্ছেদটি পড়ুন। প্রদর্শনীর ফাইলটি কেন পাওয়া যাচ্ছিল না?" },
+                  "explanation": { "en": "Another employee had deleted it by accident while cleaning up old files.", "bn": "পুরোনো ফাইল পরিষ্কার করতে গিয়ে আরেকজন কর্মী ভুলে ফাইলটি মুছে ফেলেছিলেন।" },
+                  "options": [ { "text": "The writer had been looking in the wrong folder.", "correct": false }, { "text": "The backup system had removed it automatically.", "correct": false }, { "text": "An employee had deleted it by accident.", "correct": true } ]
+                },
+                {
+                  "id": "b2-narrative-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Read the passage again. What did Rubel do while Mitu was looking for a copy?", "bn": "অনুচ্ছেদটি আবার পড়ুন। মিতু যখন ফাইলের কপি খুঁজছিলেন, তখন রুবেল কী করছিলেন?" },
+                  "explanation": { "en": "Rubel welcomed the visitors and asked them about their business needs.", "bn": "রুবেল অতিথিদের স্বাগত জানিয়ে তাঁদের ব্যবসায়িক চাহিদা সম্পর্কে জানতে চান।" },
+                  "options": [ { "text": "He talked to the visitors about their needs.", "correct": true }, { "text": "He created a new demonstration file.", "correct": false }, { "text": "He asked the visitors to come back later.", "correct": false } ]
+                }
+              ],
+              "reading": { "id": "b2-reading-demo", "titleEn": "Ten Minutes Before the Demo", "bodyEn": "Last spring, my team had an important product demonstration for a new client. We had been preparing for it for almost three weeks, and we had practiced the presentation twice the previous afternoon. As I was connecting my laptop to the projector, I felt tired but confident.\n\nThen, ten minutes before the meeting, I opened the shared folder. The demonstration file was not there. At first, I assumed that I was looking in the wrong place. I was still searching when our visitors arrived downstairs. My colleague Mitu soon discovered what had happened. Another employee had been cleaning up old files that morning and had accidentally deleted ours.\n\nAlthough we were anxious, we quickly divided the work. Mitu contacted the IT department and searched for a recent copy. Meanwhile, Rubel welcomed the visitors and asked them about their business needs. Their conversation turned out to be extremely useful.\n\nThe IT team eventually restored the file from the previous evening's backup. The demonstration began fifteen minutes late, but it went smoothly. In fact, Rubel had learned something that helped us to focus on the features the client cared about most. When the visitors agreed to a trial, everyone felt relieved. Since then, we have always saved a separate copy beforehand. We have also changed the folder settings so that important files cannot be deleted without approval." }
             }
           ]
         }

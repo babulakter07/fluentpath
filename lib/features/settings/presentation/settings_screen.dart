@@ -6,7 +6,16 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SettingsScreen extends ConsumerWidget {
-  const SettingsScreen({super.key});
+  const SettingsScreen({
+    required this.onOpenReminders,
+    required this.onOpenBackup,
+    required this.onOpenAbout,
+    super.key,
+  });
+
+  final VoidCallback onOpenReminders;
+  final VoidCallback onOpenBackup;
+  final VoidCallback onOpenAbout;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -37,6 +46,32 @@ class SettingsScreen extends ConsumerWidget {
           child: ListView(
             padding: const EdgeInsets.all(AppSpacing.md),
             children: [
+              AppCard(
+                padding: EdgeInsets.zero,
+                child: Column(
+                  children: [
+                    ListTile(
+                      leading: const Icon(Icons.notifications_outlined),
+                      title: Text(l10n.remindersTitle),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: onOpenReminders,
+                    ),
+                    ListTile(
+                      leading: const Icon(Icons.backup_outlined),
+                      title: Text(l10n.backupTitle),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: onOpenBackup,
+                    ),
+                    ListTile(
+                      leading: const Icon(Icons.info_outline),
+                      title: Text(l10n.aboutTitle),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: onOpenAbout,
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: AppSpacing.lg),
               Text(l10n.settingsAppearance, style: theme.textTheme.titleMedium),
               const SizedBox(height: AppSpacing.sm),
               AppCard(

@@ -1,6 +1,7 @@
 import 'package:drift/drift.dart';
 import 'package:fluentpath/core/database/app_database.dart';
 import 'package:fluentpath/features/progress/domain/activity_repository.dart';
+import 'package:fluentpath/features/progress/domain/daily_challenges.dart';
 import 'package:fluentpath/features/progress/domain/recommendation_engine.dart';
 import 'package:fluentpath/features/progress/domain/study_rules.dart';
 
@@ -75,6 +76,12 @@ class DriftActivityRepository implements ActivityRepository {
           reason: 'dailyGoal',
           sourceKey: 'goal:$date',
         );
+      }
+
+      if (date == _today &&
+          ChallengeKind.values.any((kind) => kind.activity == activity)) {
+        // Pays once per part per day.
+        await completeChallenge(profileId, activity);
       }
 
       final updated = (await streak(profileId)).recordActivity(date);
@@ -201,6 +208,29 @@ class DriftActivityRepository implements ActivityRepository {
           );
       return true;
     });
+  }
+
+  @override
+  Future<Set<String>> earnedSources(int profileId, String prefix) async {
+    final rows = await (_db.select(
+      _db.userXpHistory,
+    )..where((row) => row.profileId.equals(profileId))).get();
+    return {
+      for (final row in rows)
+        if (row.sourceKey.startsWith(prefix)) row.sourceKey,
+    };
+  }
+
+  @override
+  Future<Set<String>> activitiesToday(int profileId) async {
+    final rows =
+        await (_db.select(_db.learningSessions)..where(
+              (row) =>
+                  row.profileId.equals(profileId) &
+                  row.localDate.equals(_today),
+            ))
+            .get();
+    return {for (final row in rows) row.activity};
   }
 
   @override

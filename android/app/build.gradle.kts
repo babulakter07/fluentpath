@@ -1,15 +1,34 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
 }
 
+// Release signing comes from android/key.properties, which is not committed.
+val keyProperties = Properties().apply {
+    val file = rootProject.file("key.properties")
+    if (file.exists()) file.inputStream().use { load(it) }
+}
+
 android {
     namespace = "com.fluentpath.fluentpath"
-    compileSdk = flutter.compileSdkVersion
+    // Some plugins need a newer SDK to compile against than Flutter's default.
+    // This does not change targetSdk or the phones the app runs on.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
+    lint {
+        // Android lint crashes on JDK 17 while analysing webview_flutter_android
+        // ("List.removeLast()"), which stops every release build. Turn this
+        // back on after building with JDK 21 or after a fixed lint release.
+        checkReleaseBuilds = false
+    }
+
     compileOptions {
+        // Needed by flutter_local_notifications.
+        isCoreLibraryDesugaringEnabled = true
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
@@ -29,11 +48,24 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        if (!keyProperties.isEmpty) {
+            create("release") {
+                storeFile = rootProject.file(keyProperties.getProperty("storeFile"))
+                storePassword = keyProperties.getProperty("storePassword")
+                keyAlias = keyProperties.getProperty("keyAlias")
+                keyPassword = keyProperties.getProperty("keyPassword")
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            // Without key.properties the debug key is used. Such a build is for
+            // testing only and must not be published.
+            signingConfig = signingConfigs.getByName(
+                if (keyProperties.isEmpty) "debug" else "release",
+            )
         }
     }
 }
@@ -46,4 +78,8 @@ kotlin {
 
 flutter {
     source = "../.."
+}
+
+dependencies {
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
 }

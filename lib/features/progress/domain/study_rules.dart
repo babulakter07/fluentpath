@@ -63,6 +63,27 @@ abstract final class StudyTime {
 
 const int lessonPassPercent = 70;
 
+/// The date of the Monday that starts the week of [time], used to key weekly
+/// goals and the weekly assessment.
+String weekKey(DateTime time) {
+  final local = time.toLocal();
+  return localDateKey(
+    DateTime(local.year, local.month, local.day - (local.weekday - 1), 12),
+  );
+}
+
+/// Study days a week that count as meeting the weekly goal.
+const int weeklyStudyDayGoal = 5;
+
+/// A test across the whole level, taken before moving up. Passing the lessons
+/// one at a time is not enough to show the level has stuck.
+abstract final class LevelTest {
+  static const int questionCount = 20;
+  static const int passPercent = 75;
+
+  static String sourceKey(String levelCode) => 'levelTest:$levelCode';
+}
+
 /// Moving up needs demonstrated performance: every lesson in the level passed,
 /// with a high average assessment score.
 abstract final class LevelProgression {
@@ -97,6 +118,10 @@ abstract final class XpRules {
   static const int mistakeResolved = 10;
   static const int dailyGoalMet = 20;
   static const int dailyChallenge = 30;
+  static const int scenarioCompleted = 20;
+  static const int passageCompleted = 15;
+  static const int weeklyAssessment = 60;
+  static const int levelTestPassed = 100;
 }
 
 class Achievement {

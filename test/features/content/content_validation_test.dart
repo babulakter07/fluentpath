@@ -1,6 +1,8 @@
 import 'package:fluentpath/features/content/data/content_pack_parser.dart';
 import 'package:fluentpath/features/content/domain/content_pack.dart';
+import 'package:fluentpath/features/content/domain/content_types.dart';
 import 'package:fluentpath/features/content/domain/content_validator.dart';
+import 'package:fluentpath/features/quiz/domain/answer_checker.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../../helpers/content_fixtures.dart';
@@ -23,9 +25,39 @@ void main() {
     test('every lesson is complete', () {
       for (final lesson in bundledPacks().expand((pack) => pack.lessons)) {
         expect(lesson.vocabularyIds, isNotEmpty, reason: lesson.id);
-        expect(lesson.practice.length, 3, reason: lesson.id);
-        expect(lesson.assessment.length, 3, reason: lesson.id);
+        expect(lesson.practice.length, greaterThanOrEqualTo(3));
+        expect(lesson.assessment.length, greaterThanOrEqualTo(3));
         expect(lesson.reading, isNotNull, reason: lesson.id);
+        // The Reading Academy and Listening Lab use these.
+        expect(
+          [
+            ...lesson.practice,
+            ...lesson.assessment,
+          ].where((exercise) => exercise.skill == Skill.reading).length,
+          greaterThanOrEqualTo(2),
+          reason: lesson.id,
+        );
+      }
+    });
+
+    test('every level has a course of at least six lessons', () {
+      for (final pack in bundledPacks()) {
+        expect(
+          pack.lessons.length,
+          greaterThanOrEqualTo(6),
+          reason: pack.levelCode,
+        );
+      }
+    });
+
+    test('multiple choice options differ after normalizing', () {
+      for (final lesson in bundledPacks().expand((pack) => pack.lessons)) {
+        for (final exercise in [...lesson.practice, ...lesson.assessment]) {
+          final answers = exercise.options
+              .map((option) => AnswerChecker.normalize(option.answer))
+              .toSet();
+          expect(answers.length, exercise.options.length, reason: exercise.id);
+        }
       }
     });
 

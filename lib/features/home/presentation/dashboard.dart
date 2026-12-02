@@ -7,6 +7,7 @@ import 'package:fluentpath/features/profile/presentation/active_profile.dart';
 import 'package:fluentpath/features/progress/data/progress_providers.dart';
 import 'package:fluentpath/features/progress/data/study_providers.dart';
 import 'package:fluentpath/features/progress/domain/activity_repository.dart';
+import 'package:fluentpath/features/progress/domain/daily_challenges.dart';
 import 'package:fluentpath/features/progress/domain/progress_repository.dart';
 import 'package:fluentpath/features/progress/domain/recommendation_engine.dart';
 import 'package:fluentpath/features/progress/domain/study_rules.dart';
@@ -28,6 +29,8 @@ class Dashboard {
     required this.recommendations,
     required this.achievements,
     required this.canAdvance,
+    required this.challengesDone,
+    required this.weeklyTestDone,
     this.wordOfTheDay,
   });
 
@@ -44,10 +47,22 @@ class Dashboard {
   final List<SkillAccuracy> skills;
   final List<Recommendation> recommendations;
   final Set<String> achievements;
+
+  /// Ready to take the level test.
   final bool canAdvance;
+  final Set<ChallengeKind> challengesDone;
+  final bool weeklyTestDone;
   final VocabularyEntry? wordOfTheDay;
 
   int get todaySeconds => week.last.seconds;
+
+  /// Days with study since Monday.
+  int get studyDaysThisWeek {
+    final monday = weekKey(DateTime.now());
+    return week
+        .where((day) => day.seconds > 0 && day.localDate.compareTo(monday) >= 0)
+        .length;
+  }
 
   int get completedInLevel => lessons
       .where((lesson) => progress[lesson.id]?.status == LessonStatus.completed)
@@ -113,7 +128,16 @@ final dashboardProvider = FutureProvider<Dashboard>((ref) async {
   );
   final today = localDateKey(DateTime.now());
 
+  final practisedToday = await activity.activitiesToday(profile.id);
+  final challengesDone = {
+    for (final kind in ChallengeKind.values)
+      if (practisedToday.contains(kind.activity)) kind,
+  };
+  final weekly = await activity.earnedSources(profile.id, 'weekly:');
+
   return Dashboard(
+    challengesDone: challengesDone,
+    weeklyTestDone: weekly.contains('weekly:${weekKey(DateTime.now())}'),
     profile: profile,
     lessons: lessons,
     progress: progress,

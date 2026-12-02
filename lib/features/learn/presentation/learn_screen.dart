@@ -99,26 +99,77 @@ class LearnScreen extends ConsumerWidget {
   }
 
   Widget _lessons(BuildContext context, _Catalog data) {
-    final l10n = AppLocalizations.of(context);
     return AppPage(
       children: [
-        for (final level in data.levels) ...[
-          AppSectionTitle('${level.code} · ${context.explain(level.title)}'),
-          if (!LevelProgression.isUnlocked(level.code, data.learnerLevel))
-            Text(l10n.levelLocked)
-          else
-            for (final lesson in data.lessons[level.code]!)
-              _lessonTile(
-                context,
-                title: lesson.title,
-                subtitle:
-                    '${context.explain(lesson.description)}\n'
-                    '${l10n.minutesValue(lesson.estimatedMinutes)}',
-                progress: data.progress[lesson.id],
-                onTap: () => onOpenLesson(lesson.id),
-              ),
-        ],
+        for (final level in data.levels)
+          Padding(
+            padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+            child: _level(context, data, level),
+          ),
       ],
+    );
+  }
+
+  Widget _level(BuildContext context, _Catalog data, LearningLevel level) {
+    final l10n = AppLocalizations.of(context);
+    final theme = Theme.of(context);
+    final title = Text(
+      '${level.code} · ${context.explain(level.title)}',
+      style: theme.textTheme.titleMedium,
+    );
+    if (!LevelProgression.isUnlocked(level.code, data.learnerLevel)) {
+      return AppCard(
+        padding: EdgeInsets.zero,
+        child: ListTile(
+          leading: const Icon(Icons.lock_outline),
+          title: title,
+          subtitle: Text(l10n.levelLocked),
+        ),
+      );
+    }
+    final lessons = data.lessons[level.code]!;
+    final completed = lessons
+        .where(
+          (lesson) =>
+              data.progress[lesson.id]?.status == LessonStatus.completed,
+        )
+        .length;
+    return AppCard(
+      padding: EdgeInsets.zero,
+      child: ExpansionTile(
+        // Keeps open and closed levels as the list scrolls.
+        key: PageStorageKey(level.code),
+        initiallyExpanded: level.code == data.learnerLevel,
+        shape: const Border(),
+        title: title,
+        subtitle: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(l10n.lessonsCompletedOf(completed, lessons.length)),
+            const SizedBox(height: AppSpacing.xs),
+            AppProgressIndicator(
+              value: lessons.isEmpty ? 0 : completed / lessons.length,
+              semanticsLabel: l10n.lessonsCompletedOf(
+                completed,
+                lessons.length,
+              ),
+            ),
+          ],
+        ),
+        childrenPadding: const EdgeInsets.symmetric(horizontal: AppSpacing.sm),
+        children: [
+          for (final lesson in lessons)
+            _lessonTile(
+              context,
+              title: lesson.title,
+              subtitle:
+                  '${context.explain(lesson.description)}\n'
+                  '${l10n.minutesValue(lesson.estimatedMinutes)}',
+              progress: data.progress[lesson.id],
+              onTap: () => onOpenLesson(lesson.id),
+            ),
+        ],
+      ),
     );
   }
 

@@ -1,12 +1,14 @@
+import 'dart:async';
 import 'dart:io';
 
-import 'package:fluentpath/features/onboarding/data/placement_providers.dart';
-import 'package:fluentpath/features/content/domain/content_types.dart';
 import 'package:fluentpath/features/content/domain/content_pack.dart';
+import 'package:fluentpath/features/content/domain/content_types.dart';
+import 'package:fluentpath/features/onboarding/data/placement_providers.dart';
 import 'package:fluentpath/features/progress/data/drift_progress_repository.dart';
 import 'package:fluentpath/features/progress/domain/progress_repository.dart';
 import 'package:fluentpath/features/quiz/domain/answer_checker.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../helpers/content_fixtures.dart';
@@ -31,6 +33,13 @@ void main() {
   PackLesson bundledLesson(String id) => bundledPacks()
       .expand((pack) => pack.lessons)
       .firstWhere((lesson) => lesson.id == id);
+
+  Future<void> openLesson(WidgetTester tester, String id) async {
+    unawaited(
+      tester.element(find.byType(NavigationBar)).push<void>('/lesson/$id'),
+    );
+    await tester.pumpAndSettle();
+  }
 
   /// Answers every question of [exercises], correctly or not.
   Future<void> answerAll(
@@ -113,7 +122,7 @@ void main() {
     await app.pump(tester);
     final lesson = bundledLesson('a1-daily-routine');
 
-    await tapText(tester, 'My Daily Routine');
+    await openLesson(tester, 'a1-daily-routine');
     expect(find.text('What you will learn'), findsOneWidget);
     await tapText(tester, 'Start practice');
     await answerAll(tester, lesson.practice, correctly: false);
@@ -125,11 +134,18 @@ void main() {
         .lessonProgress(profileId);
     expect(progress.single.status, LessonStatus.completed);
     expect(progress.single.bestScorePercent, 100);
-    expect(await app.db.select(app.db.userAnswers).get(), hasLength(6));
-    expect(await app.db.select(app.db.mistakeNotebook).get(), hasLength(3));
+    expect(
+      await app.db.select(app.db.userAnswers).get(),
+      hasLength(lesson.practice.length + lesson.assessment.length),
+    );
+    expect(
+      await app.db.select(app.db.mistakeNotebook).get(),
+      hasLength(lesson.practice.length),
+    );
+    final words = lesson.vocabularyIds.length;
     expect(
       await app.db.select(app.db.vocabularyReviewSchedule).get(),
-      hasLength(3),
+      hasLength(words),
     );
 
     await tapText(tester, 'Done');
@@ -140,14 +156,14 @@ void main() {
     await tester.tap(tab('Practice'));
     await tester.pumpAndSettle();
     await tapText(tester, 'Vocabulary flashcards');
-    for (var card = 0; card < 3; card++) {
+    for (var card = 0; card < words; card++) {
       await tapText(tester, 'Show answer');
       await tapText(tester, 'Good');
     }
     expect(find.text('Session complete'), findsOneWidget);
     expect(
       await app.db.select(app.db.vocabularyReviewHistory).get(),
-      hasLength(3),
+      hasLength(words),
     );
   });
 
@@ -158,7 +174,7 @@ void main() {
     await app.pump(tester);
     final lesson = bundledLesson('a1-daily-routine');
 
-    await tapText(tester, 'My Daily Routine');
+    await openLesson(tester, 'a1-daily-routine');
     await tapText(tester, 'Start practice');
     await answerAll(tester, lesson.practice);
     await answerAll(tester, lesson.assessment, correctly: false);
@@ -174,7 +190,17 @@ void main() {
     await tester.tap(tab('Learn'));
     await tester.pumpAndSettle();
 
+    // The learner's own level is open; lower levels open on request.
+    expect(find.text('0 of 6 lessons completed'), findsWidgets);
+    expect(find.text('Hello! Introduce Yourself'), findsNothing);
+    await tapText(tester, 'A0 · Absolute Beginner');
     expect(find.text('Hello! Introduce Yourself'), findsOneWidget);
+
+    await tester.scrollUntilVisible(
+      find.text('C1 · Advanced'),
+      300,
+      scrollable: find.byType(Scrollable).last,
+    );
     expect(find.text('Disagreeing Diplomatically'), findsNothing);
     expect(find.text('Locked until you reach this level.'), findsWidgets);
   });
@@ -219,7 +245,7 @@ void main() {
     await app.pump(tester);
     await tester.tap(tab('Practice'));
     await tester.pumpAndSettle();
-    await tapText(tester, 'Listening: dictation');
+    await tapText(tester, 'Dictation');
 
     await tester.tap(find.byTooltip('Listen'));
     await tester.pumpAndSettle();

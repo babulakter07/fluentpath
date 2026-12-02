@@ -88,7 +88,7 @@
                                         {
                                             "id":  "placement-a1-4",
                                             "type":  "multipleChoice",
-                                            "skill":  "grammar",
+                                            "skill":  "vocabulary",
                                             "prompt":  {
                                                            "en":  "What is the opposite of \"big\"?",
                                                            "bn":  "সঠিক উত্তরটি বেছে নিন।"

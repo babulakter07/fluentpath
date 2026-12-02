@@ -1,31 +1,438 @@
 {
   "formatVersion": 1,
   "packId": "starter-b1",
-  "contentVersion": 1,
+  "contentVersion": 3,
   "levelCode": "B1",
   "grammarTopics": [
     {
       "id": "b1-present-perfect",
       "title": { "en": "Present Perfect and Past Simple", "bn": "Present Perfect ও Past Simple" },
       "summary": { "en": "Choose between experience up to now and a finished past time.", "bn": "এখন পর্যন্ত অভিজ্ঞতা, নাকি অতীতের নির্দিষ্ট সময়—তা অনুযায়ী tense বেছে নিন।" }
+    },
+    {
+      "id": "b1-perfect-continuous",
+      "title": { "en": "Present Perfect Simple and Continuous", "bn": "Present Perfect Simple ও Continuous" },
+      "summary": { "en": "Choose between a completed result and a continuing activity.", "bn": "সম্পন্ন ফলাফল, নাকি চলমান কাজ—তা অনুযায়ী রূপ বেছে নিন।" }
+    },
+    {
+      "id": "b1-conditionals",
+      "title": { "en": "First and Second Conditional", "bn": "First ও Second Conditional" },
+      "summary": { "en": "Talk about real possibilities and imaginary situations.", "bn": "বাস্তব সম্ভাবনা ও কাল্পনিক পরিস্থিতি নিয়ে কথা বলুন।" }
+    },
+    {
+      "id": "b1-passive-voice",
+      "title": { "en": "The Passive Voice", "bn": "Passive Voice" },
+      "summary": { "en": "Focus on the action or on the thing affected by it.", "bn": "কাজ বা যার উপর কাজটি হয়, তার উপর জোর দিন।" }
+    },
+    {
+      "id": "b1-reported-speech",
+      "title": { "en": "Reported Speech", "bn": "Reported Speech (পরোক্ষ উক্তি)" },
+      "summary": { "en": "Report statements, questions, requests and instructions.", "bn": "বক্তব্য, প্রশ্ন, অনুরোধ ও নির্দেশ report করুন।" }
+    },
+    {
+      "id": "b1-sentence-structure",
+      "title": { "en": "Agreement, Relative Clauses and Punctuation", "bn": "Agreement, Relative Clause ও যতিচিহ্ন" },
+      "summary": { "en": "Build clear sentences with correct verbs, relative clauses and commas.", "bn": "সঠিক verb, relative clause ও কমা দিয়ে স্পষ্ট বাক্য গঠন করুন।" }
     }
   ],
   "vocabulary": [
     {
-      "id": "b1-experience", "word": "experience", "partOfSpeech": "noun", "ipa": "ɪkˈspɪriəns",
-      "definitionEn": "Knowledge or skill that you get from doing something.", "meaningBn": "অভিজ্ঞতা", "category": "work",
-      "examples": [ { "en": "She has five years of experience in sales.", "bn": "বিক্রয় বিভাগে তার পাঁচ বছরের অভিজ্ঞতা আছে।" } ]
+      "id": "b1-experience",
+      "word": "experience",
+      "partOfSpeech": "noun",
+      "ipa": "ɪkˈspɪriəns",
+      "definitionEn": "Knowledge or skill that you get from doing something.",
+      "meaningBn": "অভিজ্ঞতা",
+      "category": "work",
+      "examples": [{"en": "She has five years of experience in sales.", "bn": "বিক্রয় বিভাগে তার পাঁচ বছরের অভিজ্ঞতা আছে।"}]
     },
     {
-      "id": "b1-apply", "word": "apply", "partOfSpeech": "verb", "ipa": "əˈplaɪ",
-      "definitionEn": "To ask formally for something such as a job.", "meaningBn": "আবেদন করা", "category": "work",
-      "examples": [ { "en": "I want to apply for this position.", "bn": "আমি এই পদের জন্য আবেদন করতে চাই।" } ]
+      "id": "b1-apply",
+      "word": "apply",
+      "partOfSpeech": "verb",
+      "ipa": "əˈplaɪ",
+      "definitionEn": "To ask formally for something such as a job.",
+      "meaningBn": "আবেদন করা",
+      "category": "work",
+      "examples": [{"en": "I want to apply for this position.", "bn": "আমি এই পদের জন্য আবেদন করতে চাই।"}]
     },
     {
-      "id": "b1-improve", "word": "improve", "partOfSpeech": "verb", "ipa": "ɪmˈpruːv",
-      "definitionEn": "To become better, or to make something better.", "meaningBn": "উন্নতি করা বা উন্নত করা", "category": "development",
+      "id": "b1-improve",
+      "word": "improve",
+      "partOfSpeech": "verb",
+      "ipa": "ɪmˈpruːv",
+      "definitionEn": "To become better, or to make something better.",
+      "meaningBn": "উন্নতি করা বা উন্নত করা",
+      "category": "development",
       "antonyms": ["worsen"],
-      "examples": [ { "en": "My English has improved this year.", "bn": "এ বছর আমার ইংরেজির উন্নতি হয়েছে।" } ]
+      "examples": [{"en": "My English has improved this year.", "bn": "এ বছর আমার ইংরেজির উন্নতি হয়েছে।"}]
+    },
+    {
+      "id": "b1-colleague",
+      "word": "colleague",
+      "partOfSpeech": "noun",
+      "ipa": "ˈkɑːliːɡ",
+      "definitionEn": "A person you work with.",
+      "meaningBn": "সহকর্মী",
+      "category": "work",
+      "synonyms": ["coworker"],
+      "examples": [{"en": "My colleague has been helping me with the new system.", "bn": "আমার সহকর্মী নতুন সিস্টেমটি নিয়ে আমাকে সাহায্য করে আসছেন।"}]
+    },
+    {
+      "id": "b1-recently",
+      "word": "recently",
+      "partOfSpeech": "adverb",
+      "ipa": "ˈriːsəntli",
+      "definitionEn": "Not long ago, or during the period just before now.",
+      "meaningBn": "সম্প্রতি",
+      "category": "time",
+      "synonyms": ["lately"],
+      "examples": [{"en": "Have you seen him recently?", "bn": "আপনি কি সম্প্রতি তাকে দেখেছেন?"}]
+    },
+    {
+      "id": "b1-project",
+      "word": "project",
+      "partOfSpeech": "noun",
+      "ipa": "ˈprɑːdʒekt",
+      "definitionEn": "A planned piece of work with a particular aim.",
+      "meaningBn": "প্রকল্প",
+      "category": "work",
+      "examples": [{"en": "We have been working on this project since May.", "bn": "আমরা মে মাস থেকে এই প্রকল্পে কাজ করছি।"}]
+    },
+    {
+      "id": "b1-responsibility",
+      "word": "responsibility",
+      "partOfSpeech": "noun",
+      "ipa": "rɪˌspɑːnsəˈbɪləti",
+      "definitionEn": "A duty that you have to take care of.",
+      "meaningBn": "দায়িত্ব",
+      "category": "work",
+      "synonyms": ["duty"],
+      "examples": [{"en": "Training new staff is my responsibility.", "bn": "নতুন কর্মীদের প্রশিক্ষণ দেওয়া আমার দায়িত্ব।"}]
+    },
+    {
+      "id": "b1-train",
+      "word": "train",
+      "partOfSpeech": "verb",
+      "ipa": "treɪn",
+      "definitionEn": "To teach someone the skills needed for a job or activity.",
+      "meaningBn": "প্রশিক্ষণ দেওয়া",
+      "category": "development",
+      "examples": [{"en": "She has trained five new employees this year.", "bn": "তিনি এ বছর পাঁচজন নতুন কর্মীকে প্রশিক্ষণ দিয়েছেন।"}]
+    },
+    {
+      "id": "b1-achieve",
+      "word": "achieve",
+      "partOfSpeech": "verb",
+      "ipa": "əˈtʃiːv",
+      "definitionEn": "To succeed in doing or getting something, usually after effort.",
+      "meaningBn": "অর্জন করা",
+      "category": "development",
+      "synonyms": ["accomplish"],
+      "examples": [{"en": "We have achieved our sales target.", "bn": "আমরা আমাদের বিক্রয় লক্ষ্যমাত্রা অর্জন করেছি।"}]
+    },
+    {
+      "id": "b1-report",
+      "word": "report",
+      "partOfSpeech": "noun",
+      "ipa": "rɪˈpɔːrt",
+      "definitionEn": "A written or spoken account that gives information about something.",
+      "meaningBn": "প্রতিবেদন",
+      "category": "work",
+      "examples": [{"en": "I have finished the monthly report.", "bn": "আমি মাসিক প্রতিবেদনটি শেষ করেছি।"}]
+    },
+    {
+      "id": "b1-opportunity",
+      "word": "opportunity",
+      "partOfSpeech": "noun",
+      "ipa": "ˌɑːpərˈtuːnəti",
+      "definitionEn": "A chance to do something good or useful.",
+      "meaningBn": "সুযোগ",
+      "category": "career",
+      "synonyms": ["chance"],
+      "examples": [{"en": "This job is a great opportunity to learn.", "bn": "এই চাকরিটি শেখার একটি দারুণ সুযোগ।"}]
+    },
+    {
+      "id": "b1-promotion",
+      "word": "promotion",
+      "partOfSpeech": "noun",
+      "ipa": "prəˈmoʊʃən",
+      "definitionEn": "A move to a more important job in the same organization.",
+      "meaningBn": "পদোন্নতি",
+      "category": "career",
+      "antonyms": ["demotion"],
+      "examples": [{"en": "He got a promotion last month.", "bn": "গত মাসে তার পদোন্নতি হয়েছে।"}]
+    },
+    {
+      "id": "b1-salary",
+      "word": "salary",
+      "partOfSpeech": "noun",
+      "ipa": "ˈsæləri",
+      "definitionEn": "Money that an employee is paid regularly, often every month.",
+      "meaningBn": "বেতন",
+      "category": "career",
+      "examples": [{"en": "The salary is paid at the end of the month.", "bn": "মাসের শেষে বেতন দেওয়া হয়।"}]
+    },
+    {
+      "id": "b1-afford",
+      "word": "afford",
+      "partOfSpeech": "verb",
+      "ipa": "əˈfɔːrd",
+      "definitionEn": "To have enough money or time for something.",
+      "meaningBn": "সামর্থ্য থাকা",
+      "category": "money",
+      "examples": [{"en": "I can't afford a new laptop right now.", "bn": "এই মুহূর্তে আমার নতুন ল্যাপটপ কেনার সামর্থ্য নেই।"}]
+    },
+    {
+      "id": "b1-accept",
+      "word": "accept",
+      "partOfSpeech": "verb",
+      "ipa": "əkˈsept",
+      "definitionEn": "To agree to take something that is offered.",
+      "meaningBn": "গ্রহণ করা",
+      "category": "decisions",
+      "antonyms": ["reject", "refuse", "decline"],
+      "examples": [{"en": "She decided to accept the job offer.", "bn": "সে চাকরির প্রস্তাবটি গ্রহণ করার সিদ্ধান্ত নিল।"}]
+    },
+    {
+      "id": "b1-decision",
+      "word": "decision",
+      "partOfSpeech": "noun",
+      "ipa": "dɪˈsɪʒən",
+      "definitionEn": "A choice you make after thinking about something.",
+      "meaningBn": "সিদ্ধান্ত",
+      "category": "decisions",
+      "examples": [{"en": "It was a difficult decision.", "bn": "এটি একটি কঠিন সিদ্ধান্ত ছিল।"}]
+    },
+    {
+      "id": "b1-commute",
+      "word": "commute",
+      "partOfSpeech": "noun",
+      "ipa": "kəˈmjuːt",
+      "definitionEn": "The regular journey between home and work.",
+      "meaningBn": "কর্মস্থলে নিয়মিত যাতায়াত",
+      "category": "daily life",
+      "examples": [{"en": "My commute takes about an hour.", "bn": "আমার অফিসে যাতায়াতে প্রায় এক ঘণ্টা লাগে।"}]
+    },
+    {
+      "id": "b1-product",
+      "word": "product",
+      "partOfSpeech": "noun",
+      "ipa": "ˈprɑːdʌkt",
+      "definitionEn": "Something that is made or grown to be sold.",
+      "meaningBn": "পণ্য",
+      "category": "business",
+      "examples": [{"en": "The company sells its products online.", "bn": "কোম্পানিটি অনলাইনে তার পণ্য বিক্রি করে।"}]
+    },
+    {
+      "id": "b1-deliver",
+      "word": "deliver",
+      "partOfSpeech": "verb",
+      "ipa": "dɪˈlɪvər",
+      "definitionEn": "To take goods or letters to a person or place.",
+      "meaningBn": "পৌঁছে দেওয়া, সরবরাহ করা",
+      "category": "business",
+      "examples": [{"en": "Your order will be delivered tomorrow.", "bn": "আপনার অর্ডার আগামীকাল পৌঁছে দেওয়া হবে।"}]
+    },
+    {
+      "id": "b1-manufacture",
+      "word": "manufacture",
+      "partOfSpeech": "verb",
+      "ipa": "ˌmænjəˈfæktʃər",
+      "definitionEn": "To make goods in large quantities, usually with machines.",
+      "meaningBn": "কারখানায় উৎপাদন করা",
+      "category": "business",
+      "synonyms": ["produce"],
+      "examples": [{"en": "These shoes are manufactured in Bangladesh.", "bn": "এই জুতাগুলো বাংলাদেশে তৈরি হয়।"}]
+    },
+    {
+      "id": "b1-install",
+      "word": "install",
+      "partOfSpeech": "verb",
+      "ipa": "ɪnˈstɔːl",
+      "definitionEn": "To put equipment or software in place so that it is ready to use.",
+      "meaningBn": "স্থাপন করা, ইনস্টল করা",
+      "category": "technology",
+      "antonyms": ["uninstall"],
+      "examples": [{"en": "The new software was installed last night.", "bn": "গত রাতে নতুন সফটওয়্যারটি ইনস্টল করা হয়েছিল।"}]
+    },
+    {
+      "id": "b1-customer",
+      "word": "customer",
+      "partOfSpeech": "noun",
+      "ipa": "ˈkʌstəmər",
+      "definitionEn": "A person who buys goods or services.",
+      "meaningBn": "ক্রেতা, গ্রাহক",
+      "category": "business",
+      "examples": [{"en": "Every customer receives a receipt.", "bn": "প্রত্যেক গ্রাহক একটি রসিদ পান।"}]
+    },
+    {
+      "id": "b1-damage",
+      "word": "damage",
+      "partOfSpeech": "verb",
+      "ipa": "ˈdæmɪdʒ",
+      "definitionEn": "To harm something so that it is less useful or less valuable.",
+      "meaningBn": "ক্ষতিগ্রস্ত করা",
+      "category": "problems",
+      "synonyms": ["harm"],
+      "examples": [{"en": "The box was damaged during the journey.", "bn": "যাত্রাপথে বাক্সটি ক্ষতিগ্রস্ত হয়েছিল।"}]
+    },
+    {
+      "id": "b1-repair",
+      "word": "repair",
+      "partOfSpeech": "verb",
+      "ipa": "rɪˈper",
+      "definitionEn": "To make something broken or damaged work again.",
+      "meaningBn": "মেরামত করা",
+      "category": "problems",
+      "synonyms": ["fix", "mend"],
+      "examples": [{"en": "The machine is being repaired.", "bn": "যন্ত্রটি মেরামত করা হচ্ছে।"}]
+    },
+    {
+      "id": "b1-announce",
+      "word": "announce",
+      "partOfSpeech": "verb",
+      "ipa": "əˈnaʊns",
+      "definitionEn": "To tell people something officially or publicly.",
+      "meaningBn": "ঘোষণা করা",
+      "category": "communication",
+      "synonyms": ["declare"],
+      "examples": [{"en": "The company announced a new holiday policy.", "bn": "কোম্পানি ছুটির একটি নতুন নীতি ঘোষণা করেছে।"}]
+    },
+    {
+      "id": "b1-mention",
+      "word": "mention",
+      "partOfSpeech": "verb",
+      "ipa": "ˈmenʃən",
+      "definitionEn": "To speak about something briefly.",
+      "meaningBn": "উল্লেখ করা",
+      "category": "communication",
+      "examples": [{"en": "He mentioned the problem during lunch.", "bn": "দুপুরের খাবারের সময় তিনি সমস্যাটির কথা উল্লেখ করেছিলেন।"}]
+    },
+    {
+      "id": "b1-explain",
+      "word": "explain",
+      "partOfSpeech": "verb",
+      "ipa": "ɪkˈspleɪn",
+      "definitionEn": "To make something clear so that someone can understand it.",
+      "meaningBn": "ব্যাখ্যা করা, বুঝিয়ে বলা",
+      "category": "communication",
+      "examples": [{"en": "She explained the new process to us.", "bn": "তিনি আমাদের কাছে নতুন প্রক্রিয়াটি ব্যাখ্যা করলেন।"}]
+    },
+    {
+      "id": "b1-complain",
+      "word": "complain",
+      "partOfSpeech": "verb",
+      "ipa": "kəmˈpleɪn",
+      "definitionEn": "To say that you are unhappy about something.",
+      "meaningBn": "অভিযোগ করা",
+      "category": "communication",
+      "examples": [{"en": "Some customers complained about the delay.", "bn": "কিছু গ্রাহক দেরি হওয়া নিয়ে অভিযোগ করেছিলেন।"}]
+    },
+    {
+      "id": "b1-promise",
+      "word": "promise",
+      "partOfSpeech": "verb",
+      "ipa": "ˈprɑːmɪs",
+      "definitionEn": "To tell someone that you will certainly do something.",
+      "meaningBn": "প্রতিশ্রুতি দেওয়া, কথা দেওয়া",
+      "category": "communication",
+      "examples": [{"en": "He promised to call me back.", "bn": "সে আমাকে পরে ফোন করবে বলে কথা দিয়েছিল।"}]
+    },
+    {
+      "id": "b1-remind",
+      "word": "remind",
+      "partOfSpeech": "verb",
+      "ipa": "rɪˈmaɪnd",
+      "definitionEn": "To help someone remember something.",
+      "meaningBn": "মনে করিয়ে দেওয়া",
+      "category": "communication",
+      "examples": [{"en": "Please remind me to send the file.", "bn": "অনুগ্রহ করে আমাকে ফাইলটি পাঠানোর কথা মনে করিয়ে দেবেন।"}]
+    },
+    {
+      "id": "b1-schedule",
+      "word": "schedule",
+      "partOfSpeech": "noun",
+      "ipa": "ˈskedʒuːl",
+      "definitionEn": "A plan that shows when things will happen.",
+      "meaningBn": "সময়সূচি",
+      "category": "work",
+      "synonyms": ["timetable"],
+      "examples": [{"en": "The training schedule has changed.", "bn": "প্রশিক্ষণের সময়সূচি বদলে গেছে।"}]
+    },
+    {
+      "id": "b1-employee",
+      "word": "employee",
+      "partOfSpeech": "noun",
+      "ipa": "ɪmˈplɔɪiː",
+      "definitionEn": "A person who is paid to work for someone.",
+      "meaningBn": "কর্মচারী, কর্মী",
+      "category": "work",
+      "antonyms": ["employer"],
+      "examples": [{"en": "Each employee has an identity card.", "bn": "প্রত্যেক কর্মীর একটি পরিচয়পত্র আছে।"}]
+    },
+    {
+      "id": "b1-manager",
+      "word": "manager",
+      "partOfSpeech": "noun",
+      "ipa": "ˈmænɪdʒər",
+      "definitionEn": "A person who is in charge of a team, department or business.",
+      "meaningBn": "ব্যবস্থাপক",
+      "category": "work",
+      "examples": [{"en": "The manager who hired me is very helpful.", "bn": "যে ব্যবস্থাপক আমাকে নিয়োগ দিয়েছিলেন, তিনি খুব সহযোগিতাপরায়ণ।"}]
+    },
+    {
+      "id": "b1-department",
+      "word": "department",
+      "partOfSpeech": "noun",
+      "ipa": "dɪˈpɑːrtmənt",
+      "definitionEn": "One of the parts of a large organization.",
+      "meaningBn": "বিভাগ",
+      "category": "work",
+      "examples": [{"en": "She works in the finance department.", "bn": "তিনি অর্থ বিভাগে কাজ করেন।"}]
+    },
+    {
+      "id": "b1-provide",
+      "word": "provide",
+      "partOfSpeech": "verb",
+      "ipa": "prəˈvaɪd",
+      "definitionEn": "To give someone something that they need.",
+      "meaningBn": "প্রদান করা, সরবরাহ করা",
+      "category": "services",
+      "synonyms": ["supply"],
+      "examples": [{"en": "The company provides free lunch.", "bn": "কোম্পানি বিনামূল্যে দুপুরের খাবার দেয়।"}]
+    },
+    {
+      "id": "b1-require",
+      "word": "require",
+      "partOfSpeech": "verb",
+      "ipa": "rɪˈkwaɪər",
+      "definitionEn": "To need something, or to make something necessary.",
+      "meaningBn": "প্রয়োজন হওয়া",
+      "category": "work",
+      "synonyms": ["need"],
+      "examples": [{"en": "This job requires good communication skills.", "bn": "এই চাকরিতে ভালো যোগাযোগ দক্ষতা প্রয়োজন।"}]
+    },
+    {
+      "id": "b1-efficient",
+      "word": "efficient",
+      "partOfSpeech": "adjective",
+      "ipa": "ɪˈfɪʃənt",
+      "definitionEn": "Working well without wasting time, money or energy.",
+      "meaningBn": "দক্ষ, অপচয়হীনভাবে কার্যকর",
+      "category": "descriptions",
+      "antonyms": ["inefficient"],
+      "examples": [{"en": "The new system is more efficient than the old one.", "bn": "নতুন সিস্টেমটি পুরোনোটির চেয়ে বেশি কার্যকর।"}]
+    },
+    {
+      "id": "b1-feedback",
+      "word": "feedback",
+      "partOfSpeech": "noun",
+      "ipa": "ˈfiːdbæk",
+      "definitionEn": "Comments about how well something or someone has done.",
+      "meaningBn": "মতামত, মূল্যায়নমূলক পরামর্শ",
+      "category": "communication",
+      "examples": [{"en": "My manager gave me useful feedback.", "bn": "আমার ব্যবস্থাপক আমাকে কাজে লাগার মতো মতামত দিয়েছেন।"}]
     }
   ],
   "courses": [
@@ -54,19 +461,25 @@
               ],
               "practice": [
                 {
-                  "id": "b1-experience-p1", "type": "multipleChoice", "skill": "grammar",
+                  "id": "b1-experience-p1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
                   "prompt": { "en": "I ___ in this field for three years, and I still enjoy it.", "bn": "সঠিক রূপটি বেছে নিন।" },
                   "explanation": { "en": "The work continues now, so use the present perfect.", "bn": "কাজটি এখনো চলছে, তাই present perfect হবে।" },
-                  "options": [ { "text": "have worked", "correct": true }, { "text": "work", "correct": false }, { "text": "am work", "correct": false } ]
+                  "options": [{"text": "have worked", "correct": true}, {"text": "work", "correct": false}, {"text": "am work", "correct": false}]
                 },
                 {
-                  "id": "b1-experience-p2", "type": "fillBlank", "skill": "grammar",
+                  "id": "b1-experience-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
                   "prompt": { "en": "He has been a developer ___ 2020.", "bn": "for অথবা since লিখুন।" },
                   "explanation": { "en": "2020 is a starting point, so use \"since\".", "bn": "২০২০ হলো শুরুর সময়, তাই \"since\" হবে।" },
                   "acceptedAnswers": ["since"]
                 },
                 {
-                  "id": "b1-experience-p3", "type": "fillBlank", "skill": "grammar",
+                  "id": "b1-experience-p3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
                   "prompt": { "en": "In 2021, we ___ a mobile application. (build)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
                   "explanation": { "en": "\"In 2021\" is a finished time: built.", "bn": "\"In 2021\" শেষ হওয়া সময়: built।" },
                   "acceptedAnswers": ["built"]
@@ -74,25 +487,671 @@
               ],
               "assessment": [
                 {
-                  "id": "b1-experience-a1", "type": "multipleChoice", "skill": "grammar",
+                  "id": "b1-experience-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
                   "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
                   "explanation": { "en": "Use the past simple with \"yesterday\".", "bn": "\"yesterday\"-এর সাথে past simple বসে।" },
-                  "options": [ { "text": "I sent my application yesterday.", "correct": true }, { "text": "I have sent my application yesterday.", "correct": false }, { "text": "I send my application yesterday.", "correct": false } ]
+                  "options": [{"text": "I sent my application yesterday.", "correct": true}, {"text": "I have sent my application yesterday.", "correct": false}, {"text": "I send my application yesterday.", "correct": false}]
                 },
                 {
-                  "id": "b1-experience-a2", "type": "fillBlank", "skill": "grammar",
+                  "id": "b1-experience-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
                   "prompt": { "en": "She has managed the team ___ six months.", "bn": "for অথবা since লিখুন।" },
                   "explanation": { "en": "\"Six months\" is a length of time, so use \"for\".", "bn": "\"Six months\" সময়ের দৈর্ঘ্য, তাই \"for\" হবে।" },
                   "acceptedAnswers": ["for"]
                 },
                 {
-                  "id": "b1-experience-a3", "type": "multipleChoice", "skill": "vocabulary",
+                  "id": "b1-experience-a3",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
                   "prompt": { "en": "I would like to ___ for the designer position.", "bn": "সঠিক শব্দটি বেছে নিন।" },
                   "explanation": { "en": "We \"apply for\" a job.", "bn": "চাকরির জন্য আবেদন করাকে \"apply for\" বলে।" },
-                  "options": [ { "text": "apply", "correct": true }, { "text": "improve", "correct": false }, { "text": "experience", "correct": false } ]
+                  "options": [{"text": "apply", "correct": true}, {"text": "improve", "correct": false}, {"text": "experience", "correct": false}]
+                },
+                {
+                  "id": "b1-experience-r1",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "How did the speaker answer customers' questions at the small company?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The speaker answered questions by phone and email.", "bn": "বক্তা ফোন ও ইমেইলে প্রশ্নের উত্তর দিতেন।" },
+                  "options": [{"text": "By phone and email", "correct": true}, {"text": "Only in person", "correct": false}, {"text": "Through video calls", "correct": false}]
+                },
+                {
+                  "id": "b1-experience-r2",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What does the speaker want to do now?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The speaker would like to apply the experience to a larger team.", "bn": "বক্তা তার অভিজ্ঞতা একটি বড় দলে কাজে লাগাতে চান।" },
+                  "options": [{"text": "Use their experience in a larger team", "correct": true}, {"text": "Start a small company", "correct": false}, {"text": "Stop working with customers", "correct": false}]
                 }
               ],
               "reading": { "id": "b1-reading-interview", "titleEn": "An Interview Answer", "bodyEn": "I have worked in customer support for four years. I started at a small company in 2021, where I answered questions by phone and email. Since then, I have improved my communication skills and learned to stay calm with unhappy customers. Now I would like to apply that experience to a larger team." }
+            }
+          ]
+        },
+        {
+          "id": "b1-on-the-job",
+          "title": { "en": "On the Job", "bn": "চাকরিতে কাজকর্ম" },
+          "lessons": [
+            {
+              "id": "b1-work-in-progress",
+              "title": { "en": "What Have You Been Working On?", "bn": "আপনি কী নিয়ে কাজ করে আসছেন?" },
+              "description": { "en": "Give an update about ongoing work and finished results.", "bn": "চলমান কাজ ও সম্পন্ন ফলাফল সম্পর্কে হালনাগাদ তথ্য দিন।" },
+              "objective": { "en": "You can choose between the present perfect simple and the present perfect continuous.", "bn": "আপনি present perfect simple ও present perfect continuous-এর মধ্যে সঠিকটি বেছে নিতে পারবেন।" },
+              "estimatedMinutes": 20,
+              "grammarTopicId": "b1-perfect-continuous",
+              "vocabularyIds": ["b1-colleague", "b1-recently", "b1-project", "b1-responsibility", "b1-train", "b1-achieve", "b1-report"],
+              "sections": [
+                { "kind": "explanation", "en": "Form the present perfect continuous with have or has + been + verb-ing. It focuses on an activity that started in the past and is still continuing, or that stopped recently and has a result you can see now: I have been working since eight o'clock. Her eyes are red because she has been reading all night. It is common with \"for\", \"since\", \"all day\" and the question \"How long ...?\"", "bn": "have/has + been + verb-ing দিয়ে present perfect continuous গঠিত হয়। অতীতে শুরু হয়ে এখনো চলছে, অথবা সম্প্রতি থেমেছে এবং যার ফল এখন দেখা যাচ্ছে—এমন কাজের উপর এটি জোর দেয়: I have been working since eight o'clock। Her eyes are red because she has been reading all night। \"for\", \"since\", \"all day\" এবং \"How long ...?\" প্রশ্নের সাথে এটি বেশি ব্যবহৃত হয়।" },
+                { "kind": "explanation", "en": "Use the present perfect simple to focus on a completed result or to say how many or how much: I have written three reports. Compare: I have been reading your report (the activity, maybe not finished) and I have read your report (it is finished). Verbs that describe states, such as know, own and believe, normally use the simple form: I have known him for years.", "bn": "সম্পন্ন হওয়া ফলাফলের উপর জোর দিতে, অথবা কয়টি বা কতটুকু হয়েছে তা বলতে present perfect simple ব্যবহার করুন: I have written three reports। তুলনা করুন: I have been reading your report (কাজটির কথা, হয়তো এখনো শেষ হয়নি) এবং I have read your report (পড়া শেষ)। know, own ও believe-এর মতো অবস্থা-বোঝানো verb-এ সাধারণত simple রূপ বসে: I have known him for years।" },
+                { "kind": "example", "en": "We have been testing the app all morning.", "bn": "আমরা সারা সকাল অ্যাপটি পরীক্ষা করছি।" },
+                { "kind": "example", "en": "We have fixed six bugs so far.", "bn": "আমরা এখন পর্যন্ত ছয়টি বাগ ঠিক করেছি।" },
+                { "kind": "example", "en": "How long have you been waiting?", "bn": "আপনি কতক্ষণ ধরে অপেক্ষা করছেন?" },
+                { "kind": "example", "en": "I have known my manager since 2020.", "bn": "আমি ২০২০ সাল থেকে আমার ম্যানেজারকে চিনি।" },
+                { "kind": "commonMistake", "incorrect": "I am working here for two years.", "en": "I have been working here for two years.", "bn": "অতীতে শুরু হয়ে এখনো চলমান কাজের সময়কাল বলতে এখানে present continuous নয়, present perfect continuous বসে।" },
+                { "kind": "commonMistake", "incorrect": "She has been knowing him since childhood.", "en": "She has known him since childhood.", "bn": "\"know\" অবস্থা বোঝায়, তাই সাধারণত continuous রূপ হয় না।" }
+              ],
+              "practice": [
+                {
+                  "id": "b1-progress-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "They have been ___ on the new website since Monday. (work)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "After \"have been\", use verb-ing: working.", "bn": "\"have been\"-এর পরে verb-ing বসে: working।" },
+                  "acceptedAnswers": ["working"]
+                },
+                {
+                  "id": "b1-progress-p2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "I ___ four emails since lunch.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "A number of completed items takes the present perfect simple.", "bn": "সম্পন্ন কাজের সংখ্যা বলতে present perfect simple বসে।" },
+                  "options": [{"text": "have sent", "correct": true}, {"text": "have been sending", "correct": false}, {"text": "am sending", "correct": false}]
+                },
+                {
+                  "id": "b1-progress-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Your clothes are covered in paint. What ___?", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "We see the result of a recent activity, so use the present perfect continuous.", "bn": "সাম্প্রতিক কাজের ফল দেখা যাচ্ছে, তাই present perfect continuous।" },
+                  "options": [{"text": "have you been doing", "correct": true}, {"text": "are you been doing", "correct": false}, {"text": "have you been do", "correct": false}]
+                },
+                {
+                  "id": "b1-progress-p4",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "How long has he ___ learning Japanese? (be)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "The form is has + been + verb-ing.", "bn": "গঠনটি হলো has + been + verb-ing।" },
+                  "acceptedAnswers": ["been"]
+                },
+                {
+                  "id": "b1-progress-p5",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "We ___ each other for ten years. (know, present perfect)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "\"Know\" is a state verb: have known.", "bn": "\"Know\" অবস্থা বোঝানো verb: have known।" },
+                  "acceptedAnswers": ["have known", "'ve known"]
+                },
+                {
+                  "id": "b1-progress-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "A person you work with is your ___.", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "A colleague is a person you work with.", "bn": "যার সাথে আপনি কাজ করেন, তিনি colleague।" },
+                  "options": [{"text": "colleague", "correct": true}, {"text": "report", "correct": false}, {"text": "project", "correct": false}]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b1-progress-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "The activity started in the past and continues: has been studying.", "bn": "কাজটি আগে শুরু হয়ে এখনো চলছে: has been studying।" },
+                  "options": [{"text": "She has been studying for three hours.", "correct": true}, {"text": "She has been study for three hours.", "correct": false}, {"text": "She is studying since three hours.", "correct": false}]
+                },
+                {
+                  "id": "b1-progress-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "It has been raining ___ this morning.", "bn": "for অথবা since লিখুন।" },
+                  "explanation": { "en": "\"This morning\" is the starting point, so use \"since\".", "bn": "\"This morning\" হলো শুরুর সময়, তাই \"since\"।" },
+                  "acceptedAnswers": ["since"]
+                },
+                {
+                  "id": "b1-progress-a3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "The report is ready. I ___ it.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The result is complete, so use the present perfect simple.", "bn": "কাজটি সম্পন্ন, তাই present perfect simple।" },
+                  "options": [{"text": "have finished", "correct": true}, {"text": "have been finishing", "correct": false}, {"text": "am finishing", "correct": false}]
+                },
+                {
+                  "id": "b1-progress-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "After months of effort, we finally managed to ___ our goal.", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "We \"achieve\" a goal.", "bn": "লক্ষ্য অর্জন করাকে \"achieve a goal\" বলে।" },
+                  "options": [{"text": "achieve", "correct": true}, {"text": "train", "correct": false}, {"text": "report", "correct": false}]
+                },
+                {
+                  "id": "b1-progress-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What has Farhana's team been building?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "They have been building a mobile app for a local clinic.", "bn": "তারা স্থানীয় একটি ক্লিনিকের জন্য মোবাইল অ্যাপ তৈরি করছে।" },
+                  "options": [{"text": "A mobile app for a clinic", "correct": true}, {"text": "A website for a school", "correct": false}, {"text": "A payment system for a bank", "correct": false}]
+                },
+                {
+                  "id": "b1-progress-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Which task is not finished yet?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "Farhana is still writing the user guide; the login and booking screens are already completed.", "bn": "ফারহানা এখনো user guide লেখা শেষ করেননি; login ও booking স্ক্রিন আগেই শেষ হয়েছে।" },
+                  "options": [{"text": "The user guide", "correct": true}, {"text": "The login screen", "correct": false}, {"text": "The booking screen", "correct": false}]
+                }
+              ],
+              "reading": { "id": "b1-reading-update", "titleEn": "A Project Update", "bodyEn": "Farhana is giving her manager an update. \"Our team has been building a mobile app for a local clinic since August. We have completed the login screen and the booking screen, and the clinic has already approved both of them. Since last week, Sohel and I have been testing the app on different phones. So far, we have found twelve bugs, and we have fixed nine of them. The other three are small, but one of them only appears on older phones, so it has been taking more time than we expected. I have also been writing a short user guide for the clinic staff. I haven't finished it yet because the design of one page changed recently. My new colleague, Mitu, joined us two weeks ago. She has been learning very quickly, and she has already taken responsibility for the weekly report. If there are no new problems, we can show the full app to the clinic at the end of this month.\"" }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-communicating-clearly",
+      "title": { "en": "Communicating Clearly", "bn": "স্পষ্টভাবে যোগাযোগ" },
+      "modules": [
+        {
+          "id": "b1-choices-and-processes",
+          "title": { "en": "Choices and Processes", "bn": "পছন্দ ও প্রক্রিয়া" },
+          "lessons": [
+            {
+              "id": "b1-job-offer",
+              "title": { "en": "What Would You Do?", "bn": "আপনি হলে কী করতেন?" },
+              "description": { "en": "Talk about real possibilities and imaginary situations when making decisions.", "bn": "সিদ্ধান্ত নেওয়ার সময় বাস্তব সম্ভাবনা ও কাল্পনিক পরিস্থিতি নিয়ে কথা বলুন।" },
+              "objective": { "en": "You can use the first and second conditional to discuss choices and their results.", "bn": "আপনি first ও second conditional দিয়ে বিভিন্ন পছন্দ ও তার ফলাফল নিয়ে আলোচনা করতে পারবেন।" },
+              "estimatedMinutes": 22,
+              "grammarTopicId": "b1-conditionals",
+              "vocabularyIds": ["b1-opportunity", "b1-promotion", "b1-salary", "b1-afford", "b1-accept", "b1-decision", "b1-commute"],
+              "sections": [
+                { "kind": "explanation", "en": "Use the first conditional for a real and possible future situation: if + present simple, will + base verb. If I get the offer, I will call you. Although the meaning is future, we do not normally use \"will\" in the \"if\" part of this pattern. You can also use can, may or might in the result part. \"Unless\" means \"if ... not\".", "bn": "ভবিষ্যতের বাস্তব ও সম্ভাব্য পরিস্থিতির জন্য first conditional ব্যবহার করুন: if + present simple, will + verb-এর মূল রূপ। If I get the offer, I will call you। অর্থ ভবিষ্যতের হলেও এই গঠনের \"if\" অংশে সাধারণত \"will\" বসে না। ফলাফলের অংশে can, may বা might-ও ব্যবহার করা যায়। \"Unless\" মানে \"if ... not\"।" },
+                { "kind": "explanation", "en": "Use the second conditional for a present or future situation that is imaginary or unlikely: if + past simple, would + base verb. If I had more time, I would take a course. The past form does not mean past time here. With the verb \"be\", \"were\" can be used with every subject, especially in formal English and in the advice \"If I were you, ...\". When the \"if\" part comes first, put a comma after it.", "bn": "বর্তমান বা ভবিষ্যতের কাল্পনিক কিংবা অসম্ভাব্য পরিস্থিতির জন্য second conditional ব্যবহার করুন: if + past simple, would + verb-এর মূল রূপ। If I had more time, I would take a course। এখানে past রূপ অতীত সময় বোঝায় না। \"be\" verb-এর ক্ষেত্রে সব subject-এর সাথে \"were\" ব্যবহার করা যায়, বিশেষ করে formal ইংরেজিতে এবং \"If I were you, ...\" পরামর্শে। \"if\" অংশ আগে থাকলে তার পরে কমা দিন।" },
+                { "kind": "example", "en": "If the salary is good, I will accept the job.", "bn": "বেতন ভালো হলে আমি চাকরিটি গ্রহণ করব।" },
+                { "kind": "example", "en": "We won't finish today unless you help us.", "bn": "আপনি সাহায্য না করলে আমরা আজ শেষ করতে পারব না।" },
+                { "kind": "example", "en": "If I lived closer to the office, I would walk to work.", "bn": "আমি যদি অফিসের আরও কাছে থাকতাম, তাহলে হেঁটে অফিসে যেতাম।" },
+                { "kind": "example", "en": "If I were you, I would ask for more information.", "bn": "আমি আপনার জায়গায় হলে আরও তথ্য চাইতাম।" },
+                { "kind": "commonMistake", "incorrect": "If it will rain, we will stay inside.", "en": "If it rains, we will stay inside.", "bn": "First conditional-এর \"if\" অংশে সাধারণত \"will\"-এর বদলে present simple বসে।" },
+                { "kind": "commonMistake", "incorrect": "If I would have a car, I would drive to work.", "en": "If I had a car, I would drive to work.", "bn": "Second conditional-এর \"if\" অংশে \"would have\" নয়, past simple \"had\" বসে।" }
+              ],
+              "practice": [
+                {
+                  "id": "b1-conditional-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "If she ___ the interview, she will get the job. (pass)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "First conditional: use the present simple after \"if\".", "bn": "First conditional-এ \"if\"-এর পরে present simple বসে।" },
+                  "acceptedAnswers": ["passes"]
+                },
+                {
+                  "id": "b1-conditional-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "If I ___ a million taka, I would start a business. (have, second conditional)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "Second conditional: use the past simple after \"if\".", "bn": "Second conditional-এ \"if\"-এর পরে past simple বসে।" },
+                  "acceptedAnswers": ["had"]
+                },
+                {
+                  "id": "b1-conditional-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "If I get a promotion, I ___ my family to dinner.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The \"if\" part uses the present simple, and this is a real possibility: will take.", "bn": "এটি বাস্তব সম্ভাবনা এবং \"if\" অংশে present simple আছে: will take।" },
+                  "options": [{"text": "will take", "correct": true}, {"text": "took", "correct": false}, {"text": "taking", "correct": false}]
+                },
+                {
+                  "id": "b1-conditional-p4",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "If he ___ English better, he would apply for that job.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "Second conditional: if + past simple.", "bn": "Second conditional: if + past simple।" },
+                  "options": [{"text": "spoke", "correct": true}, {"text": "will speak", "correct": false}, {"text": "would speak", "correct": false}]
+                },
+                {
+                  "id": "b1-conditional-p5",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "You will miss the bus ___ you leave now. (if / unless)", "bn": "বন্ধনী থেকে সঠিক শব্দটি লিখুন।" },
+                  "explanation": { "en": "\"Unless you leave now\" means \"if you do not leave now\".", "bn": "\"Unless you leave now\" মানে আপনি এখন বের না হলে।" },
+                  "acceptedAnswers": ["unless"]
+                },
+                {
+                  "id": "b1-conditional-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Money that an employee is paid every month is a ___.", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "A salary is regular pay.", "bn": "নিয়মিত পাওয়া পারিশ্রমিক হলো salary।" },
+                  "options": [{"text": "salary", "correct": true}, {"text": "promotion", "correct": false}, {"text": "commute", "correct": false}]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b1-conditional-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "The first conditional is: if + present simple, will + base verb.", "bn": "First conditional: if + present simple, will + verb-এর মূল রূপ।" },
+                  "options": [{"text": "If you send the form today, they will reply this week.", "correct": true}, {"text": "If you will send the form today, they reply this week.", "correct": false}, {"text": "If you sent the form today, they will to reply this week.", "correct": false}]
+                },
+                {
+                  "id": "b1-conditional-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "If I were you, I ___ talk to the manager. (advice)", "bn": "পরামর্শের গঠনটি পূরণ করুন।" },
+                  "explanation": { "en": "The advice pattern is \"If I were you, I would ...\".", "bn": "পরামর্শের গঠন: \"If I were you, I would ...\"।" },
+                  "acceptedAnswers": ["would", "'d", "should"]
+                },
+                {
+                  "id": "b1-conditional-a3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "If we don't hurry, we ___ be late. (future result)", "bn": "সম্ভাব্য ভবিষ্যৎ ফলাফল বোঝানোর শব্দটি লিখুন।" },
+                  "explanation": { "en": "The result of a real possibility can use will, may or might; \"could\" is also possible.", "bn": "বাস্তব সম্ভাবনার ফলাফলে will, may বা might বসতে পারে; \"could\"-ও সম্ভব।" },
+                  "acceptedAnswers": ["will", "'ll", "may", "might", "could", "shall"]
+                },
+                {
+                  "id": "b1-conditional-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "I can't ___ a new car because it costs too much.", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Afford\" means to have enough money for something.", "bn": "\"Afford\" মানে সামর্থ্য থাকা।" },
+                  "options": [{"text": "afford", "correct": true}, {"text": "accept", "correct": false}, {"text": "commute", "correct": false}]
+                },
+                {
+                  "id": "b1-conditional-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What is the main problem with the new job?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The new office is far away, so the commute would be much longer.", "bn": "নতুন অফিস অনেক দূরে, তাই যাতায়াতে অনেক বেশি সময় লাগবে।" },
+                  "options": [{"text": "The commute would be much longer.", "correct": true}, {"text": "The salary would be lower.", "correct": false}, {"text": "There would be no chance to learn.", "correct": false}]
+                },
+                {
+                  "id": "b1-conditional-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What will Arif do if the company allows him to work from home two days a week?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "He will accept the offer.", "bn": "সে প্রস্তাবটি গ্রহণ করবে।" },
+                  "options": [{"text": "He will accept the offer.", "correct": true}, {"text": "He will ask for a lower salary.", "correct": false}, {"text": "He will stay in his current job.", "correct": false}]
+                }
+              ],
+              "reading": { "id": "b1-reading-offer", "titleEn": "A Difficult Choice", "bodyEn": "Arif has received a job offer from a software company. It is a great opportunity. The salary is higher than his current one, and he could learn new skills from an experienced team. However, there is one big problem. The new office is on the other side of the city. If he takes the job, his daily commute will be almost two hours each way. \"If the office were closer, I would accept immediately,\" he tells his friend Nabila. Nabila asks whether he could move. Arif explains that he cannot afford a flat near the office, and his parents need him at home. \"If I were you, I would talk to the company,\" says Nabila. \"They might let you work from home sometimes.\" Arif thinks this is a good idea. He will call the manager tomorrow. If the company allows him to work from home two days a week, he will accept the offer. If it doesn't, he will probably stay in his present job and wait for another chance." }
+            },
+            {
+              "id": "b1-how-it-is-made",
+              "title": { "en": "How Is It Done?", "bn": "কাজটি কীভাবে করা হয়?" },
+              "description": { "en": "Describe processes and report problems when the action matters more than the person.", "bn": "কাজটি কে করল তার চেয়ে কাজটি বেশি গুরুত্বপূর্ণ হলে প্রক্রিয়া ও সমস্যা বর্ণনা করুন।" },
+              "objective": { "en": "You can use the passive voice in common tenses and with modal verbs.", "bn": "আপনি প্রচলিত tense এবং modal verb-এর সাথে passive voice ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 22,
+              "grammarTopicId": "b1-passive-voice",
+              "vocabularyIds": ["b1-product", "b1-deliver", "b1-manufacture", "b1-install", "b1-customer", "b1-damage", "b1-repair"],
+              "sections": [
+                { "kind": "explanation", "en": "Form the passive with the verb \"be\" + past participle. The object of an active sentence becomes the subject. Active: The workers check every order. Passive: Every order is checked. Use the passive when the person who does the action is unknown, obvious or less important than the action. If you need to name that person or thing, use \"by\".", "bn": "\"be\" verb + past participle দিয়ে passive গঠিত হয়। Active বাক্যের object এখানে subject হয়ে যায়। Active: The workers check every order। Passive: Every order is checked। কাজটি কে করে তা অজানা, স্পষ্ট বা কাজের চেয়ে কম গুরুত্বপূর্ণ হলে passive ব্যবহার করুন। কর্তার নাম বলা দরকার হলে \"by\" ব্যবহার করুন।" },
+                { "kind": "explanation", "en": "Only the form of \"be\" shows the tense. Present simple: is/are made. Past simple: was/were made. Present continuous: is/are being made. Present perfect: has/have been made. Future: will be made. After a modal verb, use be + past participle: it can be made. Verbs that do not take an object, such as happen and arrive, cannot be made passive.", "bn": "শুধু \"be\"-এর রূপই tense দেখায়। Present simple: is/are made। Past simple: was/were made। Present continuous: is/are being made। Present perfect: has/have been made। Future: will be made। Modal verb-এর পরে be + past participle বসে: it can be made। happen ও arrive-এর মতো যেসব verb object নেয় না, সেগুলোর passive হয় না।" },
+                { "kind": "example", "en": "These bags are made by hand.", "bn": "এই ব্যাগগুলো হাতে তৈরি করা হয়।" },
+                { "kind": "example", "en": "The email was sent yesterday.", "bn": "ইমেইলটি গতকাল পাঠানো হয়েছিল।" },
+                { "kind": "example", "en": "Your phone is being repaired now.", "bn": "আপনার ফোনটি এখন মেরামত করা হচ্ছে।" },
+                { "kind": "example", "en": "The meeting room has been cleaned.", "bn": "মিটিং রুমটি পরিষ্কার করা হয়েছে।" },
+                { "kind": "commonMistake", "incorrect": "The accident was happened last night.", "en": "The accident happened last night.", "bn": "\"happen\" কোনো object নেয় না, তাই এর passive হয় না।" },
+                { "kind": "commonMistake", "incorrect": "The report was wrote by Hasan.", "en": "The report was written by Hasan.", "bn": "Passive-এ \"be\"-এর পরে past participle বসে: written।" }
+              ],
+              "practice": [
+                {
+                  "id": "b1-passive-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "English ___ spoken in many countries. (be, present simple)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "\"English\" is singular, so use \"is\".", "bn": "\"English\" singular, তাই \"is\"।" },
+                  "acceptedAnswers": ["is"]
+                },
+                {
+                  "id": "b1-passive-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "This bridge was ___ in 1998. (build)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "The past participle of \"build\" is \"built\".", "bn": "\"build\"-এর past participle \"built\"।" },
+                  "acceptedAnswers": ["built"]
+                },
+                {
+                  "id": "b1-passive-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "The orders ___ every morning.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The orders receive the action, and the subject is plural: are checked.", "bn": "Orders-এর উপর কাজটি করা হয় এবং subject plural: are checked।" },
+                  "options": [{"text": "are checked", "correct": true}, {"text": "are checking", "correct": false}, {"text": "is checked", "correct": false}]
+                },
+                {
+                  "id": "b1-passive-p4",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "The new system ___ next week.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The future passive is will be + past participle.", "bn": "Future passive: will be + past participle।" },
+                  "options": [{"text": "will be installed", "correct": true}, {"text": "will install", "correct": false}, {"text": "will be install", "correct": false}]
+                },
+                {
+                  "id": "b1-passive-p5",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "The documents have ___ signed. (be)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "The present perfect passive is have + been + past participle.", "bn": "Present perfect passive: have + been + past participle।" },
+                  "acceptedAnswers": ["been"]
+                },
+                {
+                  "id": "b1-passive-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "To make a broken machine work again is to ___ it.", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Repair\" means to make something work again.", "bn": "\"Repair\" মানে মেরামত করা।" },
+                  "options": [{"text": "repair", "correct": true}, {"text": "damage", "correct": false}, {"text": "deliver", "correct": false}]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b1-passive-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct passive form of \"Someone stole my bike.\"", "bn": "বাক্যটির সঠিক passive রূপ বেছে নিন।" },
+                  "explanation": { "en": "The original verb is past simple: was stolen.", "bn": "মূল verb past simple-এ আছে: was stolen।" },
+                  "options": [{"text": "My bike was stolen.", "correct": true}, {"text": "My bike was stole.", "correct": false}, {"text": "My bike has stolen.", "correct": false}]
+                },
+                {
+                  "id": "b1-passive-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "This form must ___ completed in black ink. (passive)", "bn": "শূন্যস্থানে একটি শব্দ লিখুন।" },
+                  "explanation": { "en": "After a modal verb, the passive is be + past participle.", "bn": "Modal verb-এর পরে passive হলো be + past participle।" },
+                  "acceptedAnswers": ["be"]
+                },
+                {
+                  "id": "b1-passive-a3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "The letters were ___ yesterday. (send)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "The past participle of \"send\" is \"sent\".", "bn": "\"send\"-এর past participle \"sent\"।" },
+                  "acceptedAnswers": ["sent"]
+                },
+                {
+                  "id": "b1-passive-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "A person who buys something from a shop is a ___.", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "A customer buys goods or services.", "bn": "যিনি পণ্য বা সেবা কেনেন, তিনি customer।" },
+                  "options": [{"text": "customer", "correct": true}, {"text": "product", "correct": false}, {"text": "colleague", "correct": false}]
+                },
+                {
+                  "id": "b1-passive-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "When is each bag checked for damage?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "Each bag is checked after it is sewn and before it is packed.", "bn": "প্রতিটি ব্যাগ সেলাইয়ের পরে এবং প্যাক করার আগে পরীক্ষা করা হয়।" },
+                  "options": [{"text": "After it is sewn and before it is packed", "correct": true}, {"text": "Before the cloth is cut", "correct": false}, {"text": "After it is delivered to the customer", "correct": false}]
+                },
+                {
+                  "id": "b1-passive-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What happens to a bag that has a small problem?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "It is sent back to be repaired.", "bn": "সেটি মেরামতের জন্য ফেরত পাঠানো হয়।" },
+                  "options": [{"text": "It is sent back and repaired.", "correct": true}, {"text": "It is thrown away.", "correct": false}, {"text": "It is sold at a lower price.", "correct": false}]
+                }
+              ],
+              "reading": { "id": "b1-reading-factory", "titleEn": "From Cloth to Customer", "bodyEn": "A small company near Dhaka makes cloth shopping bags. First, the cloth is bought from a local supplier. It is carefully checked, and then it is cut into pieces by a machine. Next, the pieces are sewn together by a team of workers. After that, a simple design is printed on the front of each bag. Before the bags are packed, every one is examined for damage. If a small problem is found, the bag is sent back and repaired. Finally, the bags are put into boxes and delivered to shops and online customers. Last year, the process was improved. A new cutting machine was installed, so less cloth is wasted now. More than fifty thousand bags have been produced since then. The owner says that more changes will be made soon. For example, plastic tape will be replaced with paper tape. In this way, the packaging can be recycled more easily." }
+            }
+          ]
+        },
+        {
+          "id": "b1-messages-and-writing",
+          "title": { "en": "Messages and Writing", "bn": "বার্তা ও লেখা" },
+          "lessons": [
+            {
+              "id": "b1-passing-messages",
+              "title": { "en": "What Did They Say?", "bn": "তারা কী বলেছিলেন?" },
+              "description": { "en": "Pass on statements, questions and requests from other people.", "bn": "অন্যের বক্তব্য, প্রশ্ন ও অনুরোধ জানিয়ে দিন।" },
+              "objective": { "en": "You can report what someone said using say, tell and ask.", "bn": "আপনি say, tell ও ask ব্যবহার করে অন্যের কথা জানাতে পারবেন।" },
+              "estimatedMinutes": 22,
+              "grammarTopicId": "b1-reported-speech",
+              "vocabularyIds": ["b1-announce", "b1-mention", "b1-explain", "b1-complain", "b1-promise", "b1-remind", "b1-schedule"],
+              "sections": [
+                { "kind": "explanation", "en": "When the reporting verb is in the past (said, told), the verb in the reported statement often moves one step back: am/is to was, present simple to past simple, past simple or present perfect to past perfect, will to would, and can to could. Pronouns and time words may also change, for example I to he or she, and tomorrow to the next day. If something is still true, the tense does not always have to change. Use \"tell\" with a person (She told me ...). Do not put a person directly after \"say\" (She said that ...).", "bn": "Reporting verb অতীতে থাকলে (said, told) reported statement-এর verb প্রায়ই এক ধাপ পিছিয়ে যায়: am/is থেকে was, present simple থেকে past simple, past simple বা present perfect থেকে past perfect, will থেকে would এবং can থেকে could। Pronoun ও সময়বাচক শব্দও বদলাতে পারে, যেমন I থেকে he বা she, আর tomorrow থেকে the next day। বিষয়টি এখনো সত্য হলে tense সব সময় বদলাতে হয় না। \"tell\"-এর পরে ব্যক্তি বসে (She told me ...)। \"say\"-এর ঠিক পরে সরাসরি ব্যক্তি বসে না (She said that ...)।" },
+                { "kind": "explanation", "en": "For a reported yes/no question, use asked + if or whether + subject + verb. For a wh- question, keep the question word. In both cases, use statement word order without do, does or did, and without a question mark: He asked where I lived. To report a request or an instruction, use ask or tell + person + (not) to + base verb: She asked me to wait. He told us not to be late.", "bn": "Yes/no প্রশ্ন report করতে asked + if বা whether + subject + verb ব্যবহার করুন। Wh- প্রশ্নে প্রশ্নবাচক শব্দটি থাকে। দুই ক্ষেত্রেই do, does বা did ছাড়া সাধারণ বাক্যের শব্দক্রম বসে এবং প্রশ্নচিহ্ন থাকে না: He asked where I lived। অনুরোধ বা নির্দেশ report করতে ask বা tell + ব্যক্তি + (not) to + verb-এর মূল রূপ ব্যবহার করুন: She asked me to wait। He told us not to be late।" },
+                { "kind": "example", "en": "Rumi said that she was busy.", "bn": "রুমি বলেছিল যে সে ব্যস্ত।" },
+                { "kind": "example", "en": "He told me he would send the file the next day.", "bn": "সে আমাকে বলেছিল যে পরের দিন ফাইলটি পাঠাবে।" },
+                { "kind": "example", "en": "The manager asked if I could work on Saturday.", "bn": "ম্যানেজার জানতে চেয়েছিলেন আমি শনিবার কাজ করতে পারব কি না।" },
+                { "kind": "example", "en": "She asked us not to share the password.", "bn": "তিনি আমাদের পাসওয়ার্ডটি কাউকে না জানাতে অনুরোধ করেছিলেন।" },
+                { "kind": "commonMistake", "incorrect": "He said me that he was tired.", "en": "He told me that he was tired.", "bn": "ব্যক্তির আগে \"said\" নয়, \"told\" বসে; অথবা \"said to me\" বলতে হয়।" },
+                { "kind": "commonMistake", "incorrect": "She asked where did I work.", "en": "She asked where I worked.", "bn": "Reported question-এ \"did\" বসে না এবং সাধারণ বাক্যের শব্দক্রম হয়।" }
+              ],
+              "practice": [
+                {
+                  "id": "b1-reported-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"I am tired.\" He said that he ___ tired. (move the tense back)", "bn": "tense এক ধাপ পিছিয়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "\"Am\" changes to \"was\".", "bn": "\"am\" বদলে \"was\" হয়।" },
+                  "acceptedAnswers": ["was"]
+                },
+                {
+                  "id": "b1-reported-p2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"I will help you.\" She said she ___ help me. (move the tense back)", "bn": "tense এক ধাপ পিছিয়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "\"Will\" changes to \"would\".", "bn": "\"will\" বদলে \"would\" হয়।" },
+                  "acceptedAnswers": ["would", "'d"]
+                },
+                {
+                  "id": "b1-reported-p3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Nila ___ me that the office was closed.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "Use \"told\" directly before a person.", "bn": "ব্যক্তির ঠিক আগে \"told\" বসে।" },
+                  "options": [{"text": "told", "correct": true}, {"text": "said", "correct": false}, {"text": "explained", "correct": false}]
+                },
+                {
+                  "id": "b1-reported-p4",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"Where do you live?\" He asked me where ___.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "A reported question uses statement word order.", "bn": "Reported question-এ সাধারণ বাক্যের শব্দক্রম হয়।" },
+                  "options": [{"text": "I lived", "correct": true}, {"text": "did I live", "correct": false}, {"text": "do I live", "correct": false}]
+                },
+                {
+                  "id": "b1-reported-p5",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"Please close the door.\" She asked me ___ close the door.", "bn": "শূন্যস্থানে একটি শব্দ লিখুন।" },
+                  "explanation": { "en": "A reported request uses ask + person + to + base verb.", "bn": "Reported request: ask + ব্যক্তি + to + verb-এর মূল রূপ।" },
+                  "acceptedAnswers": ["to"]
+                },
+                {
+                  "id": "b1-reported-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Please ___ me about the meeting, or I may forget it.", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Remind\" means to help someone remember.", "bn": "\"Remind\" মানে মনে করিয়ে দেওয়া।" },
+                  "options": [{"text": "remind", "correct": true}, {"text": "mention", "correct": false}, {"text": "complain", "correct": false}]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b1-reported-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"Are you free?\" Choose the correct report.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "A reported yes/no question uses \"if\" and statement word order.", "bn": "Reported yes/no প্রশ্নে \"if\" ও সাধারণ বাক্যের শব্দক্রম বসে।" },
+                  "options": [{"text": "She asked if I was free.", "correct": true}, {"text": "She asked was I free.", "correct": false}, {"text": "She asked that was I free.", "correct": false}]
+                },
+                {
+                  "id": "b1-reported-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"I can swim.\" Tom said that he ___ swim. (move the tense back)", "bn": "tense এক ধাপ পিছিয়ে শূন্যস্থান পূরণ করুন।" },
+                  "explanation": { "en": "\"Can\" changes to \"could\".", "bn": "\"can\" বদলে \"could\" হয়।" },
+                  "acceptedAnswers": ["could"]
+                },
+                {
+                  "id": "b1-reported-a3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "\"Don't be late.\" The trainer told us ___.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "A negative instruction uses told + person + not to + base verb.", "bn": "না-বাচক নির্দেশ: told + ব্যক্তি + not to + verb-এর মূল রূপ।" },
+                  "options": [{"text": "not to be late", "correct": true}, {"text": "to not being late", "correct": false}, {"text": "don't be late to", "correct": false}]
+                },
+                {
+                  "id": "b1-reported-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "The guests may ___ if the food is cold.", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Complain\" means to say you are unhappy about something.", "bn": "\"Complain\" মানে অভিযোগ করা।" },
+                  "options": [{"text": "complain", "correct": true}, {"text": "promise", "correct": false}, {"text": "remind", "correct": false}]
+                },
+                {
+                  "id": "b1-reported-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Why will the training start later?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The manager said the room was needed for another meeting in the morning.", "bn": "ম্যানেজার বলেছিলেন, সকালে অন্য একটি মিটিংয়ের জন্য ঘরটি দরকার।" },
+                  "options": [{"text": "The room is needed for another meeting.", "correct": true}, {"text": "The trainer is ill.", "correct": false}, {"text": "The laptops are being repaired.", "correct": false}]
+                },
+                {
+                  "id": "b1-reported-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What did the manager ask everyone to do?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "She asked everyone to bring their laptops.", "bn": "তিনি সবাইকে ল্যাপটপ আনতে বলেছিলেন।" },
+                  "options": [{"text": "To bring their laptops", "correct": true}, {"text": "To bring their own lunch", "correct": false}, {"text": "To arrive one day early", "correct": false}]
+                }
+              ],
+              "reading": { "id": "b1-reading-message", "titleEn": "A Message for Rakib", "bodyEn": "Rakib missed the team meeting on Sunday, so his colleague Joya sent him a message. \"Hi Rakib, here is what happened. The manager announced that our software training would start next week. She said it would begin at eleven instead of nine because another team needed the room in the morning. She explained that the training would last three days and that lunch would be provided. She asked everyone to bring their laptops, and she told us not to install the new program before the first class. Karim asked if we would get a certificate. The manager said that we would. Then Sumon complained that the schedule was very busy this month. The manager said she understood, and she promised to move one of our deadlines. She also mentioned that you had done excellent work on the last project. Finally, she asked me to remind you to confirm your place by Thursday. Please reply to her email when you have time. See you tomorrow! Joya\"" }
+            },
+            {
+              "id": "b1-clear-writing",
+              "title": { "en": "Writing Clear Sentences", "bn": "স্পষ্ট বাক্য লেখা" },
+              "description": { "en": "Write clear sentences about people and things at work.", "bn": "কর্মক্ষেত্রের মানুষ ও বিষয় নিয়ে স্পষ্ট বাক্য লিখুন।" },
+              "objective": { "en": "You can make subjects and verbs agree, and use relative clauses with correct punctuation.", "bn": "আপনি subject-এর সাথে verb মেলাতে এবং সঠিক যতিচিহ্নসহ relative clause ব্যবহার করতে পারবেন।" },
+              "estimatedMinutes": 25,
+              "grammarTopicId": "b1-sentence-structure",
+              "vocabularyIds": ["b1-employee", "b1-manager", "b1-department", "b1-provide", "b1-require", "b1-efficient", "b1-feedback"],
+              "sections": [
+                { "kind": "explanation", "en": "The verb agrees with the main subject, not with the nearest noun: The list of tasks is long. \"Each\", \"every\", \"everyone\" and \"nobody\" take a singular verb: Everyone has a desk. Two subjects joined by \"and\" usually take a plural verb. \"People\" is plural, but uncountable nouns such as information and feedback are singular. A complete sentence needs a subject and a verb. Do not join two complete sentences with only a comma; use a full stop, a semicolon, or a comma with a word such as and, but or so.", "bn": "Verb মূল subject-এর সাথে মেলে, সবচেয়ে কাছের noun-এর সাথে নয়: The list of tasks is long। \"Each\", \"every\", \"everyone\" ও \"nobody\"-এর সাথে singular verb বসে: Everyone has a desk। \"and\" দিয়ে যুক্ত দুটি subject-এর সাথে সাধারণত plural verb বসে। \"People\" plural, কিন্তু information ও feedback-এর মতো uncountable noun singular। পূর্ণ বাক্যে একটি subject ও একটি verb থাকতে হয়। শুধু কমা দিয়ে দুটি পূর্ণ বাক্য জোড়া দেবেন না; full stop বা semicolon ব্যবহার করুন, অথবা কমার সাথে and, but বা so-এর মতো শব্দ দিন।" },
+                { "kind": "explanation", "en": "A relative clause gives information about a noun. Use who for people, which for things, whose for possession and where for places. \"That\" can replace who or which in a defining clause, which tells us which person or thing we mean; this clause has no commas. A non-defining clause only adds extra information. Put commas around it, and do not use \"that\": My manager, who lives in Sylhet, works online.", "bn": "Relative clause কোনো noun সম্পর্কে তথ্য দেয়। ব্যক্তির জন্য who, বস্তুর জন্য which, মালিকানার জন্য whose এবং জায়গার জন্য where ব্যবহার করুন। যে clause দিয়ে কোন ব্যক্তি বা বস্তুর কথা বলা হচ্ছে তা নির্দিষ্ট হয় (defining clause), সেখানে who বা which-এর বদলে \"that\" বসতে পারে; এতে কমা লাগে না। Non-defining clause শুধু অতিরিক্ত তথ্য যোগ করে। এর দুই পাশে কমা দিন এবং \"that\" ব্যবহার করবেন না: My manager, who lives in Sylhet, works online।" },
+                { "kind": "example", "en": "The quality of these products is excellent.", "bn": "এই পণ্যগুলোর মান চমৎকার।" },
+                { "kind": "example", "en": "Each of the teams has its own goal.", "bn": "প্রতিটি দলের নিজস্ব লক্ষ্য আছে।" },
+                { "kind": "example", "en": "The woman who interviewed me was friendly.", "bn": "যে মহিলা আমার ইন্টারভিউ নিয়েছিলেন, তিনি বন্ধুসুলভ ছিলেন।" },
+                { "kind": "example", "en": "Our head office, which is in Dhaka, has two hundred employees.", "bn": "আমাদের প্রধান কার্যালয়ে, যা ঢাকায় অবস্থিত, দুই শ কর্মী আছেন।" },
+                { "kind": "commonMistake", "incorrect": "The list of new employees are on the wall.", "en": "The list of new employees is on the wall.", "bn": "মূল subject \"list\" singular, তাই \"is\" হবে।" },
+                { "kind": "commonMistake", "incorrect": "The meeting was long, it was also useful.", "en": "The meeting was long, but it was also useful.", "bn": "শুধু কমা দিয়ে দুটি পূর্ণ বাক্য জোড়া যায় না।" }
+              ],
+              "practice": [
+                {
+                  "id": "b1-sentences-p1",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "Everyone in our office ___ a laptop. (have, present simple)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "\"Everyone\" takes a singular verb: has.", "bn": "\"Everyone\"-এর সাথে singular verb বসে: has।" },
+                  "acceptedAnswers": ["has"]
+                },
+                {
+                  "id": "b1-sentences-p2",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "The price of these phones ___ gone up.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "The main subject is \"price\", which is singular.", "bn": "মূল subject \"price\", যা singular।" },
+                  "options": [{"text": "has", "correct": true}, {"text": "have", "correct": false}, {"text": "are", "correct": false}]
+                },
+                {
+                  "id": "b1-sentences-p3",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "I work with a designer ___ lives in Khulna.", "bn": "ব্যক্তিকে বোঝানো একটি relative pronoun লিখুন।" },
+                  "explanation": { "en": "Use \"who\" or \"that\" for a person in a defining clause.", "bn": "Defining clause-এ ব্যক্তির জন্য \"who\" বা \"that\" বসে।" },
+                  "acceptedAnswers": ["who", "that"]
+                },
+                {
+                  "id": "b1-sentences-p4",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "She is the engineer ___ idea saved the project.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "\"Whose\" shows possession.", "bn": "\"Whose\" মালিকানা বোঝায়।" },
+                  "options": [{"text": "whose", "correct": true}, {"text": "who", "correct": false}, {"text": "which", "correct": false}]
+                },
+                {
+                  "id": "b1-sentences-p5",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "This is the room ___ we hold our weekly meetings.", "bn": "সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "\"Where\" refers to a place.", "bn": "\"Where\" জায়গা বোঝায়।" },
+                  "options": [{"text": "where", "correct": true}, {"text": "which", "correct": false}, {"text": "whose", "correct": false}]
+                },
+                {
+                  "id": "b1-sentences-p6",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "Comments about how well you have done a job are called ___.", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "Such comments are \"feedback\".", "bn": "এ ধরনের মন্তব্যকে \"feedback\" বলে।" },
+                  "options": [{"text": "feedback", "correct": true}, {"text": "department", "correct": false}, {"text": "employee", "correct": false}]
+                }
+              ],
+              "assessment": [
+                {
+                  "id": "b1-sentences-a1",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correctly punctuated sentence.", "bn": "সঠিক যতিচিহ্নযুক্ত বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Extra information about a particular person needs a comma on both sides and uses \"who\".", "bn": "নির্দিষ্ট ব্যক্তি সম্পর্কে অতিরিক্ত তথ্যের দুই পাশে কমা লাগে এবং \"who\" বসে।" },
+                  "options": [{"text": "Mr. Rahman, who is our manager, speaks three languages.", "correct": true}, {"text": "Mr. Rahman, who is our manager speaks three languages.", "correct": false}, {"text": "Mr. Rahman, that is our manager, speaks three languages.", "correct": false}]
+                },
+                {
+                  "id": "b1-sentences-a2",
+                  "type": "fillBlank",
+                  "skill": "grammar",
+                  "prompt": { "en": "The information in these files ___ very important. (be, present simple)", "bn": "বন্ধনীর verb-টির সঠিক রূপ লিখুন।" },
+                  "explanation": { "en": "\"Information\" is uncountable and takes a singular verb.", "bn": "\"Information\" uncountable, তাই singular verb বসে।" },
+                  "acceptedAnswers": ["is"]
+                },
+                {
+                  "id": "b1-sentences-a3",
+                  "type": "multipleChoice",
+                  "skill": "grammar",
+                  "prompt": { "en": "Choose the correct sentence.", "bn": "সঠিক বাক্যটি বেছে নিন।" },
+                  "explanation": { "en": "Two complete sentences can be separated by a full stop.", "bn": "দুটি পূর্ণ বাক্য full stop দিয়ে আলাদা করা যায়।" },
+                  "options": [{"text": "The system is new. We are still learning it.", "correct": true}, {"text": "The system is new, we are still learning it.", "correct": false}, {"text": "The system is new we are still learning it.", "correct": false}]
+                },
+                {
+                  "id": "b1-sentences-a4",
+                  "type": "multipleChoice",
+                  "skill": "vocabulary",
+                  "prompt": { "en": "A system that works well without wasting time is ___.", "bn": "অর্থ অনুযায়ী সঠিক শব্দটি বেছে নিন।" },
+                  "explanation": { "en": "\"Efficient\" describes this.", "bn": "\"Efficient\" এই গুণটি বোঝায়।" },
+                  "options": [{"text": "efficient", "correct": true}, {"text": "late", "correct": false}, {"text": "difficult", "correct": false}]
+                },
+                {
+                  "id": "b1-sentences-a5",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "Who gives new employees feedback every Friday?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "A mentor, who is an experienced person from the same department, gives feedback.", "bn": "একই বিভাগের একজন অভিজ্ঞ mentor প্রতি শুক্রবার feedback দেন।" },
+                  "options": [{"text": "Their mentor", "correct": true}, {"text": "The head of the company", "correct": false}, {"text": "A person from the finance department", "correct": false}]
+                },
+                {
+                  "id": "b1-sentences-a6",
+                  "type": "multipleChoice",
+                  "skill": "reading",
+                  "prompt": { "en": "What have most of the new employees said about the program?", "bn": "পাঠটি পড়ে সঠিক উত্তরটি বেছে নিন।" },
+                  "explanation": { "en": "Most of them say that it helps them feel confident more quickly.", "bn": "তাদের বেশিরভাগ বলেন, এটি তাদের দ্রুত আত্মবিশ্বাসী হতে সাহায্য করে।" },
+                  "options": [{"text": "It helps them become confident more quickly.", "correct": true}, {"text": "It requires too much extra work.", "correct": false}, {"text": "It should last only one week.", "correct": false}]
+                }
+              ],
+              "reading": { "id": "b1-reading-mentor", "titleEn": "A Mentor for Every Newcomer", "bodyEn": "Starting a new job can be difficult, so our company has introduced a simple program for new employees. Each newcomer has a mentor, who is an experienced person from the same department. The mentor is not the newcomer's manager. This is important because people often feel more comfortable when they ask a colleague basic questions. During the first month, the pair meet every Monday to plan the week. On Friday, the mentor gives short, friendly feedback on the work that has been completed. The company also provides a guide which explains our main rules and systems. Mentors, whose normal duties continue during this time, are not required to solve every problem themselves. If a question is about salary or leave, they send the newcomer to the human resources team. The program, which began last year, has been popular. Most of the new employees say that it helps them feel confident more quickly. Several of them now want to become mentors, too." }
             }
           ]
         }

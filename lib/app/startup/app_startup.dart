@@ -1,3 +1,4 @@
+import 'package:fluentpath/app/lifecycle/app_lifecycle_sync.dart';
 import 'package:fluentpath/core/database/database_providers.dart';
 import 'package:fluentpath/core/design_system/design_system.dart';
 import 'package:fluentpath/features/content/data/content_providers.dart';
@@ -30,7 +31,7 @@ class AppStartupGate extends ConsumerWidget {
         .watch(appStartupProvider)
         .when(
           skipLoadingOnRefresh: false,
-          data: (_) => child,
+          data: (_) => AppLifecycleSync(child: child),
           loading: () => _StartupLoading(message: l10n.startupLoading),
           error: (_, _) => Scaffold(
             body: SafeArea(
@@ -58,7 +59,8 @@ class _StartupLoading extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Center(
-        child: Padding(
+        // Scrolls rather than overflowing with very large text.
+        child: SingleChildScrollView(
           padding: const EdgeInsets.all(AppSpacing.lg),
           child: Column(
             mainAxisSize: MainAxisSize.min,
